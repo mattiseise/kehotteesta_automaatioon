@@ -30,4 +30,6 @@
 .kouluttaja .kirjain { background: var(--o0); color: var(--kirkas); font-size: 40px; font-weight: 700; display: grid; place-items: center; }
 .kouluttaja .esittely { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .kouluttaja .tanaan { color: var(--himmea); font-size: 15.5px; }
+.kouluttaja .sposti { font-size: 14.5px; }
+.kouluttaja .sposti a { color: var(--himmea); overflow-wrap: anywhere; }
 @media (max-width: 520px) { .kouluttaja { grid-template-columns: minmax(0, 1fr); gap: 12px; } .kouluttaja img, .kouluttaja .kirjain { width: 96px; height: 96px; } }
