@@ -321,7 +321,8 @@ KOULUTTAJA_SIVUT = [
 
 def kouluttaja_nav(aktiivinen):
     rivit = ['<nav class="ko-nav" aria-label="Kouluttajan materiaali"><span class="ko-tunniste">Kouluttajan materiaali</span>',
-             '<a href="index.html"%s>Hakemisto</a>' % (' aria-current="page"' if aktiivinen == 'index.html' else '')]
+             '<a href="index.html"%s>Hakemisto</a>' % (' aria-current="page"' if aktiivinen == 'index.html' else ''),
+             '<a href="ajolista.html">Ajolista</a>']
     for _, ulos, nimi, _k in KOULUTTAJA_SIVUT:
         rivit.append('<a href="%s"%s>%s</a>' % (ulos, ' aria-current="page"' if ulos == aktiivinen else '', html.escape(nimi)))
     rivit.append('</nav>')
@@ -663,6 +664,9 @@ def main():
             osan_otsikko(osa), paivan_diat(canvas, [osa], False),
             paluu=('../../osallistuja/#osa-%s' % osa, 'Takaisin osaan %s' % str(osa)[0]))
     k = rakenna_kouluttaja()
+    # Ajolista: koko päivä aikajärjestyksessä (lähde: uusi-runko/rakenna_ajolista.py PC:llä)
+    if (LAHDE / 'kouluttaja' / 'ajolista.html').exists():
+        tuo(LAHDE / 'kouluttaja' / 'ajolista.html', ROOT / 'kouluttaja' / 'ajolista.html')
     o = rakenna_osallistuja(diamaarat)
     v = rakenna_video()
     rakenna_esittely()
