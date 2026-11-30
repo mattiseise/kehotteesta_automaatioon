@@ -1,6 +1,6 @@
 # Kehotteesta automaatioon
 
-Staattinen sivusto yhden päivän tekoälykoulutuksesta "Kehotteesta automaatioon" (2.12.2026 klo 9–15, kouluttajat Matti ja Kari). Tämä on **tilaajaversio**: se sisältää myös kouluttajan materiaalit. Osallistujille jaetaan vain osallistujan sivusto.
+Staattinen sivusto yhden päivän tekoälykoulutuksesta "Kehotteesta automaatioon" (2.12.2026 klo 8.30–15, kouluttajat Matti ja Kari). Tämä on **tilaajaversio**: se sisältää myös kouluttajan materiaalit. Osallistujille jaetaan vain osallistujan sivusto.
 
 Sivusto toimii GitHub Pagesin alipolusta (`https://mattiseise.github.io/kehotteesta_automaatioon/`). Kaikki linkit ja resurssit ovat suhteellisia. Sivustossa ei ole palvelinpuolta.
 
@@ -89,7 +89,7 @@ cd /tmp/pages && python3 -m http.server 8000
 
 ## Sisältörajaukset
 
-Sivusto ei sisällä osallistujien nimiä tai yrityksiä. Virtaama Oy ja sen henkilöt ovat keksittyä harjoitusaineistoa. Kaikilla sivuilla on `noindex`.
+Sivusto ei sisällä osallistujien nimiä tai yrityksiä. Soljuma Oy ja sen henkilöt ovat keksittyä harjoitusaineistoa. Kaikilla sivuilla on `noindex`.
 
 ## Julkaisu
 

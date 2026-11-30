@@ -242,7 +242,7 @@ KOULUTTAJA_SIVUT = [
     ('sivu-lisaharjoitukset.dc.html', 'lisaharjoitukset.html', 'Lisäharjoitukset',
      'Harjoitukset, joita osallistuja voi tehdä päivän jälkeen.'),
     ('sivu-aineisto.dc.html', 'aineisto.html', 'Pohjat ja aineisto',
-     'Päivän pohjat ja Virtaama Oy:n harjoitusaineisto.'),
+     'Päivän pohjat ja Soljuma Oy:n harjoitusaineisto.'),
 ]
 
 
@@ -298,26 +298,26 @@ def rakenna_kouluttaja():
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <link rel="stylesheet" href="assets/nav.css">
 <style>
-body{{margin:0;background:#1A0530;color:#FFFFFF;font-family:'Montserrat',Arial,sans-serif;font-size:17px;line-height:1.6}}
+body{{margin:0;background:#F2F2F2;color:#1A0530;color-scheme:light;font-family:'Montserrat',Arial,sans-serif;font-size:17px;line-height:1.6}}
 main{{max-width:900px;margin:0 auto;padding:32px 20px 64px;display:flex;flex-direction:column;gap:28px}}
-img{{width:171px;height:52px;display:block}}
+img{{width:auto;height:52px;display:block;align-self:flex-start}}
 h1{{margin:0;font-size:clamp(34px,6vw,56px);line-height:1.1}}
 p{{margin:0}}
-.pieni{{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9D7DFF}}
+.pieni{{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#5A3FC4}}
 .kortit{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px}}
-.kortti{{display:flex;flex-direction:column;gap:8px;padding:22px;background:#33195A;color:#FFFFFF;text-decoration:none;transition:background-color .2s cubic-bezier(.2,0,0,1),color .2s cubic-bezier(.2,0,0,1)}}
-.kortti:nth-child(2n){{background:#24103F}}
+.kortti{{display:flex;flex-direction:column;gap:8px;padding:22px;background:#FFFFFF;color:#1A0530;text-decoration:none;transition:background-color .2s cubic-bezier(.2,0,0,1),color .2s cubic-bezier(.2,0,0,1)}}
+.kortti:nth-child(2n){{background:#FFFFFF}}
 .kortti h2{{margin:0;font-size:22px;line-height:1.25}}
-.kortti p{{font-size:15.5px;color:#CFC9DC}}
-.kortti:hover,.kortti:focus-visible{{background:#9D7DFF;color:#1A0530}}
-.kortti:hover p,.kortti:focus-visible p{{color:#1A0530}}
-.kortti:focus-visible{{outline:3px solid #FFFFFF;outline-offset:3px}}
+.kortti p{{font-size:15.5px;color:#4A4257}}
+.kortti:hover,.kortti:focus-visible{{background:#1A0530;color:#FFFFFF}}
+.kortti:hover p,.kortti:focus-visible p{{color:#F2F2F2}}
+.kortti:focus-visible{{outline:3px solid #5A3FC4;outline-offset:3px}}
 </style>
 </head>
 <body>
 {nav}
 <main>
-<img src="assets/logo-valkoinen.png" alt="Business College Pro" width="171" height="52">
+<img src="assets/logo-tumma.png" alt="Business College Pro" height="52">
 <div><p class="pieni">Kouluttajille</p><h1>Kouluttajan materiaali</h1></div>
 <p>Kouluttajan omat sivut: ohjeet, käsikirjoitukset, lisäharjoitukset sekä pohjat ja aineisto. Osallistujalle jaetaan vain osallistujan sivusto.</p>
 <div class="kortit">{kortit}</div>
@@ -328,6 +328,7 @@ p{{margin:0}}
     tuo(MALLIT / 'nav.css', kohde / 'assets' / 'nav.css')
     tuo(MALLIT / 'tarkistus.js', kohde / 'assets' / 'tarkistus.js')
     tuo(LAHDE / 'assets' / 'logo-valkoinen.png', kohde / 'assets' / 'logo-valkoinen.png')
+    tuo(LAHDE / 'assets' / 'logo-tumma.png', kohde / 'assets' / 'logo-tumma.png')
     return len(KOULUTTAJA_SIVUT) + 1
 
 
@@ -342,15 +343,12 @@ def rakenna_osallistuja():
     if '<head>' not in src:
         sys.exit('osallistuja/index.html: <head> puuttuu')
     src = src.replace('<head>', '<head>' + lisays, 1)
-    # Brändin tumma ilme: ylikirjoitus viimeisen tyylilohkon perään ja valkoinen logo tummaa pohjaa vasten.
+    # BC Pron vaalea variaatio: ylikirjoitus viimeisen tyylilohkon perään. Tumma logo säilyy valkoisessa ylapalkissa.
     brandi = '<style id="brandi">\n' + lue(MALLIT / 'osallistuja-brandi.css') + '</style>'
     paa = src.rfind('</style>')
     if paa < 0:
         sys.exit('osallistuja/index.html: </style> puuttuu')
     src = src[:paa + len('</style>')] + brandi + src[paa + len('</style>'):]
-    src, n = re.subn(r'<img class="logo" src="data:image/png;base64,[^"]*"', '<img class="logo" src="assets/logo-valkoinen.png"', src)
-    if n != 1:
-        sys.exit('osallistuja/index.html: logoa ei löytynyt')
     for huono in ('/_blob', 'support.js', 'x-dc'):
         if huono in src:
             sys.exit('osallistuja/index.html: jäännös ' + huono)
@@ -410,6 +408,30 @@ def rakenna_etusivu():
     (ROOT / '.nojekyll').write_text('', encoding='utf-8')
 
 
+FAVICONIT = ('favicon.png', 'favicon.ico', 'apple-touch-icon.png')
+
+
+def lisaa_faviconit():
+    """BC Pron symboli välilehden kuvakkeeksi kaikille sivuille (ei diojen sisäsivuille, jotka näkyvät katselimen kehyksessä)."""
+    for f in FAVICONIT:
+        tuo(LAHDE / 'assets' / f, ROOT / 'assets' / f)
+    n = 0
+    for sivu in ROOT.rglob('*.html'):
+        osat = sivu.relative_to(ROOT).parts
+        if osat[0] in ('lahde', 'tools') or 'slides' in osat:
+            continue
+        t = lue(sivu)
+        if 'rel="icon"' in t or '<head>' not in t:
+            continue
+        ylos = '../' * (len(osat) - 1)
+        linkit = ('<link rel="icon" type="image/png" sizes="64x64" href="%sassets/favicon.png">'
+                  '<link rel="icon" href="%sassets/favicon.ico" sizes="any">'
+                  '<link rel="apple-touch-icon" href="%sassets/apple-touch-icon.png">') % (ylos, ylos, ylos)
+        kirjoita(sivu, t.replace('<head>', '<head>' + linkit, 1))
+        n += 1
+    return n
+
+
 def main():
     canvas = json.loads(lue(LAHDE / 'canvas.json'))
     tyhjenna(ROOT / 'diat')
@@ -424,11 +446,13 @@ def main():
     v = rakenna_video()
     rakenna_esittely()
     rakenna_etusivu()
+    f = lisaa_faviconit()
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
     print('Luennoijan diat: %d (muistiinpano %d)' % (n2, m2))
     print('Kouluttajan sivut: %d' % k)
     print('Osallistujan liitteet: %d' % o)
     print('Videot: %d' % v)
+    print('Faviconit: %d sivua' % f)
 
 
 if __name__ == '__main__':

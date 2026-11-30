@@ -6,11 +6,11 @@ Laatija: Juho Peltomaa
 
 Päiväys: 14.9.2026
 
-Virtaama Oy, sisäinen raportti
+Soljuma Oy, sisäinen raportti
 
 ## Tiivistelmä
 
-Tämä esiselvitys käsittelee sitä, miten Virtaama voisi tarjota asiakkailleen säännöllistä palvelua tilauskoulutusten rinnalla. Tähän asti olemme pitäneet koulutukset yksittäisinä toteutuksina, ja yhteydenpito asiakkaaseen on yleensä päättynyt koulutuspäivään. Asiakaskysely ja asiakkailta saamamme palaute kertovat samasta asiasta: tekoälyn käyttö hiipuu koulutuksen jälkeen, jos kukaan ei tue työntekijöitä arjessa.
+Tämä esiselvitys käsittelee sitä, miten Soljuma voisi tarjota asiakkailleen säännöllistä palvelua tilauskoulutusten rinnalla. Tähän asti olemme pitäneet koulutukset yksittäisinä toteutuksina, ja yhteydenpito asiakkaaseen on yleensä päättynyt koulutuspäivään. Asiakaskysely ja asiakkailta saamamme palaute kertovat samasta asiasta: tekoälyn käyttö hiipuu koulutuksen jälkeen, jos kukaan ei tue työntekijöitä arjessa.
 
 Selvitimme kolme vaihtoehtoa. Vaihtoehto A on nauhoitettujen verkkokurssien sarja, jota asiakas voi katsoa omaan tahtiinsa. Vaihtoehto B on kuukausittainen etäklinikka, jossa pieni ryhmä tapaa kouluttajan säännöllisesti ja tuo mukanaan omia työtehtäviään. Vaihtoehto C yhdistää nämä kaksi. Vertailimme vaihtoehtoja asiakkaiden kiinnostuksen, kustannusten ja oman työmäärämme perusteella. Lisäksi arvioimme, kuinka hyvin kukin vaihtoehto auttaa pitämään opitun käytössä. Suositus perustuu asiakaskyselyyn ja vaihtoehtojen vertailuun.
 
@@ -52,7 +52,7 @@ Sivu 3 / 15
 
 ## Lähtötilanne
 
-Virtaama kouluttaa ja konsultoi pieniä ja keskisuuria organisaatioita kolmella alueella, jotka ovat tekoäly työssä, Excel ja raportointi sekä työn prosessit. Asiakkaamme ovat pääosin Pirkanmaalta, ja moni heistä on tilannut meiltä useamman kuin yhden koulutuksen.
+Soljuma kouluttaa ja konsultoi pieniä ja keskisuuria organisaatioita kolmella alueella, jotka ovat tekoäly työssä, Excel ja raportointi sekä työn prosessit. Asiakkaamme ovat pääosin Pirkanmaalta, ja moni heistä on tilannut meiltä useamman kuin yhden koulutuksen.
 
 Kaikki koulutuksemme on tähän asti pidetty tilauksesta joko lähikoulutuksena tai etäkoulutuksena. Toteutus etenee yleensä samalla tavalla. Asiakas ottaa yhteyttä, käymme alkukartoituspuhelussa läpi tarpeet, lähetämme tarjouksen ja pidämme koulutuksen. Lopuksi osallistujat saavat materiaalit sähköisinä. Tämän jälkeen yhteys asiakkaaseen katkeaa, kunnes asiakas tilaa seuraavan koulutuksen.
 
@@ -187,7 +187,7 @@ Sivu 12 / 15
 
 ## Suositus ja aikataulu
 
-Suosittelemme, että Virtaama käynnistää säännöllisen verkkopalvelun vaihtoehdon B mukaisena kuukausittaisena etäklinikkana. Vaihtoehto vastaa parhaiten asiakkaiden tarpeeseen, sen kustannukset ovat vaihtoehdoista pienimmät ja voimme aloittaa sen omalla osaamisellamme. Palvelu kannattaa aloittaa pilottina, jotta toimintamallia voidaan korjata ennen laajempaa tarjontaa. Pilottiasiakkaille kerrotaan etukäteen, että kyse on kokeilusta ja että heidän palautteensa vaikuttaa palvelun lopulliseen muotoon.
+Suosittelemme, että Soljuma käynnistää säännöllisen verkkopalvelun vaihtoehdon B mukaisena kuukausittaisena etäklinikkana. Vaihtoehto vastaa parhaiten asiakkaiden tarpeeseen, sen kustannukset ovat vaihtoehdoista pienimmät ja voimme aloittaa sen omalla osaamisellamme. Palvelu kannattaa aloittaa pilottina, jotta toimintamallia voidaan korjata ennen laajempaa tarjontaa. Pilottiasiakkaille kerrotaan etukäteen, että kyse on kokeilusta ja että heidän palautteensa vaikuttaa palvelun lopulliseen muotoon.
 
 Pilottiin pyydetään kolme nykyistä asiakasta, ja pilottiasiakkaiden pitää olla sovittuina 31.10.2026 mennessä. Alustapäätös tehdään 30.11.2026 mennessä, jotta alusta ehditään ottaa käyttöön ja testata ennen pilotin alkua. Alustapäätöksen jälkeen valmistellaan klinikan sisältö ja materiaalipohjat sekä sovitaan pilottiasiakkaiden kanssa tapaamisten ajankohdat.
 

@@ -22,7 +22,7 @@ Jos tiedoston lisääminen ei onnistu, avaa tiedosto, kopioi sen sisältö ja li
 ## Kopioitava pyyntö
 
 ```text
-Tässä viestissä on taulukko joko tiedostona tai tekstinä. Siinä on Virtaama Oy:n koulutuspalveluiden myynti ja kulut euroina kuudelta kuukaudelta, tammikuusta kesäkuuhun 2026. Sarakkeet ovat Kuukausi, Myynti ja Kulut, ja ne on erotettu puolipisteellä.
+Tässä viestissä on taulukko joko tiedostona tai tekstinä. Siinä on Soljuma Oy:n koulutuspalveluiden myynti ja kulut euroina kuudelta kuukaudelta, tammikuusta kesäkuuhun 2026. Sarakkeet ovat Kuukausi, Myynti ja Kulut, ja ne on erotettu puolipisteellä.
 
 Tee näistä luvuista analyysi neljässä osassa. Käytä vain taulukon lukuja äläkä pyöristä niitä.
 

@@ -1,10 +1,9 @@
-/* Brändin tumma ilme osallistujan sivulle. Blokkivärit (--o0 ... --o4, osat 1-4 ja lisäharjoitukset) pidetään ennallaan. */
+/* Osallistujan sivu BC Pron design systemin vaalealla variaatiolla (sama kuin lähteessä): pinta vaalea harmaa,
+   paperi valkoinen, teksti tumma liila. Ei tummaa tilaa. Blokkivärit (--o0 ... --o4) pidetään ennallaan. */
 :root:root:root {
-  --pinta: #1A0530; --paperi: #24103F; --viiva: #33195A;
-  --teksti: #FFFFFF; --himmea: #CFC9DC;
-  --koodi: #33195A; --koodi-teksti: #FFFFFF;
-  --o0t: #CFC9DC; --o1t: #B9A6FF; --o2t: #E8B648; --o3t: #56D3C6; --o4t: #F590B4;
-  color-scheme: dark;
+  --pinta: #F2F2F2; --paperi: #FFFFFF; --viiva: #D9D6DE;
+  --teksti: #1A0530; --himmea: #4A4257;
+  --koodi: #1A0530; --koodi-teksti: #F2F2F2;
+  --o0t: #4A4257; --o1t: #5A3FC4; --o2t: #7F5400; --o3t: #0C665F; --o4t: #A01D4F;
+  color-scheme: light;
 }
-.ylapalkki { background: var(--paperi); color: #FFFFFF; }
-.logo-teksti { color: #FFFFFF; }

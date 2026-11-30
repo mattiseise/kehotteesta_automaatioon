@@ -10,11 +10,11 @@ Vaiheiden alkukirjaimista tulee sana TAKOA. Esimerkkilauseen voit kopioida omaan
 
 | | Vaihe | Alaotsikko | Esimerkkilause |
 |---|---|---|---|
-| T | Taustatiedot | Anna konteksti, esimerkit ja lähtötilanne | "Tässä on kaksi aiempaa uutiskirjettäni. Kohderyhmänä ovat aikuisopiskelijat. Käytä samanlaista selkeää, lämmintä ja konkreettista tyyliä." |
-| A | Aseta tavoite | Kuvaa haluttu vaikutus, älä vain tehtävää | "Kirjoita alle 200 sanan sähköposti. Tavoitteena on saada pitkään postituslistalla olleet lukijat siirtymään kurssisivulle. Sävy on henkilökohtainen, ei myyntihenkinen." |
-| K | Kysy ennen kuin tuotat | Täydennä puuttuvat tiedot ennen toteutusta | "Ennen kuin aloitat, esitä kysymykset, joihin tarvitset vastaukset. Kysy yksi kerrallaan, äläkä aloita toteutusta ennen lupaani." |
-| O | Optimoi vaihtoehdoista | Luo, arvioi, valitse ja paranna | "Luo kolme erilaista lähestymistapaa. Arvioi ne osuvuuden, selkeyden, kiinnostavuuden ja tavoitteen saavuttamisen perusteella. Valitse paras ja viimeistele se." |
-| A | Arkistoi onnistuminen | Tee hyvästä prosessista uudelleenkäytettävä | "Tiivistä tämä onnistunut prosessi uudelleenkäytettäväksi ohjeeksi. Sisällytä taustatiedot, kysymykset, työvaiheet ja arviointikriteerit." |
+| T | Taustatiedot | Kerro tausta ja lähtötilanne ja anna esimerkkejä | "Tässä on kaksi aiempaa uutiskirjettäni. Kohderyhmänä ovat aikuisopiskelijat. Käytä samanlaista selkeää, lämmintä ja konkreettista tyyliä." |
+| A | Aseta tavoite | Kerro tehtävän lisäksi, mitä tuloksella pitää saada aikaan | "Kirjoita alle 200 sanan sähköposti. Tavoitteena on saada pitkään postituslistalla olleet lukijat siirtymään kurssisivulle. Sävy on henkilökohtainen, ei myyntihenkinen." |
+| K | Kysy ennen kuin tuotat | Selvitä puuttuvat tiedot ensin | "Ennen kuin aloitat, esitä kysymykset, joihin tarvitset vastaukset. Kysy yksi kerrallaan, äläkä aloita toteutusta ennen lupaani." |
+| O | Optimoi vaihtoehdoista | Pyydä useita vaihtoehtoja, arvioi ne ja paranna paras | "Luo kolme erilaista lähestymistapaa. Arvioi ne osuvuuden, selkeyden, kiinnostavuuden ja tavoitteen saavuttamisen perusteella. Valitse paras ja viimeistele se." |
+| A | Arkistoi onnistuminen | Tallenna toimiva ohje, jotta voit käyttää sitä uudelleen | "Tiivistä tämä onnistunut prosessi uudelleenkäytettäväksi ohjeeksi. Sisällytä taustatiedot, kysymykset, työvaiheet ja arviointikriteerit." |
 
 ## Koottu kehote
 

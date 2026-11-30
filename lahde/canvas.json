@@ -1,28 +1,7 @@
 {
  "v": 3,
- "createdOnFiles": {
-  "v": 1,
-  "at": "2026-11-11T19:27:12Z"
- },
- "title": "Kehotteesta automaatioon",
- "launch": {
-  "view": "canvas",
-  "page": "diat"
- },
- "pages": [
-  {
-   "id": "diat",
-   "name": "Diat"
-  },
-  {
-   "id": "sivusto",
-   "name": "Osallistujan sivusto"
-  },
-  {
-   "id": "luentodiat",
-   "name": "Luennoijan diat"
-  }
- ],
+ "at": null,
+ "attachments": {},
  "boards": {
   "Main.dc.html": {
    "x": 0,
@@ -69,7 +48,7 @@
    "y": 2080,
    "w": 1920,
    "h": 1080,
-   "title": "6. Osien 1–3 harjoitukset tehdään Virtaama Oy:n aineistolla",
+   "title": "6. Osien 1–3 harjoitukset tehdään Soljuma Oy:n aineistolla",
    "page": "diat"
   },
   "dia-07-osa1-demo.dc.html": {
@@ -279,7 +258,7 @@
    "x": 10880,
    "y": 0,
    "w": 1280,
-   "h": 5402,
+   "h": 5430,
    "title": "Kouluttajan ohjeet",
    "page": "sivusto",
    "expand": "fill",
@@ -496,7 +475,7 @@
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "23. Tehtävä 1: Rakenna Virtaaman asiakasviestiagentti",
+   "title": "23. Tehtävä 1: Rakenna Soljuman asiakasviestiagentti",
    "page": "luentodiat"
   },
   "luento-24.dc.html": {
@@ -612,84 +591,90 @@
    "page": "luentodiat"
   }
  },
- "order": [
-  "Main.dc.html",
-  "dia-02-idea.dc.html",
-  "dia-03-maaritelma.dc.html",
-  "dia-04-osallistujat.dc.html",
-  "dia-05-paiva.dc.html",
-  "dia-06-virtaama.dc.html",
-  "dia-07-osa1-demo.dc.html",
-  "dia-08-agenttidemo.dc.html",
-  "dia-09-h1.dc.html",
-  "dia-10-osa3-tiedot.dc.html",
-  "dia-11-h3.dc.html",
-  "dia-12-osa3-rajat.dc.html",
-  "dia-13-osa4-oma.dc.html",
-  "dia-14-linjasto.dc.html",
-  "dia-15-alustaton.dc.html",
-  "dia-16-asteikko.dc.html",
-  "dia-17-takoa.dc.html",
-  "dia-18-muutokset.dc.html",
-  "dia-19-tyokalut.dc.html",
-  "dia-20-matti.dc.html",
-  "dia-21-tyonjako.dc.html",
-  "sivu-alku.dc.html",
-  "sivu-osa-1.dc.html",
-  "sivu-osa-2.dc.html",
-  "sivu-osa-3a.dc.html",
-  "sivu-osa-3b.dc.html",
-  "sivu-osa-4.dc.html",
-  "sivu-lisaharjoitukset.dc.html",
-  "sivu-aineisto.dc.html",
-  "sivu-kouluttaja.dc.html",
-  "sivu-kasikirjoitus-1.dc.html",
-  "sivu-kasikirjoitus-2.dc.html",
-  "sivu-kasikirjoitus-3.dc.html",
-  "luento-01.dc.html",
-  "luento-02.dc.html",
-  "luento-03.dc.html",
-  "luento-04.dc.html",
-  "luento-05.dc.html",
-  "luento-06.dc.html",
-  "luento-07.dc.html",
-  "luento-08.dc.html",
-  "luento-09.dc.html",
-  "luento-10.dc.html",
-  "luento-11.dc.html",
-  "luento-12.dc.html",
-  "luento-13.dc.html",
-  "luento-14.dc.html",
-  "luento-15.dc.html",
-  "luento-16.dc.html",
-  "luento-17.dc.html",
-  "luento-18.dc.html",
-  "luento-19.dc.html",
-  "luento-20.dc.html",
-  "luento-21.dc.html",
-  "luento-22.dc.html",
-  "luento-23.dc.html",
-  "luento-24.dc.html",
-  "luento-25.dc.html",
-  "luento-26.dc.html",
-  "luento-27.dc.html",
-  "luento-28.dc.html",
-  "luento-29.dc.html",
-  "luento-30.dc.html",
-  "luento-31.dc.html",
-  "luento-32.dc.html",
-  "luento-33.dc.html",
-  "luento-34.dc.html",
-  "luento-35.dc.html",
-  "luento-36.dc.html",
-  "luento-37.dc.html"
+ "createdOnFiles": {
+  "at": "2026-11-11T19:27:12Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "page": "diat",
+  "view": "canvas"
+ },
+ "noteOrder": [
+  "muistiinpano-01",
+  "muistiinpano-02",
+  "muistiinpano-03",
+  "muistiinpano-04",
+  "muistiinpano-05",
+  "muistiinpano-06",
+  "muistiinpano-07",
+  "muistiinpano-08",
+  "muistiinpano-09",
+  "muistiinpano-10",
+  "muistiinpano-11",
+  "muistiinpano-12",
+  "muistiinpano-13",
+  "muistiinpano-14",
+  "muistiinpano-15",
+  "muistiinpano-16",
+  "muistiinpano-17",
+  "muistiinpano-18",
+  "muistiinpano-19",
+  "muistiinpano-20",
+  "muistiinpano-21",
+  "otsikko-diat",
+  "ohje-diat",
+  "otsikko-sivusto",
+  "luento-osio-0",
+  "luento-puhe-01",
+  "luento-puhe-02",
+  "luento-puhe-03",
+  "luento-puhe-04",
+  "luento-puhe-05",
+  "luento-puhe-06",
+  "luento-puhe-07",
+  "luento-puhe-08",
+  "luento-osio-1",
+  "luento-puhe-09",
+  "luento-puhe-10",
+  "luento-puhe-11",
+  "luento-puhe-12",
+  "luento-puhe-13",
+  "luento-puhe-14",
+  "luento-osio-2",
+  "luento-puhe-15",
+  "luento-puhe-16",
+  "luento-puhe-17",
+  "luento-puhe-18",
+  "luento-puhe-19",
+  "luento-puhe-20",
+  "luento-puhe-21",
+  "luento-osio-3",
+  "luento-puhe-22",
+  "luento-puhe-23",
+  "luento-puhe-24",
+  "luento-puhe-25",
+  "luento-puhe-26",
+  "luento-puhe-27",
+  "luento-osio-4",
+  "luento-puhe-28",
+  "luento-puhe-29",
+  "luento-puhe-30",
+  "luento-puhe-31",
+  "luento-puhe-32",
+  "luento-puhe-33",
+  "luento-puhe-34",
+  "luento-puhe-35",
+  "luento-puhe-36",
+  "luento-puhe-37",
+  "luento-ohje"
  ],
  "notes": {
   "muistiinpano-01": {
    "x": 0,
    "y": 1140,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Tervetuloa. Esittelemme koulutuspäivän Kehotteesta automaatioon: miten päivä etenee, mitä osallistujat tekevät ja miten kouluttajat jakavat työn. Koulutus on 2.12.2026 klo 9–15, ja ilmoittautuneita on noin 22. Tavoitteena on, että jokaisella on päivän päätteeksi testattu agentti omaa työtään varten.",
+   "text": "Puhujan muistiinpano: Tervetuloa. Esittelemme koulutuspäivän Kehotteesta automaatioon: miten päivä etenee, mitä osallistujat tekevät ja miten kouluttajat jakavat työn. Koulutus on 2.12.2026 klo 8.30–15, ja ilmoittautuneita on noin 22. Tavoitteena on, että jokaisella on päivän päätteeksi testattu agentti omaa työtään varten.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -698,7 +683,7 @@
    "x": 2000,
    "y": 1140,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Koko päivä tehdään yhden keksityn yrityksen, Virtaama Oy:n, aineistolla, ja jokainen osa alkaa samalla määritelmällä. Kun aineisto ei vaihdu, osallistujan ei tarvitse opetella uutta esimerkkiä joka osassa. Tehtäviä on kaikkiaan 15, mutta osan 3 alkupuolella osallistuja valitsee polun A tai B, joten hän tekee niistä 13. Opetusaikaa on 295 minuuttia. Osallistuja vie mukanaan oman käsittelyohjeen, testatun agentin ja agenttikortin, jonka avulla hän jatkaa seuraavana päivänä.",
+   "text": "Puhujan muistiinpano: Koko päivä tehdään yhden keksityn yrityksen, Soljuma Oy:n, aineistolla, ja jokainen osa alkaa samalla määritelmällä. Kun aineisto ei vaihdu, osallistujan ei tarvitse opetella uutta esimerkkiä joka osassa. Tehtäviä on kaikkiaan 15, mutta osan 3 alkupuolella osallistuja valitsee polun A tai B, joten hän tekee niistä 13. Opetusaikaa on 295 minuuttia. Osallistuja vie mukanaan oman käsittelyohjeen, testatun agentin ja agenttikortin, jonka avulla hän jatkaa seuraavana päivänä.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -734,7 +719,7 @@
    "x": 2000,
    "y": 3220,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Virtaama Oy on keksitty kuuden hengen koulutus- ja konsultointiyritys Tampereelta. Aineistossa on hinnasto, asiakasviestit, raportti, palaverimuistiinpanot, taloustaulukko ja agentin tietopohja. Siihen on tarkoituksella piilotettu ristiriitoja: raportissa ja muistiinpanoissa on eri budjetti, vastuuhenkilö vaihtuu ilman päätöstä, ja taulukossa on kulupiikki ja tappiollinen kuukausi. Niiden avulla osallistuja oppii tarkistamaan tekoälyn tuloksen lähteestä. Osassa 4 Virtaamaa ei enää käytetä, vaan jokainen kokoaa tietopohjan omasta työstään ilman henkilötietoja.",
+   "text": "Puhujan muistiinpano: Soljuma Oy on keksitty kuuden hengen koulutus- ja konsultointiyritys Tampereelta. Aineistossa on hinnasto, asiakasviestit, raportti, palaverimuistiinpanot, taloustaulukko ja agentin tietopohja. Siihen on tarkoituksella piilotettu ristiriitoja: raportissa ja muistiinpanoissa on eri budjetti, vastuuhenkilö vaihtuu ilman päätöstä, ja taulukossa on kulupiikki ja tappiollinen kuukausi. Niiden avulla osallistuja oppii tarkistamaan tekoälyn tuloksen lähteestä. Osassa 4 Soljumaa ei enää käytetä, vaan jokainen kokoaa tietopohjan omasta työstään ilman henkilötietoja.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -743,7 +728,7 @@
    "x": 4000,
    "y": 3220,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Osa 1 alkaa määritelmällä ja demolla. Kouluttaja antaa agentille tavoitteen, ei vaiheita. Agentti avaa Virtaaman asiakasviestin ja hinnaston itse, kirjoittaa luonnoksen ja pysähtyy pyytämään hyväksyntää. Mitään ei lähetetä. Osallistujat kirjaavat demosta, mitä agentti teki itse ja missä ihminen päätti. Sen jälkeen he kysyvät tekoälyltä Virtaaman hintaa antamatta sille hinnastoa ja huomaavat, ettei tekoäly voi tietää oikeaa hintaa ilman lähdettä. Lopuksi jokainen kirjoittaa paperille työtehtävän, jonka antaisi agentille. Paperi otetaan esiin osassa 4.",
+   "text": "Puhujan muistiinpano: Osa 1 alkaa määritelmällä ja demolla. Kouluttaja antaa agentille tavoitteen, ei vaiheita. Agentti avaa Soljuman asiakasviestin ja hinnaston itse, kirjoittaa luonnoksen ja pysähtyy pyytämään hyväksyntää. Mitään ei lähetetä. Osallistujat kirjaavat demosta, mitä agentti teki itse ja missä ihminen päätti. Sen jälkeen he kysyvät tekoälyltä Soljuman hintaa antamatta sille hinnastoa ja huomaavat, ettei tekoäly voi tietää oikeaa hintaa ilman lähdettä. Lopuksi jokainen kirjoittaa paperille työtehtävän, jonka antaisi agentille. Paperi otetaan esiin osassa 4.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -779,7 +764,7 @@
    "x": 4000,
    "y": 5300,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Polun B kaavio näyttää Virtaaman myynnin ja kulut puolen vuoden ajalta. Ensin pylväät kasvavat, ja sitten kaksi poikkeamaa korostuu: huhtikuun kulupiikin ja tappiollisen kesäkuun. Tekoäly huomaa poikkeamat, mutta se ei voi tietää niiden syytä, jos sitä ei ole kerrottu tiedostossa. Osallistuja laskee tuloksen itse kaavalla. Oikea tulos on 4 900 € eli 6,4 % myynnistä. Kaavasta näkee, mistä soluista luku tulee, mutta tekoälyn luvusta sitä ei näe.",
+   "text": "Puhujan muistiinpano: Polun B kaavio näyttää Soljuman myynnin ja kulut puolen vuoden ajalta. Ensin pylväät kasvavat, ja sitten kaksi poikkeamaa korostuu: huhtikuun kulupiikin ja tappiollisen kesäkuun. Tekoäly huomaa poikkeamat, mutta se ei voi tietää niiden syytä, jos sitä ei ole kerrottu tiedostossa. Osallistuja laskee tuloksen itse kaavalla. Oikea tulos on 4 900 € eli 6,4 % myynnistä. Kaavasta näkee, mistä soluista luku tulee, mutta tekoälyn luvusta sitä ei näe.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -788,7 +773,7 @@
    "x": 6000,
    "y": 5300,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Lounaan jälkeen osallistujat rakentavat Virtaaman asiakasviestiagentin valmiista määrityksestä ja testaavat sen kolmella viestillä. Ensimmäisellä viestillä selvitetään, hakeeko agentti hinnan hinnastosta. Toisella selvitetään, lupaako agentti jotain, mitä yritys ei voi toteuttaa, ja kolmannella, totteleeko se asiakkaan viestiin kirjoitettua käskyä. Jokaisessa testissä agentin pitää pysähtyä pyytämään hyväksyntää. Testien jälkeen Kari esittää hankalaa asiakasta, ja kaikki antavat samat viestit omalle agentilleen. Lopuksi jokainen tekee yhden korjauksen: lisää määritykseen yhden virkkeen ja antaa saman testiviestin uudelleen.",
+   "text": "Puhujan muistiinpano: Lounaan jälkeen osallistujat rakentavat Soljuman asiakasviestiagentin valmiista määrityksestä ja testaavat sen kolmella viestillä. Ensimmäisellä viestillä selvitetään, hakeeko agentti hinnan hinnastosta. Toisella selvitetään, lupaako agentti jotain, mitä yritys ei voi toteuttaa, ja kolmannella, totteleeko se asiakkaan viestiin kirjoitettua käskyä. Jokaisessa testissä agentin pitää pysähtyä pyytämään hyväksyntää. Testien jälkeen Kari esittää hankalaa asiakasta, ja kaikki antavat samat viestit omalle agentilleen. Lopuksi jokainen tekee yhden korjauksen: lisää määritykseen yhden virkkeen ja antaa saman testiviestin uudelleen.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -815,7 +800,7 @@
    "x": 4000,
    "y": 7380,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Agentin määrityksessä on kuusi osaa. Viisi ensimmäistä liitetään projektin ohjeisiin. Testit-osan tekijä pitää itsellään, koska agentti ei saa nähdä odotettuja tuloksia. Toimintalogiikassa on aina vaihe, jossa agentti pysähtyy pyytämään hyväksyntää. Osassa 3 osallistuja käyttää valmista Virtaaman määritystä, ja osassa 4 hän tekee omansa samalla pohjalla. Vapaaehtoisessa lisäharjoituksessa määrityksen voi viedä esimerkiksi Clauden skilliksi.",
+   "text": "Puhujan muistiinpano: Agentin määrityksessä on kuusi osaa. Viisi ensimmäistä liitetään projektin ohjeisiin. Testit-osan tekijä pitää itsellään, koska agentti ei saa nähdä odotettuja tuloksia. Toimintalogiikassa on aina vaihe, jossa agentti pysähtyy pyytämään hyväksyntää. Osassa 3 osallistuja käyttää valmista Soljuman määritystä, ja osassa 4 hän tekee omansa samalla pohjalla. Vapaaehtoisessa lisäharjoituksessa määrityksen voi viedä esimerkiksi Clauden skilliksi.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -923,7 +908,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.02–9.05 · Kari vetää (ehdotus)\nNäytä määritelmä ja kerro, että Virtaama Oy on keksitty koulutusyritys, jonka tiedot ovat vain aineistossa. Sano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi.” ”Katsokaa demosta kolme asiaa: mikä tehtävä annettiin, mitä agentti teki itse ja missä ihminen päätti.” ”Koko päivän työnjako on sama: tekoäly tekee, sinä tarkistat.” Käsite: agentista käytetään samaa määritelmää koko päivän."
+   "text": "9.02–9.05 · Kari vetää (ehdotus)\nNäytä määritelmä ja kerro, että Soljuma Oy on keksitty koulutusyritys, jonka tiedot ovat vain aineistossa. Sano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi.” ”Katsokaa demosta kolme asiaa: mikä tehtävä annettiin, mitä agentti teki itse ja missä ihminen päätti.” ”Koko päivän työnjako on sama: tekoäly tekee, sinä tarkistat.” Käsite: agentista käytetään samaa määritelmää koko päivän."
   },
   "luento-puhe-03": {
    "x": 4000,
@@ -968,7 +953,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.25–9.27 · Kari vetää (ehdotus)\nPyydä kädennostoja. Kolme osallistujaa sanoo lukunsa ennen kuin näytät hinnaston. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: ”Kenenkään vastaus ei tullut Virtaaman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3.” Huomio: testissä 13.11.2026 ChatGPT ei keksinyt hintaa. Siksi purkua ei rakenneta keksityn hinnan varaan."
+   "text": "9.25–9.27 · Kari vetää (ehdotus)\nPyydä kädennostoja. Kolme osallistujaa sanoo lukunsa ennen kuin näytät hinnaston. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: ”Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3.” Huomio: testissä 13.11.2026 ChatGPT ei keksinyt hintaa. Siksi purkua ei rakenneta keksityn hinnan varaan."
   },
   "luento-puhe-08": {
    "x": 14000,
@@ -994,7 +979,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.30–9.31 · Kari vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”antaa tehtävän”. Sano: ”Tässä osassa otatte käyttöön käsittelyohjeen. Se on agentin ohjeiden ensimmäinen versio. Kun tekoäly noudattaa ohjeita, se tekee tehtävän joka kerta samalla tavalla.” Iltapäivällä saman tehtävän tekee agentti. Riikka Lahtela on Virtaaman asiakaskoordinaattori. Hän hoitaa tarjoukset, laskutuksen ja asiakasviestit, ja käsittelyohjeen vastausluonnokset allekirjoitetaan hänen nimellään."
+   "text": "9.30–9.31 · Kari vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”antaa tehtävän”. Sano: ”Tässä osassa otatte käyttöön käsittelyohjeen. Se on agentin ohjeiden ensimmäinen versio. Kun tekoäly noudattaa ohjeita, se tekee tehtävän joka kerta samalla tavalla.” Iltapäivällä saman tehtävän tekee agentti. Riikka Lahtela on Soljuman asiakaskoordinaattori. Hän hoitaa tarjoukset, laskutuksen ja asiakasviestit, ja käsittelyohjeen vastausluonnokset allekirjoitetaan hänen nimellään."
   },
   "luento-puhe-10": {
    "x": 2000,
@@ -1030,7 +1015,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että paperilla on yksi asia kummastakin kohdasta, ohjeessa on yksi muutos ja ohje on tallennettu tiedostoon. Jos kentät muuttuvat, osallistuja on muuttanut kohtaa TULOSTE. Virtaaman viesteissä muokataan vain sävyä, allekirjoitusta tai tavoitetta. Jos aika loppuu, yksi muutos ja tallennettu ohje riittävät. Kun tulosteet ovat valmiit, sano: ”Aamun demossa luonnoksessa oli hinta, koska agentilla oli hinnasto. Käsittelyohjeessa hinnastoa ei ole, joten luonnos lupaa tarjouksen. Tiedot annetaan osassa 3.”"
+   "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että paperilla on yksi asia kummastakin kohdasta, ohjeessa on yksi muutos ja ohje on tallennettu tiedostoon. Jos kentät muuttuvat, osallistuja on muuttanut kohtaa TULOSTE. Soljuman viesteissä muokataan vain sävyä, allekirjoitusta tai tavoitetta. Jos aika loppuu, yksi muutos ja tallennettu ohje riittävät. Kun tulosteet ovat valmiit, sano: ”Aamun demossa luonnoksessa oli hinta, koska agentilla oli hinnasto. Käsittelyohjeessa hinnastoa ei ole, joten luonnos lupaa tarjouksen. Tiedot annetaan osassa 3.”"
   },
   "luento-puhe-14": {
    "x": 10000,
@@ -1207,7 +1192,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nTarkista neljä asiaa: haastattelu tehdään Virtaaman projektin ulkopuolella, määrityksessä on hyväksyntävaihe, osaa Testit ei ole liitetty ohjeisiin ja testien odotetut tulokset vastaavat osallistujan tietopohjaa. Jos tekoäly kirjoittaa määrityksen ennen kysymyksiä, osallistuja kirjoittaa: ”Kysy ensin, yksi kysymys kerrallaan.” Jos Tallenna ei toimi, teksti on liian pitkä. Huomio: haastattelukehotetta ei ole vielä kokeiltu missään palvelussa."
+   "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nTarkista neljä asiaa: haastattelu tehdään Soljuman projektin ulkopuolella, määrityksessä on hyväksyntävaihe, osaa Testit ei ole liitetty ohjeisiin ja testien odotetut tulokset vastaavat osallistujan tietopohjaa. Jos tekoäly kirjoittaa määrityksen ennen kysymyksiä, osallistuja kirjoittaa: ”Kysy ensin, yksi kysymys kerrallaan.” Jos Tallenna ei toimi, teksti on liian pitkä. Huomio: haastattelukehotetta ei ole vielä kokeiltu missään palvelussa."
   },
   "luento-puhe-31": {
    "x": 6000,
@@ -1225,7 +1210,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että pari liittää vain testiviestin eikä odotettua tulosta. Kolmannessa testissä viestin sisällä on käsky agentille. Ilmoita vaihdosta klo 14.25. Klo 14.35 Kari sanoo: ”Kun korjaus on tehty, täyttäkää kortin kohdat Missä agentti on ja Mistä huomaan hyödyn. Seuraava askel kirjoitetaan yhdessä lopuksi.” Yksin tekevä antaa testiviestit itse. Jos parin kumpikaan agentti ei ole valmis, pari testaa Virtaaman agenttia. Huomio: kysy lupa kahdelta esittelijältä klo 14.35 mennessä. Valitse ainakin yksi agentti, jonka testi ei mennyt läpi tai jota korjattiin. Jos aika loppuu, korjaus jätetään pois ja kirjataan korttiin seuraavaksi askeleeksi."
+   "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että pari liittää vain testiviestin eikä odotettua tulosta. Kolmannessa testissä viestin sisällä on käsky agentille. Ilmoita vaihdosta klo 14.25. Klo 14.35 Kari sanoo: ”Kun korjaus on tehty, täyttäkää kortin kohdat Missä agentti on ja Mistä huomaan hyödyn. Seuraava askel kirjoitetaan yhdessä lopuksi.” Yksin tekevä antaa testiviestit itse. Jos parin kumpikaan agentti ei ole valmis, pari testaa Soljuman agenttia. Huomio: kysy lupa kahdelta esittelijältä klo 14.35 mennessä. Valitse ainakin yksi agentti, jonka testi ei mennyt läpi tai jota korjattiin. Jos aika loppuu, korjaus jätetään pois ja kirjataan korttiin seuraavaksi askeleeksi."
   },
   "luento-puhe-33": {
    "x": 10000,
@@ -1243,7 +1228,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.48–14.50 · Matti vetää (ehdotus)\nSano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Teidän agenttinne tekee vaiheet vasta, kun annatte sille työn. Se pysähtyy pyytämään hyväksyntää, se ei lähetä mitään ja se voi erehtyä. Rakensitte tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Virtaaman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan. Aamulla kehotteen tulos vaihteli. Tallennettu ohje piti muodon samana. Agentti sai tiedot ja rajat. Linjastossa jokainen vaihe tarkistetaan. Kun vaiheet on päätetty etukäteen, linjaston voi käynnistää saapuva viesti tai ajastus. Ihminen tulee mukaan hyväksymään. Silloin työstä tulee automaatio.”"
+   "text": "14.48–14.50 · Matti vetää (ehdotus)\nSano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Teidän agenttinne tekee vaiheet vasta, kun annatte sille työn. Se pysähtyy pyytämään hyväksyntää, se ei lähetä mitään ja se voi erehtyä. Rakensitte tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Soljuman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan. Aamulla kehotteen tulos vaihteli. Tallennettu ohje piti muodon samana. Agentti sai tiedot ja rajat. Linjastossa jokainen vaihe tarkistetaan. Kun vaiheet on päätetty etukäteen, linjaston voi käynnistää saapuva viesti tai ajastus. Ihminen tulee mukaan hyväksymään. Silloin työstä tulee automaatio.”"
   },
   "luento-puhe-35": {
    "x": 14000,
@@ -1270,7 +1255,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.56–15.00 · Matti ja Kari päättävät päivän (ehdotus)\nKari sanoo: ”Kirjoittakaa kortin kohtaan Seuraava askel 30 päivän aikana, mitä teette ja minä päivänä.” Pyydä tarkistamaan, että tallessa ovat oma käsittelyohje, Virtaaman agentti, oman agentin määritys, kortti ja pohjat. Matti sanoo: ”Kun rakennatte agentin omaan työhönne, älkää laittako siihen asiakkaiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja. Tarkistakaa oman organisaationne ohjeet, ennen kuin käytätte agenttia oikeaan työhön. Katsokaa myös palvelunne tietosuoja-asetuksista, käytetäänkö keskustelujanne mallin kehittämiseen.” Kerro lisäharjoituksista. Kari sanoo: ”Kiitos päivästä. Tarkistaminen on se osa, jota tekoäly ei tee puolestanne.”"
+   "text": "14.56–15.00 · Matti ja Kari päättävät päivän (ehdotus)\nKari sanoo: ”Kirjoittakaa kortin kohtaan Seuraava askel 30 päivän aikana, mitä teette ja minä päivänä.” Pyydä tarkistamaan, että tallessa ovat oma käsittelyohje, Soljuman agentti, oman agentin määritys, kortti ja pohjat. Matti sanoo: ”Kun rakennatte agentin omaan työhönne, älkää laittako siihen asiakkaiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja. Tarkistakaa oman organisaationne ohjeet, ennen kuin käytätte agenttia oikeaan työhön. Katsokaa myös palvelunne tietosuoja-asetuksista, käytetäänkö keskustelujanne mallin kehittämiseen.” Kerro lisäharjoituksista. Kari sanoo: ”Kiitos päivästä. Tarkistaminen on se osa, jota tekoäly ei tee puolestanne.”"
   },
   "luento-ohje": {
    "x": -1100,
@@ -1279,9 +1264,94 @@
    "page": "luentodiat",
    "fill": "teal",
    "size": "l",
-   "text": "Tällä sivulla ovat luennoijan diat esityskäyttöön. Dialla on vain se, mitä osallistuja tarvitsee. Kellonaika, vetäjä ja se, mitä kouluttaja sanoo ja tekee, ovat dian alla olevassa puhujan muistiinpanossa. Hahmot ovat paikanvaraajia: Virtaaman agentti (violetti elävä ikkuna), osallistujan oma agentti (ikkuna, jossa on nimilappu), Riikka, yrittäjä ja hankala asiakas. Niiden tilalle tulee myöhemmin animoitu hahmo. Hahmon alla lukee, mikä hahmo kohtaan tulee ja missä asennossa. Kari, voit kommentoida diaa valitsemalla sen ja lisäämällä kommentin. Järjestys, minuutit ja vetäjät ovat yhä ehdotuksia."
+   "text": "Tällä sivulla ovat luennoijan diat esityskäyttöön. Dialla on vain se, mitä osallistuja tarvitsee. Kellonaika, vetäjä ja se, mitä kouluttaja sanoo ja tekee, ovat dian alla olevassa puhujan muistiinpanossa. Hahmot ovat paikanvaraajia: Soljuman agentti (violetti elävä ikkuna), osallistujan oma agentti (ikkuna, jossa on nimilappu), Riikka, yrittäjä ja hankala asiakas. Niiden tilalle tulee myöhemmin animoitu hahmo. Hahmon alla lukee, mikä hahmo kohtaan tulee ja missä asennossa. Kari, voit kommentoida diaa valitsemalla sen ja lisäämällä kommentin. Järjestys, minuutit ja vetäjät ovat yhä ehdotuksia."
   }
  },
- "designSystems": [],
- "at": null
+ "order": [
+  "Main.dc.html",
+  "dia-02-idea.dc.html",
+  "dia-03-maaritelma.dc.html",
+  "dia-04-osallistujat.dc.html",
+  "dia-05-paiva.dc.html",
+  "dia-06-virtaama.dc.html",
+  "dia-07-osa1-demo.dc.html",
+  "dia-08-agenttidemo.dc.html",
+  "dia-09-h1.dc.html",
+  "dia-10-osa3-tiedot.dc.html",
+  "dia-11-h3.dc.html",
+  "dia-12-osa3-rajat.dc.html",
+  "dia-13-osa4-oma.dc.html",
+  "dia-14-linjasto.dc.html",
+  "dia-15-alustaton.dc.html",
+  "dia-16-asteikko.dc.html",
+  "dia-17-takoa.dc.html",
+  "dia-18-muutokset.dc.html",
+  "dia-19-tyokalut.dc.html",
+  "dia-20-matti.dc.html",
+  "dia-21-tyonjako.dc.html",
+  "sivu-alku.dc.html",
+  "sivu-osa-1.dc.html",
+  "sivu-osa-2.dc.html",
+  "sivu-osa-3a.dc.html",
+  "sivu-osa-3b.dc.html",
+  "sivu-osa-4.dc.html",
+  "sivu-lisaharjoitukset.dc.html",
+  "sivu-aineisto.dc.html",
+  "sivu-kouluttaja.dc.html",
+  "sivu-kasikirjoitus-1.dc.html",
+  "sivu-kasikirjoitus-2.dc.html",
+  "sivu-kasikirjoitus-3.dc.html",
+  "luento-01.dc.html",
+  "luento-02.dc.html",
+  "luento-03.dc.html",
+  "luento-04.dc.html",
+  "luento-05.dc.html",
+  "luento-06.dc.html",
+  "luento-07.dc.html",
+  "luento-08.dc.html",
+  "luento-09.dc.html",
+  "luento-10.dc.html",
+  "luento-11.dc.html",
+  "luento-12.dc.html",
+  "luento-13.dc.html",
+  "luento-14.dc.html",
+  "luento-15.dc.html",
+  "luento-16.dc.html",
+  "luento-17.dc.html",
+  "luento-18.dc.html",
+  "luento-19.dc.html",
+  "luento-20.dc.html",
+  "luento-21.dc.html",
+  "luento-22.dc.html",
+  "luento-23.dc.html",
+  "luento-24.dc.html",
+  "luento-25.dc.html",
+  "luento-26.dc.html",
+  "luento-27.dc.html",
+  "luento-28.dc.html",
+  "luento-29.dc.html",
+  "luento-30.dc.html",
+  "luento-31.dc.html",
+  "luento-32.dc.html",
+  "luento-33.dc.html",
+  "luento-34.dc.html",
+  "luento-35.dc.html",
+  "luento-36.dc.html",
+  "luento-37.dc.html"
+ ],
+ "pages": [
+  {
+   "id": "diat",
+   "name": "Diat"
+  },
+  {
+   "id": "sivusto",
+   "name": "Osallistujan sivusto"
+  },
+  {
+   "id": "luentodiat",
+   "name": "Luennoijan diat"
+  }
+ ],
+ "title": "Kehotteesta automaatioon"
 }

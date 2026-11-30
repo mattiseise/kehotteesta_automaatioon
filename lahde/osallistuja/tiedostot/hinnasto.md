@@ -1,4 +1,4 @@
-# Virtaama Oy:n hinnasto
+# Soljuma Oy:n hinnasto
 
 Voimassa 1.8.2026–31.7.2027.
 
@@ -29,4 +29,4 @@ Hintaan sisältyy 30 minuutin alkukartoituspuhelu ennen koulutusta, koulutusmate
 
 ## Yhteystiedot
 
-Yhteydenotot: asiakaskoordinaattori Riikka Lahtela, riikka.lahtela@virtaama.example
+Yhteydenotot: asiakaskoordinaattori Riikka Lahtela, riikka.lahtela@soljuma.example

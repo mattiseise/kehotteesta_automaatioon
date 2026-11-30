@@ -9,7 +9,7 @@ Avaa uusi keskustelu, jotta raakateksti ei ole enää mukana. Kopioi pyyntö ja 
 ## Nämä kohdat voit muokata
 
 - **Somekanava.** Kolmannen version otsikossa lukee KIRJOITA TÄHÄN KANAVA. Kirjoita sen tilalle kanava, jota itse käytät: Instagram, Facebook tai LinkedIn.
-- **Tavoitteet.** Jokaisen version alussa on rivi "Tavoite". Siinä kerrotaan yhdellä virkkeellä, mitä lukijan halutaan saavan tekstistä tai tekevän sen luettuaan. Pyynnön tavoitteet on kirjoitettu Virtaaman uudelle palvelulle. Kun käytät pyyntöä omaan palveluusi, kirjoita tilalle omat tavoitteesi.
+- **Tavoitteet.** Jokaisen version alussa on rivi "Tavoite". Siinä kerrotaan yhdellä virkkeellä, mitä lukijan halutaan saavan tekstistä tai tekevän sen luettuaan. Pyynnön tavoitteet on kirjoitettu Soljuman uudelle palvelulle. Kun käytät pyyntöä omaan palveluusi, kirjoita tilalle omat tavoitteesi.
 - **Kanavat.** Kohdassa "VERSIOT" on neljä kanavaa. Poista ne, joita et käytä, tai lisää oma kanavasi samalla tavalla: nimi, pituus ja se, mitä lukijan pitää saada tekstistä.
 - **Sävy.** Sääntö 6 pyytää asiallista ja selkeää sävyä ja sinuttelua. Muuta se oman organisaatiosi tavan mukaiseksi.
 - **Pituudet.** Jokaisen version sanamäärä on pyynnössä. Muuta sitä, jos kanavasi vaatii lyhyemmän tai pidemmän tekstin.

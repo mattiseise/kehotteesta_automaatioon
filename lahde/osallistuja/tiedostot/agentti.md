@@ -1,20 +1,20 @@
 # Oman agentin määrityspohja
 
-Tällä pohjalla kirjoitat agentin määrityksen omaan työhösi. Määrityksessä on kuusi osaa: tehtävä, toimintalogiikka, tietopohja, rajat, tulostemuoto ja testit. Täytetty malli samasta pohjasta on tiedostossa "agentti-virtaama.md".
+Tällä pohjalla kirjoitat agentin määrityksen omaan työhösi. Määrityksessä on kuusi osaa: tehtävä, toimintalogiikka, tietopohja, rajat, tulostemuoto ja testit. Täytetty malli samasta pohjasta on tiedostossa "agentti-soljuma.md".
 
 Määrityksen osat ovat tässä tiedostossa koodilohkoissa, yksi osa kussakin. Koodilohko alkaa rivistä, jolla on kolme heittomerkin näköistä merkkiä ja sana text, ja päättyy riviin, jolla on pelkästään samat kolme merkkiä. Kopioi näiden kahden rivin välissä oleva teksti ja jätä itse rivit kopioimatta. Jos ohjelmasi näyttää koodilohkon harmaana laatikkona, kopioi laatikon sisältö.
 
 **Näin täytät pohjan.** Voit täyttää pohjan kahdella tavalla. Voit kirjoittaa itse omat tietosi isoin kirjaimin kirjoitettujen rivien tilalle osa kerrallaan. Voit myös antaa tekoälyn haastatella sinua. Tiedostossa "agenttiaihiot.md" on haastattelukehote, jolla tekoäly kysyy tarvittavat tiedot yksi kerrallaan ja kirjoittaa määrityksen näillä samoilla kuudella otsikolla. Lue tekoälyn kirjoittama määritys aina itse ja korjaa se, koska sinä tunnet oman työsi.
 
-**Näin viet määrityksen projektiin.** Luo palveluusi projekti. Kopioi viiden ensimmäisen osan koodilohkot tässä järjestyksessä ja liitä ne peräkkäin projektin ohjeisiin. Lisää sitten tietopohja sen mukaan, mikä palvelussasi onnistuu. Kuudetta osaa eli testejä ei liitetä minnekään.
+**Näin viet määrityksen projektiin.** Luo palveluusi projekti. Kopioi viiden ensimmäisen osan koodilohkot tässä järjestyksessä ja liitä ne peräkkäin projektin ohjeisiin. Lisää sitten tietopohja sen mukaan, mikä palvelussasi onnistuu. Kuudetta osaa eli testejä ei liitetä minnekään. Viidessä liitettävässä osassa saa olla yhteensä enintään 6 000 merkkiä, jotta korjausvirkkeille ja lyhyelle tietopohjalle jää tilaa. ChatGPT:n projektin ohjeisiin mahtuu 8 000 merkkiä. Jos painike Tallenna ei toimi, teksti on liian pitkä.
 
 **Mihin tietopohja laitetaan.** Kokeile näitä kolmea tapaa tässä järjestyksessä ja käytä ensimmäistä, joka palvelussasi onnistuu.
 
 1. Lisää tietopohjasi projektiin tiedostona. Jos tiedostoja on useita ja palvelusi rajoittaa niiden määrää, yhdistä ne ensin yhdeksi tiedostoksi.
-2. Jos tiedostoa ei voi lisätä, avaa tiedosto, kopioi sen koko teksti ja liitä se projektin ohjeisiin agentin määrityksen perään. Kirjoita tekstin yläpuolelle omalle rivilleen otsikko TIETOPOHJAN TEKSTI.
+2. Jos tiedostoa ei voi lisätä, avaa tiedosto, kopioi sen koko teksti ja liitä se projektin ohjeisiin agentin määrityksen perään. Kirjoita tekstin yläpuolelle omalle rivilleen otsikko TIETOPOHJAN TEKSTI. ChatGPT:n projektin ohjeisiin mahtuu 8 000 merkkiä. Jos määritys ja tietopohja eivät mahdu sinne yhdessä eli painike Tallenna ei toimi, siirry kolmanteen tapaan.
 3. Jos teksti ei mahdu projektin ohjeisiin, liitä se jokaisen uuden keskustelun ensimmäiseen viestiin ennen työtä, jonka annat agentille. Kirjoita tekstin yläpuolelle sama otsikko ja työn yläpuolelle oma otsikko, esimerkiksi ASIAKKAAN VIESTI, jotta agentti erottaa ne toisistaan.
 
-Ensimmäisestä testistäsi näet, käyttääkö agentti tietopohjaa. Vastauksessa pitää olla oikea tieto ja lähde, josta tieto on. Virtaaman agentissa testi 1 antaa hinnan 2 380 € ja nimeää lähteeksi hinnaston.
+Ensimmäisestä testistäsi näet, käyttääkö agentti tietopohjaa. Vastauksessa pitää olla oikea tieto ja lähde, josta tieto on. Soljuman agentissa testi 1 antaa hinnan 2 380 € ja nimeää lähteeksi hinnaston.
 
 **Mitä agentti tekee itse.** Projektissa oleva agentti toimii vain silloin, kun annat sille työn. Se ei avaa tiedostoja koneeltasi eikä lähetä mitään. Saman määrityksen voi antaa sellaisenaan agentille, jolla on työkalut.
 
@@ -22,7 +22,7 @@ Ensimmäisestä testistäsi näet, käyttääkö agentti tietopohjaa. Vastaukses
 
 **Nämä kohdat voit muokata.** Tässä pohjassa saat muokata kaikkea. Isoin kirjaimin kirjoitetut rivit sinun pitää täyttää itse. Valmiiksi kirjoitetut virkkeet ovat sääntöjä, jotka sopivat useimpiin agentteihin, joten poista niistä vain ne, jotka eivät sovi omaan työhösi. Vaiheita saa olla neljästä kuuteen.
 
-**Näitä älä muuta.** Pidä kuusi otsikkoa ja niiden järjestys ennallaan, jotta voit verrata omaa määritystäsi Virtaaman malliin osa kerrallaan. Pidä toimintalogiikassa aina vaihe, jossa agentti pysähtyy pyytämään hyväksyntäsi.
+**Näitä älä muuta.** Pidä kuusi otsikkoa ja niiden järjestys ennallaan, jotta voit verrata omaa määritystäsi Soljuman malliin osa kerrallaan. Pidä toimintalogiikassa aina vaihe, jossa agentti pysähtyy pyytämään hyväksyntäsi.
 
 ## Tehtävä
 

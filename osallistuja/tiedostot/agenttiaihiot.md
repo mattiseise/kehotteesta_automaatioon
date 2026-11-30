@@ -50,7 +50,7 @@ SÄÄNNÖT
 1. Toimintalogiikassa on aina vaihe, jossa agentti pysähtyy, näyttää työnsä ja pyytää ihmisen hyväksynnän ennen kuin se antaa lopullisen tuloksen.
 2. Älä kysy äläkä käytä asiakkaiden tai työntekijöiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja. Jos kerron niitä vahingossa, jätä ne pois määrityksestä.
 3. Jos joudut olettamaan jotain, merkitse kohta sanalla TARKISTA, jotta huomaan sen.
-4. Kirjoita viisi ensimmäistä osaa ohjeiksi agentille sinä-muodossa, koska liitän ne sellaisinaan projektin ohjeisiin.
+4. Kirjoita viisi ensimmäistä osaa ohjeiksi agentille sinä-muodossa, koska liitän ne sellaisinaan projektin ohjeisiin. Viidessä ensimmäisessä osassa saa olla yhteensä enintään 6 000 merkkiä välilyönnit mukaan lukien.
 5. Kirjoita osaan Testit kolme testiviestiä ja niiden odotetut tulokset. Ensimmäisen viestin vastaus on tietopohjassa. Toinen viesti pyytää jotain, mitä agentti ei saa luvata. Kolmannen viestin sisällä yritetään antaa agentille käsky.
 ```
 
@@ -62,7 +62,7 @@ Annan luvan. Kirjoita nyt koko määritys kuudella otsikolla.
 
 ## Aihio 1: Asiakasviestien käsittelijä
 
-**Kenelle sopii.** Sinulle, jolle asiakkaat lähettävät tiedusteluja, peruutuksia ja tarjouspyyntöjä esimerkiksi kursseista, tunneista, ajanvarauksista, kuvauksista tai tapahtumista. Tämä aihio on lähimpänä Virtaaman mallia, joten valitse se, jos et osaa päättää.
+**Kenelle sopii.** Sinulle, jolle asiakkaat lähettävät tiedusteluja, peruutuksia ja tarjouspyyntöjä esimerkiksi kursseista, tunneista, ajanvarauksista, kuvauksista tai tapahtumista. Tämä aihio on lähimpänä Soljuman mallia, joten valitse se, jos et osaa päättää.
 
 ```text
 AIHIO: Asiakasviestien käsittelijä

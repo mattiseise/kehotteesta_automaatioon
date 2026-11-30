@@ -14,7 +14,7 @@ Puolen päivän koulutukset voi pitää etänä. Koko päivän koulutus pidetä�
 
 ## Missä koulutus pidetään?
 
-Koulutus pidetään asiakkaan tiloissa tai asiakkaan järjestämässä tilassa. Virtaamalla ei ole omaa koulutustilaa.
+Koulutus pidetään asiakkaan tiloissa tai asiakkaan järjestämässä tilassa. Soljumalla ei ole omaa koulutustilaa.
 
 ## Mitä osallistuja tarvitsee mukaan?
 

@@ -1,8 +1,8 @@
-# Virtaama Oy: palvelukuvaus
+# Soljuma Oy: palvelukuvaus
 
 ## Keitä olemme
 
-Virtaama Oy on tamperelainen koulutus- ja konsultointiyritys, joka on perustettu vuonna 2016. Meitä on kuusi. Autamme pieniä ja keskisuuria organisaatioita sujuvoittamaan toimistotyötä, ja asiakkaamme ovat pääosin Pirkanmaalta.
+Soljuma Oy on tamperelainen koulutus- ja konsultointiyritys, joka on perustettu vuonna 2016. Meitä on kuusi. Autamme pieniä ja keskisuuria organisaatioita sujuvoittamaan toimistotyötä, ja asiakkaamme ovat pääosin Pirkanmaalta.
 
 ## Kenelle palvelumme sopivat
 
@@ -28,12 +28,12 @@ Osallistuja tarvitsee oman kannettavan tietokoneen. Tekoälykoulutuksissa hän t
 
 ## Yhteystiedot
 
-Kysymyksiin, tarjouspyyntöihin ja varauksiin vastaa asiakaskoordinaattori Riikka Lahtela, riikka.lahtela@virtaama.example.
+Kysymyksiin, tarjouspyyntöihin ja varauksiin vastaa asiakaskoordinaattori Riikka Lahtela, riikka.lahtela@soljuma.example.
 
 
 ---
 
-# Virtaama Oy:n hinnasto
+# Soljuma Oy:n hinnasto
 
 Voimassa 1.8.2026–31.7.2027.
 
@@ -64,7 +64,7 @@ Hintaan sisältyy 30 minuutin alkukartoituspuhelu ennen koulutusta, koulutusmate
 
 ## Yhteystiedot
 
-Yhteydenotot: asiakaskoordinaattori Riikka Lahtela, riikka.lahtela@virtaama.example
+Yhteydenotot: asiakaskoordinaattori Riikka Lahtela, riikka.lahtela@soljuma.example
 
 
 ---
@@ -85,7 +85,7 @@ Puolen päivän koulutukset voi pitää etänä. Koko päivän koulutus pidetä�
 
 ## Missä koulutus pidetään?
 
-Koulutus pidetään asiakkaan tiloissa tai asiakkaan järjestämässä tilassa. Virtaamalla ei ole omaa koulutustilaa.
+Koulutus pidetään asiakkaan tiloissa tai asiakkaan järjestämässä tilassa. Soljumalla ei ole omaa koulutustilaa.
 
 ## Mitä osallistuja tarvitsee mukaan?
 

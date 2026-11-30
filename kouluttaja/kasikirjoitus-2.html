@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="fi">
-<head>
+<head><link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png"><link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Diojen käsikirjoitukset (2/3)</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <style>
-body{margin:0;background:#150427}
-.kv{--pinta:#150427;--paperi:#210A3A;--kirkas:#FFFFFF;--teksti:#FFFFFF;--himmea:#CFC9DC;--viiva:#3D2460;--koodi:#0F021A;--koodi-teksti:#F4F2F8;--o0:#5F596C;--o1:#6B4FD8;--o2:#96650A;--o3:#0F766E;--o4:#B4235A;--o0t:#CFC9DC;--o1t:#B9A6FF;--o2t:#E8B648;--o3t:#56D3C6;--o4t:#F590B4;--fontti:"Montserrat", "Segoe UI", Arial, sans-serif;--mono:ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;color-scheme:dark;background:var(--pinta);color:var(--teksti);font-family:var(--fontti);font-size:17px;line-height:1.6;padding:28px 16px 64px}
+body{margin:0;background:#F2F2F2}
+.kv{--pinta:#F2F2F2;--paperi:#FFFFFF;--kirkas:#FFFFFF;--teksti:#1A0530;--himmea:#4A4257;--viiva:#D9D6DE;--koodi:#1A0530;--koodi-teksti:#F2F2F2;--o0:#5F596C;--o1:#6B4FD8;--o2:#96650A;--o3:#0F766E;--o4:#B4235A;--o0t:#4A4257;--o1t:#5A3FC4;--o2t:#7F5400;--o3t:#0C665F;--o4t:#A01D4F;--fontti:"Montserrat", "Segoe UI", Arial, sans-serif;--mono:ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;color-scheme:light;background:var(--pinta);color:var(--teksti);font-family:var(--fontti);font-size:17px;line-height:1.6;padding:28px 16px 64px}
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -61,7 +61,7 @@ h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
   .valitsin .nimi { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 .tunnus { background: var(--osa); color: var(--kirkas); padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 10px; }
-.tunnus .pieni { color: var(--kirkas); opacity: 0.9; }
+.tunnus .pieni { color: var(--kirkas); }
 .tunnus h2 { font-size: clamp(34px, 7vw, 52px); }
 .tunnus p { font-size: 19px; max-width: 48ch; }
 .tunnus p.pieni { font-size: 14px; }
@@ -175,7 +175,7 @@ figure.kuva img { display: block; max-width: 100%; height: auto; }
 @media (max-width: 520px) { .lisaa dl { grid-template-columns: 1fr; gap: 2px; } .lisaa dd { margin-bottom: 8px; } }
 
 .seuraavaksi { background: var(--osa); color: var(--kirkas); padding: 18px 28px; display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
-.seuraavaksi .pieni { color: var(--kirkas); opacity: 0.9; }
+.seuraavaksi .pieni { color: var(--kirkas); }
 .seuraavaksi p { font-size: 18px; font-weight: 600; max-width: 56ch; }
 .seuraavaksi p.pieni { font-size: 14px; }
 a.seuraavaksi:hover { filter: brightness(1.1); }
@@ -275,7 +275,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <td>Tehtävä 2: Kysy hintaa ilman hinnastoa</td>
 <td>20–25</td>
 <td>Kari vetää, Matti kiertää neuvomassa</td>
-<td>Kysy tekoälyltä Virtaaman koulutuspäivän hintaa antamatta sille hinnastoa. Vertaa vastausta sitten hinnastoon.</td>
+<td>Kysy tekoälyltä Soljuman koulutuspäivän hintaa antamatta sille hinnastoa. Vertaa vastausta sitten hinnastoon.</td>
 </tr>
 <tr>
 <td>7</td>
@@ -283,7 +283,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <td>Mistä vastaus tuli?</td>
 <td>25–27</td>
 <td>Kari vetää</td>
-<td>Kenenkään vastaus ei tullut Virtaaman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot.</td>
+<td>Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot.</td>
 </tr>
 <tr>
 <td>8</td>
@@ -347,7 +347,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <td>Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä</td>
 <td>23–35</td>
 <td>Matti ja Kari kiertävät neuvomassa</td>
-<td>Tee ohjeeseen yksi muutos, tallenna ohje ja kokeile sitä toisella viestillä. Älä vielä vaihda Virtaaman taustatietoja omiin.</td>
+<td>Tee ohjeeseen yksi muutos, tallenna ohje ja kokeile sitä toisella viestillä. Älä vielä vaihda Soljuman taustatietoja omiin.</td>
 </tr>
 <tr>
 <td>14</td>
@@ -456,7 +456,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <tr>
 <td>23</td>
 <td>Tehtävä</td>
-<td>Tehtävä 1: Rakenna Virtaaman asiakasviestiagentti</td>
+<td>Tehtävä 1: Rakenna Soljuman asiakasviestiagentti</td>
 <td>2–20</td>
 <td>Matti aloittaa, sitten molemmat kiertävät neuvomassa</td>
 <td>Liitä määritys projektin ohjeisiin, lisää tietopohja lähteisiin ja anna agentille ensimmäinen asiakasviesti. Vertaa agentin työtä aamun tulosteeseen.</td>
@@ -563,7 +563,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <td>Yhdestä asemasta linjastoon</td>
 <td>83–85</td>
 <td>Matti vetää</td>
-<td>Osallistujat rakensivat tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Virtaaman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan.</td>
+<td>Osallistujat rakensivat tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Soljuman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan.</td>
 </tr>
 <tr>
 <td>35</td>

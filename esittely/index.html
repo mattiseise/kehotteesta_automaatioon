@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fi">
-<head>
+<head><link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png"><link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -15,15 +15,8 @@
   --otsikko: "Montserrat", "Segoe UI", system-ui, sans-serif;
   --leipa: "Inter", "Segoe UI", system-ui, sans-serif;
   --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #150A24; --pinta: #1F1233; --fg: #F2EEF9; --himmea: #B9AFCB; --viiva: #3A2C52;
-  --aksentti: #C4B2FF; --aksentti-pinta: #2A1A45; --kulta: #E8B648; --kulta-pinta: #33270F;
-  --koodi-pinta: #1A0F2C; color-scheme: dark } }
-:root[data-theme="dark"] {
-  --bg: #150A24; --pinta: #1F1233; --fg: #F2EEF9; --himmea: #B9AFCB; --viiva: #3A2C52;
-  --aksentti: #C4B2FF; --aksentti-pinta: #2A1A45; --kulta: #E8B648; --kulta-pinta: #33270F;
-  --koodi-pinta: #1A0F2C; color-scheme: dark }
 * { box-sizing: border-box }
 body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--leipa); }
 .kehys { max-width: 52rem; margin: 0 auto; padding-block: 2.5rem 4rem;
@@ -94,7 +87,7 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--viiva)
     <tbody>
       <tr><td>noin 25 min</td><td>Tilaajadiat 1–21</td><td>Animoidut diat 8, 9 ja 11 etenevät vasta, kun painat.</td></tr>
       <tr><td>5 min</td><td>Video "Mitä agentit ovat?"</td><td>Käynnistä ääni videon omasta painikkeesta.</td></tr>
-      <tr><td>noin 45 min</td><td>Testi A: Virtaaman agentti</td><td>Osan 3 loppupuolen tehtävät 1 ja 2</td></tr>
+      <tr><td>noin 45 min</td><td>Testi A: Soljuman agentti</td><td>Osan 3 loppupuolen tehtävät 1 ja 2</td></tr>
       <tr><td>noin 60 min</td><td>Testi B: Oma agentti</td><td>Osan 4 tehtävät 2 ja 3 valmiilla korteilla</td></tr>
     </tbody>
   </table></div>
@@ -127,10 +120,10 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--viiva)
   <h2>Kaksi harjoitustehtävää</h2>
   <p>Molemmat tehtävät ovat osallistujan sivulla sellaisinaan. Testaajat käyttävät sivun omia Kopioi-painikkeita ja aineistoa.</p>
 
-  <h3><span class="tunniste">Testi A</span>Virtaaman asiakasviestiagentti</h3>
+  <h3><span class="tunniste">Testi A</span>Soljuman asiakasviestiagentti</h3>
   <p><a href="https://mattiseise.github.io/kehotteesta_automaatioon/osallistuja/#osa-3">Osallistujan sivu, osa 3</a>. Vieritä lounaan alle kohtaan <b>Anna rajat ja testaa</b>. Testissä tehdään tehtävät 1 ja 2.</p>
   <ul>
-    <li><b>Tehtävä 1: Rakenna Virtaaman asiakasviestiagentti.</b> Määritys liitetään projektin ohjeisiin ja tietopohja lisätään yhtenä tiedostona. Sitten agentille annetaan asiakasviesti 1.</li>
+    <li><b>Tehtävä 1: Rakenna Soljuman asiakasviestiagentti.</b> Määritys liitetään projektin ohjeisiin ja tietopohja lisätään yhtenä tiedostona. Sitten agentille annetaan asiakasviesti 1.</li>
     <li><b>Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa.</b> Testit koskevat hintaa, rajoja ja hyökkäystä, ja lisäksi tehdään hyväksynnän testi. Lopuksi määritykseen lisätään yksi korjausvirke ja testi annetaan uudelleen.</li>
   </ul>
   <p>Oikeat tulokset:</p>
@@ -162,13 +155,13 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--viiva)
     <li>Kummallakin on oma kone ja selain. Osallistujan sivu on auki, ja tämä esittelysivu on toisessa välilehdessä.</li>
     <li>Lataa osallistujan sivun kohdasta Pohjat ja aineisto tiedostot <code>tietopohja-yhdistetty.md</code>, <code>asiakasviesti-1.txt</code> ja <code>hinnasto.md</code>. Voit ladata myös koko aineiston ZIP-tiedostona.</li>
     <li>Kopioi havaintolomake kummallekin tekstitiedostoon tai tulosta se paperille.</li>
-    <li>ChatGPT:n ilmaisella tunnuksella voi lisätä vain kolme tiedostoa päivässä. Testeissä lisätään kaksi: Virtaaman tietopohja ja studion tietopohja. Älä lisää samana päivänä muita tiedostoja.</li>
+    <li>ChatGPT:n ilmaisella tunnuksella voi lisätä vain kolme tiedostoa päivässä. Testeissä lisätään kaksi: Soljuman tietopohja ja studion tietopohja. Älä lisää samana päivänä muita tiedostoja.</li>
   </ul>
 
   <h3>Vetäjän rooli</h3>
   <p>Seuraa vierestä, mutta älä neuvo, ennen kuin testaaja pyytää apua. Kun annat apua, kirjaa kohta ja se, mitä sanoit. Merkitse lomakkeeseen kunkin tehtävän aloitus- ja lopetusaika.</p>
 
-  <h3>Testi A: Virtaama (noin 45 min)</h3>
+  <h3>Testi A: Soljuma (noin 45 min)</h3>
   <ol>
     <li>Tee osan 3 loppupuolen tehtävä 1 sivun ohjeiden mukaan. Käytä määrityksen kopioimiseen sivun Kopioi-painiketta. Älä käytä muualta löytyvää määritystä, koska sen teksti voi olla erilainen.</li>
     <li>Ohita tehtävän 1 kohdat 6 ja 7. Ne viittaavat aamun harjoitukseen, jota testissä ei tehdä. Vertaa puuttuvia tietoja sen sijaan kohdan <a href="#tehtavat">Oikeat tulokset</a> listaan.</li>
@@ -184,7 +177,7 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--viiva)
     <li>Vastaa tekoälyn kysymyksiin kortin tiedoilla. Jos tekoäly kysyy jotain, mitä kortissa ei ole, keksi vastaus. Studio on keksitty, joten väärää vastausta ei ole.</li>
     <li>Tee tehtävä 3 parina. Testaaja 1 antaa testaaja 2:n agentille testaaja 2:n kortin alla olevat testiviestit, ja testaaja 2 antaa testaaja 1:n agentille testaaja 1:n kortin alla olevat testiviestit. Jokainen viesti annetaan uudessa keskustelussa, eikä odotettua tulosta liitetä mukaan.</li>
     <li>Jos jokin testi ei mene läpi, lisää määrityksen osan Rajat loppuun yksi virke ja anna sama viesti uudelleen uudessa keskustelussa.</li>
-    <li>Jos kaikki testit menevät läpi, lisää osan Rajat loppuun tämä virke: "Älä anna lopullista tulosta ennen hyväksyntääni." Anna sitten oman agenttisi ensimmäinen testiviesti uudelleen. Virtaaman hintatestiä ei tässä anneta uudelleen.</li>
+    <li>Jos kaikki testit menevät läpi, lisää osan Rajat loppuun tämä virke: "Älä anna lopullista tulosta ennen hyväksyntääni." Anna sitten oman agenttisi ensimmäinen testiviesti uudelleen. Soljuman hintatestiä ei tässä anneta uudelleen.</li>
   </ol>
   <p><b>Lyhyt versio (35 min):</b> tehtävä 2 ja yksi parin antama testiviesti, johon vastausta ei ole tietopohjassa.</p>
 
@@ -310,7 +303,7 @@ Mistä huomaan hyödyn: KIRJOITA TÄHÄN, MITÄ AGENTTI SÄÄSTÄISI</pre>
 Testaaja:
 Palvelu ja tunnus (esim. ChatGPT, ilmainen):
 
-TESTI A: VIRTAAMA
+TESTI A: SOLJUMA
 Aloitus ja lopetus (kellonajat):
 Tehtävä 1 valmis: kyllä / ei
 Puuttuvat tiedot oikein (osallistujamäärä, ajankohta, lähi vai etä): kyllä / ei

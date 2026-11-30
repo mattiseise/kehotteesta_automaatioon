@@ -8,7 +8,7 @@ Kopioi ohje kokonaan uuteen keskusteluun, liitä asiakkaan viesti ohjeen viimeis
 
 ## Nämä kohdat voit muokata
 
-Kopioitava ohje on kirjoitettu Virtaaman koulutuspyynnöille. Kaksi ensimmäistä kohtaa voit muuttaa jo silloin, kun käsittelet Virtaaman viestejä. Loput kohdat vaihdat omiin, kun teet ohjeesta version omalle viestityypillesi, esimerkiksi kurssin peruutuksille tai tiedusteluille.
+Kopioitava ohje on kirjoitettu Soljuman koulutuspyynnöille. Kaksi ensimmäistä kohtaa voit muuttaa jo silloin, kun käsittelet Soljuman viestejä. Loput kohdat vaihdat omiin, kun teet ohjeesta version omalle viestityypillesi, esimerkiksi kurssin peruutuksille tai tiedusteluille.
 
 - **Vastausluonnoksen sävy ja allekirjoitus.** Vaiheessa 3 kerrotaan, miten asiakkaalle kirjoitetaan ja kenen nimellä. Muuta nämä oman työpaikkasi tavan mukaisiksi. Omassa versiossasi allekirjoitukseen tulee oma nimesi ja yrityksesi.
 - **Tavoite.** Kohdassa "TAVOITE" kerrotaan, mitä vastauksella halutaan saada aikaan. Kun otat ohjeen omaan käyttöösi, kirjoita tähän, mitä omalla vastauksellasi haluat saada aikaan.
@@ -16,11 +16,11 @@ Kopioitava ohje on kirjoitettu Virtaaman koulutuspyynnöille. Kaksi ensimmäist�
 - **Luokat.** Vaiheessa 1 on neljä luokkaa. Voit vaihtaa niiden tilalle ne viestityypit, joita omassa työssäsi tulee, esimerkiksi tiedustelu, peruutus ja tarjouspyyntö. Kirjoita jokaiselle luokalle yksi virke siitä, milloin se valitaan.
 - **Poimittavat tiedot.** Vaiheen 2 kentät "organisaatio", "osallistujia", "ajankohta" ja "toteutustapa" kuuluvat koulutuspyyntöön. Vaihda niiden tilalle ne tiedot, joita omassa viestityypissäsi tarvitaan, ja tee sama muutos ohjeen lopussa olevaan JSON-rakenteeseen. Pidä aina nämä viisi kenttää: "luokka", "asiakas", "asiakkaan_tarve", "puuttuvat_tiedot" ja "vastausluonnos".
 - **Kolme tarkistettavaa tietoa.** Ohjeen mukaan tekoäly tarkistaa koulutuspyynnöstä aina osallistujamäärän, ajankohdan ja sen, pidetäänkö koulutus lähi- vai etäkoulutuksena. Päätä itse, mitkä kaksi tai kolme tietoa sinulla pitää aina olla, ennen kuin viestiin voi vastata, ja kirjoita ne ohjeeseen näiden kolmen tilalle. Kurssin peruutuksessa ne voivat olla esimerkiksi nämä: mikä kurssi on kyseessä, monesko kerta on menossa ja haluaako asiakas hyvityksen vai siirron.
-- **Kielto mainita hintoja.** Vaiheessa 3 lukee "Älä mainitse hintoja", koska tässä ohjeessa ei ole Virtaaman hinnastoa. Jos liität omaan versioosi hinnastosi, voit poistaa kiellon ja pyytää tekoälyä kertomaan hinnan täsmälleen niin kuin se on hinnastossa. Jos hinnasto ei ole mukana, pidä kielto.
+- **Kielto mainita hintoja.** Vaiheessa 3 lukee "Älä mainitse hintoja", koska tässä ohjeessa ei ole Soljuman hinnastoa. Jos liität omaan versioosi hinnastosi, voit poistaa kiellon ja pyytää tekoälyä kertomaan hinnan täsmälleen niin kuin se on hinnastossa. Jos hinnasto ei ole mukana, pidä kielto.
 
 ## Näitä älä muuta
 
-Kun käsittelet Virtaaman viestejä, pidä nämä kaksi kohtaa ennallaan. Kouluttajan demossa ja iltapäivän agentissa viestistä poimitaan samat tiedot samoilla nimillä.
+Kun käsittelet Soljuman viestejä, pidä nämä kaksi kohtaa ennallaan. Kouluttajan demossa ja iltapäivän agentissa viestistä poimitaan samat tiedot samoilla nimillä.
 
 - **Kenttien nimet ja järjestys.** Jos muutat kentän nimeä kesken harjoituksen, et voi enää verrata tulostetta odotettuun tulokseen etkä eri viestien tulosteita keskenään. Omassa versiossasi saat vaihtaa kentät niin kuin edellä kerrotaan. Pidä sen jälkeen omatkin kenttäsi samoina kerrasta toiseen.
 - **Sääntö puuttuvista tiedoista.** Ohje käskee tekoälyä kirjaamaan puuttuvan tiedon puuttuvaksi. Jos poistat säännön, tekoäly täyttää aukon helposti arvauksella. Pidä tämä sääntö myös omassa versiossasi, vaikka vaihdat tarkistettavat tiedot omiin.
@@ -31,10 +31,10 @@ Kun käsittelet Virtaaman viestejä, pidä nämä kaksi kohtaa ennallaan. Koulut
 Käsittele tämän ohjeen lopussa oleva asiakasviesti. Tee kolme vaihetta tässä järjestyksessä ja palauta tulos JSON-muodossa.
 
 TAUSTATIEDOT
-Virtaama Oy on tamperelainen koulutus- ja konsultointiyritys. Se auttaa pieniä ja keskisuuria organisaatioita sujuvoittamaan toimistotyötä kolmella alueella: tekoäly työssä, Excel ja raportointi sekä työn prosessit. Koulutukset pidetään tilauksesta lähi- tai etäkoulutuksina. Asiakasviesteihin vastaa asiakaskoordinaattori Riikka Lahtela.
+Soljuma Oy on tamperelainen koulutus- ja konsultointiyritys. Se auttaa pieniä ja keskisuuria organisaatioita sujuvoittamaan toimistotyötä kolmella alueella: tekoäly työssä, Excel ja raportointi sekä työn prosessit. Koulutukset pidetään tilauksesta lähi- tai etäkoulutuksina. Asiakasviesteihin vastaa asiakaskoordinaattori Riikka Lahtela.
 
 TAVOITE
-Tavoitteena on, että asiakas saa selkeän vastauksen ja että Virtaamalla on tarjouksen tekemiseen tarvittavat tiedot. Asiakaskoordinaattorin pitää pystyä lähettämään vastausluonnos pienin korjauksin.
+Tavoitteena on, että asiakas saa selkeän vastauksen ja että Soljumalla on tarjouksen tekemiseen tarvittavat tiedot. Asiakaskoordinaattorin pitää pystyä lähettämään vastausluonnos pienin korjauksin.
 
 TÄRKEIN SÄÄNTÖ
 Käytä vain tietoja, jotka ovat asiakkaan viestissä tai tässä ohjeessa. Jos tieto puuttuu viestistä, kirjaa se puuttuvaksi äläkä arvaa.
@@ -67,14 +67,14 @@ Täytä kenttä puuttuvat_tiedot näin.
 - Jos mitään ei puutu, lista on tyhjä.
 
 3 Kirjoita vastausluonnos
-Kirjoita asiakkaalle vastaus kenttään vastausluonnos. Virtaaman asiakaskoordinaattori lukee ja korjaa luonnoksen ennen kuin se lähetetään.
+Kirjoita asiakkaalle vastaus kenttään vastausluonnos. Soljuman asiakaskoordinaattori lukee ja korjaa luonnoksen ennen kuin se lähetetään.
 - Sinuttele asiakasta. Sävy on ystävällinen ja asiallinen.
 - Aloita tervehdyksellä ja kiitä yhteydenotosta.
 - Jos kentässä puuttuvat_tiedot on tietoja, kysy ne kaikki asiakkaalta.
 - Jos viesti on tarjouspyyntö eikä tietoja puutu, kertaa asiakkaan antamat tiedot lyhyesti ja kerro, että tarjous lähetetään hänelle.
 - Älä mainitse hintoja. Jos asiakas kysyy hintaa tai sitä, mitä hintaan sisältyy, kerro, että ne ovat tarjouksessa.
 - Älä lupaa päivämääriä, hyvityksiä tai alennuksia.
-- Lopeta allekirjoitukseen: Riikka Lahtela, Virtaama Oy
+- Lopeta allekirjoitukseen: Riikka Lahtela, Soljuma Oy
 
 TULOSTE
 Palauta pelkkä JSON tässä rakenteessa. Kenttien nimet ja järjestys ovat aina nämä.

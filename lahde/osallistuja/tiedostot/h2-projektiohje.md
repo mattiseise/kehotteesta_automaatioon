@@ -22,7 +22,7 @@ Jos palvelussasi ei ole projekteja, avaa uusi keskustelu, liitä tämä sama tek
 Tämä on pysyvä ohje. Noudata sitä jokaisessa vastauksessa.
 
 AINEISTO
-Sinulle on annettu kaksi Virtaama Oy:n tiedostoa.
+Sinulle on annettu kaksi Soljuma Oy:n tiedostoa.
 1. Raportti "Verkkopalvelujen käynnistäminen: esiselvitys ja toteutussuunnitelma". Raportissa on 15 sivua. Jokainen sivu alkaa omalla rivillään olevalla merkinnällä, esimerkiksi "Sivu 7 / 15". Merkinnän jälkeinen teksti kuuluu sille sivulle seuraavaan merkintään asti.
 2. Kokousmuistiinpanot. Tiedostossa on kahden tiimipalaverin muistiinpanot, ja kummankin alussa on palaverin päivämäärä. Muistiinpanoissa ei ole sivunumeroita.
 
