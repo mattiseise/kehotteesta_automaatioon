@@ -9,7 +9,7 @@ Tässä käsikirjoituksessa kuvataan diat, jotka kuuluvat päivän uuteen neljä
 - Päivässä on nyt neljä osaa, kun aiemmin osioita oli seitsemän. Lounas jakaa osan 3 kahtia, joten diat on jaettu viiteen jaksoon.
 - Agentin määritelmä on päivän keskiössä. Jokainen osa alkaa määritelmällä, ja kussakin osassa käsitellään yhtä sen kohtaa.
 - Demo siirtyi iltapäivästä aamuun. Se näyttää heti, mitä määritelmä tarkoittaa.
-- Dioja on 36, kun niitä oli ennen 45.
+- Tässä käsikirjoituksessa on 42 diaa.
 - Pois jäivät portaikko (kuva päivän viidestä askelmasta kehotepohjasta agenttiin), itsenäisyyden asteikko ja luonnoksen 3 osion 5 teoriajakso. Vanha osio 4, jossa yhdestä lähteestä tehtiin neljä sisältöä, siirtyi lisäharjoituksiin.
 
 ## Periaatteet
@@ -18,10 +18,10 @@ Tässä käsikirjoituksessa kuvataan diat, jotka kuuluvat päivän uuteen neljä
 - **Yksi tärkein viesti osaa kohden.** Ennen tehtävää kerrotaan yhdellä lauseella, miksi se tehdään. Purun lopuksi kouluttaja sanoo ääneen osan tärkeimmän viestin.
 - **Tehtävädia näkyy koko tehtävän ajan.** Siinä näkyvät tehtävän nimi ja aika, mistä tietää onnistuneensa ja mistä kohdasta sivustoa tehtävä löytyy.
 - **Teoria kulkee tehtävien mukana.** Erillistä teoriajaksoa ei ole. Käsite nimetään vasta, kun osallistuja on nähnyt ilmiön. Poikkeus on agentin määritelmä. Se annetaan heti alussa, ja demo näyttää, mitä se tarkoittaa.
-- **Käsi ylös ennen kuin jatketaan.** Kun vaihe on tehty yhdessä, kouluttaja kysyy, kenellä jokin ei toimi, ja pyytää nostamaan käden. Hiljainen osallistuja ei pyydä apua itse.
+- **Käsi ylös ennen kuin jatketaan.** Kun vaihe on tehty yhdessä, kouluttaja kysyy, kenellä jokin ei toimi, ja pyytää nostamaan käden. Kaikki eivät pyydä apua oma-aloitteisesti.
 - **Ei tekijöiden omaa sanastoa.** Agenteista ei puhuta niiden nimillä, eikä osallistujien kanssa käytetä sanastoa, jota aineiston tekemisessä käytettiin.
 
-Dian tyyppi on Osan aloitus, Tehtävien tavoite, Tehtävä, Purku, Siirtymä, Kouluttaja näyttää tai Sisältö.
+Diat on jaettu seitsemään tyyppiin: Osan aloitus, Tehtävien tavoite, Tehtävä, Purku, Siirtymä, Kouluttaja näyttää ja Sisältö.
 
 ## Agentin määritelmä
 
@@ -29,7 +29,7 @@ Koko päivän käytetään yhtä määritelmää aina samassa muodossa:
 
 > Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi.
 
-Luonnoksen 3 määritelmästä tulee tarkennus. Agentit, joita päivän aikana käytetään, tekevät työn vaiheittain ja pysähtyvät pyytämään hyväksynnän. Tarkennus on osallistujan sanastossa, ja demo näyttää, miten se toimii.
+Luonnoksen 3 määritelmä jää tarkennukseksi. Päivän harjoituksissa agentit tekevät työn vaiheittain ja pysähtyvät pyytämään hyväksynnän. Tarkennus on osallistujan sanastossa, ja demo näyttää, miten se toimii.
 
 | Osa | Määritelmän kohta | Missä se sanotaan |
 |---|---|---|
@@ -42,18 +42,18 @@ Luonnoksen 3 määritelmästä tulee tarkennus. Agentit, joita päivän aikana k
 
 | Aika | Osa | Sisältö |
 |---|---|---|
-| 8.30–9.00 | Aloitus | Työkalut auki ja lyhyt lämmittely. |
-| 9.00–9.30 | 1. Mitä agentit ovat? | Kari kertoo agentin määritelmän (5 min). Kouluttajat näyttävät demon, jossa agentti käyttää tietokonetta (12 min). Demo puretaan, ja päivän neljä osaa esitellään (5 min). Osallistujat kokeilevat itse (8 min). |
+| 8.30–9.00 | Lämmittely | Osallistujat avaavat työkalut ja tekevät lyhyen lämmittelyn. |
+| 9.00–9.30 | 1. Mitä agentit ovat? | Kari kertoo agentin määritelmän (5 min). Kouluttajat näyttävät demon, jossa agentti käyttää tietokonetta (12 min). Kari purkaa demon ja esittelee päivän neljä osaa (3 min). Osallistujat tekevät hintatehtävän (5 min), purkavat sen (2 min) ja kirjaavat oman tehtävänsä (3 min). |
 | 9.30–10.15 | 2. Anna tehtävä | Kari esittelee TAKOAn (8 min). Osallistujat käsittelevät ensimmäisen asiakasviestin (tehtävä 1, 15 min) ja muokkaavat ohjetta (tehtävä 2, 12 min). Tehtävät puretaan yhdessä (10 min). |
 | 10.15–10.25 | Tauko | |
-| 10.25–11.30 | 3. Anna tiedot ja rajat, alkupuoli | Jokainen luo projektin ja tallentaa siihen ohjeen samaan tahtiin Matin kanssa (15 min). Osallistuja valitsee polun, ja tekoäly tekee dokumentista tehtävälistan tai analysoi taulukon (30 min). Tulos tarkistetaan ja puretaan (15 min). Lopuksi kerrotaan, miten lounaan jälkeen jatketaan (5 min). |
+| 10.25–11.30 | 3. Anna tiedot ja rajat, alkupuoli | Jokainen luo projektin ja tallentaa siihen ohjeen samaan tahtiin Matin kanssa (15 min). Osallistujat valitsevat polun: tekoäly tekee dokumentista tehtävälistan tai analysoi taulukon (30 min). Osallistujat viimeistelevät tarkistukset (5 min) ja purkavat tulokset (10 min). Lopuksi kerrotaan, miten lounaan jälkeen jatketaan (5 min). |
 | 11.30–12.15 | Lounas | |
-| 12.15–13.15 | 3. Anna tiedot ja rajat, loppupuoli | Osallistujat rakentavat Soljuman agentin valmiista määrityksestä ja lisäävät tietopohjan (20 min). He testaavat agenttia kolmella viestillä ja tekevät yhden korjauksen (25 min). Matti vetää, Kari esittää hankalaa asiakasta (10 min). Lopuksi tehtävät puretaan yhdessä (5 min). |
+| 12.15–13.15 | 3. Anna tiedot ja rajat, loppupuoli | Osallistujat rakentavat Soljuman agentin valmiista määrityksestä ja lisäävät tietopohjan (20 min). He testaavat agenttia kolmella viestillä (15 min). Kari esittää hankalaa asiakasta (10 min). Osallistujat korjaavat ohjetta ja toistavat testin (10 min). Lopuksi Matti purkaa tehtävät (5 min). |
 | 13.15–13.30 | Tauko | |
-| 13.30–14.45 | 4. Oma agentti | Osallistuja valitsee aiheen ja täyttää agenttikortin (15 min). Hän rakentaa oman agentin (35 min), testaa sen parin kanssa (20 min) ja korjaa yhden asian (10 min). |
+| 13.30–14.45 | 4. Oma agentti | Matti kertaa päivän aiheen (3 min). Osallistujat valitsevat aiheen ja täyttävät agenttikortin (7 min), rakentavat agentin (35 min), testaavat parin kanssa (20 min) ja korjaavat yhden asian (10 min). |
 | 14.45–15.00 | Lopetus | Kaksi osallistujaa esittelee agenttinsa. Kouluttajat näyttävät, miten yhdestä asemasta rakennetaan linjasto (agenttiputken luvut 1, 7 ja 8) ja milloin kannattaa käyttää yleisagenttia ja milloin linjastoa. Jokainen kirjoittaa korttiin yhden asian, jonka tekee seuraavan 30 päivän aikana. |
 
-Ajat ja minuutit ovat rungosta. Vetäjät ovat kouluttajan ohjeiden ehdotuksia. Tarkempi minuuttijako on alla diataulukoissa.
+Ajat vastaavat kouluttajan ohjeita. Alla olevat diataulukot näyttävät minuuttijaon ja ehdotetut vetäjät.
 
 ## Diat jaksoittain
 
@@ -64,10 +64,10 @@ Minuutit lasketaan jakson alusta.
 | Dia | Tyyppi | Otsikko | Min | Kuka | Sisältö |
 |---|---|---|---|---|---|
 | 1 | Sisältö | Kehotteesta automaatioon | 0–2 | Kari vetää | Kari toivottaa osallistujat tervetulleiksi ja esittelee yhdellä lauseella päivän aiheen ja kouluttajat. |
-| 2 | Sisältö | Mikä agentti on? | 2–5 | Kari vetää | Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Katsokaa demosta kolme asiaa: mikä tehtävä annettiin, mitä agentti teki itse ja missä ihminen päätti. |
-| 3 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 2–5 | Kari vetää | Ennen demoa Kari kertoo, mitä osan kolmesta tehtävästä opitaan. Demossa näet, mitä agentti tekee itse. Hintakysymyksessä näet, mistä tekoäly ottaa vastauksen ilman tietoja. Paperille kirjoitettu tehtävä on iltapäivällä oman agentin aihe. |
-| 4 | Kouluttaja näyttää | Demo: Agentti käyttää tietokonetta | 5–17 | Matti näyttää demon, Kari päättää hyväksyntäkohdassa | Agentti saa tavoitteen, tekee vaiheet itse ja pysähtyy pyytämään hyväksynnän. Matti näyttää demon suoraan ruudulta, eikä sen aikana näytetä diaa. |
-| 5 | Purku | Mitä näit? | 17–20 | Kari vetää | Kari kysyy, mikä tehtävä agentille annettiin, mitä se teki itse ja missä ihminen päätti. Lopuksi hän sanoo, että agentille annetaan tehtävä, mutta ei avaimia kaikkeen. Sen jälkeen hän kertoo, mistä agentti tehdään: kielimalli on vain aivot, ja agentiksi se muuttuu, kun sille annetaan muitakin asioita. |
+| 2 | Sisältö | Mikä agentti on? | 2–5 | Kari vetää | Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Katsokaa demosta kolme asiaa: mikä tehtävä annettiin, mitä agentti teki itse ja missä vaiheessa ihminen päätti. |
+| 3 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 2–5 | Kari vetää | Ennen demoa Kari kertoo, miksi osassa on kolme tehtävää. Demossa näet, mitä agentti tekee itse. Hintakysymyksessä näet, miten tekoäly vastaa ilman hinnastoa. Iltapäivällä käytät paperille kirjoittamaasi tehtävää oman agenttisi aiheena. |
+| 4 | Kouluttaja näyttää | Demo: Agentti käyttää tietokonetta | 5–17 | Matti näyttää demon, Kari päättää hyväksyntäkohdassa | Agentti saa tavoitteen, tekee vaiheet itse ja pysähtyy pyytämään hyväksyntää. Matti näyttää demon suoraan ruudulta, eikä sen aikana näytetä diaa. |
+| 5 | Purku | Mitä näit? | 17–20 | Kari vetää | Kari kysyy, mikä tehtävä agentille annettiin, mitä se teki itse ja missä vaiheessa ihminen päätti. Lopuksi Kari kertoo, että agentti saa tehtävän, muttei rajattomia oikeuksia. Kielimallin lisäksi agentti saa ohjeet, tiedot, työkalut ja rajat. |
 | 6 | Sisältö | Päivän neljä osaa | 17–20 | Kari vetää | Kari kertoo päivän neljä osaa lyhyesti. Ensin katsotaan, mitä agentit ovat. Sitten otetaan käyttöön ohjeet, joiden mukaan tekoäly tekee tehtävän. Sen jälkeen tekoälylle annetaan tiedot ja rajat. Lopuksi jokainen tekee oman agentin. |
 | 7 | Tehtävä | Tehtävä 2: Kysy hintaa ilman hinnastoa | 20–25 | Kari vetää, Matti kiertää neuvomassa | Kysy tekoälyltä Soljuman koulutuspäivän hintaa antamatta sille hinnastoa. Vertaa vastausta sitten hinnastoon. |
 | 8 | Purku | Mistä vastaus tuli? | 25–27 | Kari vetää | Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. |
@@ -81,40 +81,40 @@ Tärkein viesti: agentille voi antaa tehtävän hoidettavaksi, mutta ilman tieto
 |---|---|---|---|---|---|
 | 10 | Osan aloitus | Osa 2: Anna tehtävä | 0–1 | Kari vetää | Tässä osassa käsitellään määritelmän kohtaa ”antaa tehtävän”. Osan lopussa sinulla on tallessa oma käsittelyohje. |
 | 11 | Sisältö | TAKOA | 1–8 | Kari esittelee TAKOAn | Kari näyttää TAKOAn viisi vaihetta yhdellä kuvalla. Sitten hän näyttää, missä T ja A näkyvät käsittelyohjeessa, ja kertoo, miksi osallistuja kysyy puuttuvat tiedot asiakkaalta itse. |
-| 12 | Sisältö | Viestistä tulosteeksi | 8–9 | Matti vetää | Dia näyttää, miten asiakkaan viestistä tulee käsittelyohjeen avulla tuloste. Tulosteessa ovat aina samat kentät. |
-| 13 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 8–9 | Matti vetää | Matti kertoo, mitä osan kahdesta tehtävästä opitaan. Osallistuja kirjoittaa ensin itse, mitä viestistä puuttuu, ja näkee, arvaako tekoäly. Sitten hän muokkaa ohjetta ja huomaa, että tallennettu ohje antaa joka kerta samanmuotoisen tuloksen. |
-| 14 | Tehtävä | Tehtävä 1: Käsittele ensimmäinen asiakasviesti | 9–23 | Matti ja Kari kiertävät neuvomassa | Kirjoita ensin itse, mitä viestistä puuttuu. Käytä sitten käsittelyohjetta ja vertaa tulosta omaan listaasi. |
-| 15 | Tehtävä | Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä | 23–35 | Matti ja Kari kiertävät neuvomassa | Tee ohjeeseen yksi muutos, tallenna ohje ja kokeile sitä toisella viestillä. Älä vielä vaihda Soljuman taustatietoja omiin. |
+| 12 | Sisältö | Viestistä tulosteeksi | 7–8 | Matti vetää | Dia näyttää, miten asiakkaan viestistä tulee käsittelyohjeen avulla tuloste. Tulosteessa ovat aina samat kentät. |
+| 13 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 7–8 | Matti vetää | Matti kertoo, miksi osassa on kaksi tehtävää. Osallistuja kirjoittaa ensin itse, mitä viestistä puuttuu, ja näkee, arvaako tekoäly. Sitten hän muokkaa ohjetta ja huomaa, että tallennettu ohje auttaa pitämään tuloksen muodon samana. |
+| 14 | Tehtävä | Tehtävä 1: Käsittele ensimmäinen asiakasviesti | 8–23 | Matti ja Kari kiertävät neuvomassa | Kirjoita ensin itse, mitä viestistä puuttuu. Käytä sitten käsittelyohjetta ja vertaa tulosta omaan listaasi. |
+| 15 | Tehtävä | Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä | 23–35 | Matti ja Kari kiertävät neuvomassa | Tee ohjeeseen yksi muutos, tallenna ohje ja kokeile sitä toisella viestillä. Älä vielä vaihda Soljuman taustatietoja omiisi. |
 | 16 | Purku | Mitä viestistä puuttui? | 35–45 | Matti vetää | Kenen tekoäly arvasi puuttuvan tiedon? Mihin omaan viestiin käyttäisit tätä ohjetta? Tallennettu ohje on tapa antaa tehtävä. |
 
-Tärkein viesti: tallennettu ohje on tapa antaa tehtävä, ja sen avulla tulos on joka kerta samassa muodossa. Osallistuja kirjoittaa puuttuvat tiedot paperille ennen kuin antaa viestin tekoälylle, koska tekoälyn arvauksen huomaa vain, jos on itse lukenut viestin. Purussa kysytään aina, mihin omaan viestiin osallistuja käyttäisi ohjetta, vaikka purku lyhenisi. Jos TAKOAn esittely venyy, Matti aloittaa tehtävän 1 joka tapauksessa klo 9.38.
+Tärkein viesti: tallennettu ohje on tapa antaa tehtävä, ja sen avulla tulos on joka kerta samassa muodossa. Osallistuja kirjoittaa puuttuvat tiedot paperille ennen kuin antaa viestin tekoälylle, koska tekoälyn arvauksen huomaa vain, jos on itse lukenut viestin. Purussa kysytään aina, mihin omaan viestiin osallistuja käyttäisi ohjetta, vaikka purku lyhenisi. Matti aloittaa tehtävän 1 klo 9.38, vaikka TAKOAn esittely venyisi.
 
 ## Diat: Osa 3, alkupuoli: Anna tiedot 10.25–11.30
 
 | Dia | Tyyppi | Otsikko | Min | Kuka | Sisältö |
 |---|---|---|---|---|---|
 | 17 | Osan aloitus | Osa 3: Anna tiedot ja rajat | 0–1 | Matti vetää | Tässä osassa käsitellään määritelmän kohtaa ”hoidettavaksi”. Ennen lounasta tekoälylle annetaan tiedot. Lounaan jälkeen agentille annetaan rajat, ja se testataan. |
-| 18 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 0–1 | Matti vetää | Matti kertoo, mitä osan tehtävistä opitaan. Projektiin tallennettu ohje ja aineisto ovat käytössä jokaisessa keskustelussa. Polulla A tai B osallistuja tarkistaa itse, pitääkö tekoälyn tulos paikkansa. |
+| 18 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 0–1 | Matti vetää | Matti kertoo, mitä osan tehtävistä opitaan. Projektiin tallennettu ohje ja aineisto ovat käytössä jokaisessa keskustelussa. Kummallakin polulla osallistuja tarkistaa tekoälyn tuloksen itse. |
 | 19 | Kouluttaja näyttää | Tehtävä 1: Luo projekti ja tallenna siihen ohje | 1–15 | Matti näyttää heijastimella, Kari kiertää neuvomassa | Jokainen luo projektin omassa palvelussaan, tallentaa siihen ohjeen ja lisää raportin samaan tahtiin Matin kanssa. Matti näyttää askeleet ChatGPT:ssä. Askeleen 4 jälkeen hän näyttää Clauden näkymän ja kysyy, kenellä jokin ei toimi. |
-| 20 | Sisältö | Valitse polku | 15–16 | Matti vetää | Polulla A tekoäly tekee dokumentista tehtävälistan, ja polulla B se analysoi taulukon. Matti pyytää niitä, jotka valitsevat polun B, nostamaan käden. |
-| 21 | Tehtävä | Polku A: Tehtävälista ja tarkistus | 16–50 | Matti ohjaa polkua A | Tekoäly tekee listan tekijän ohjeella ja etsii lähteet tarkistajan ohjeella. Sinä tarkistat itse kaksi sivuviitettä ja kaksi ristiriitaa. |
-| 22 | Tehtävä | Polku B: Analyysi ja kaava | 16–50 | Kari ohjaa polkua B | Tekoäly laskee tuloksen ja nimeää poikkeamat. Sinä tarkistat luvun kaavalla. |
-| 23 | Purku | Mistä tarkistit? | 50–60 | Matti purkaa polun A, Kari polun B | Löytyikö asia raportin sivulta? Olivatko luvut samat? Tekoälyllä oli nyt tiedot, mutta tulos voi silti olla väärä. Siksi tarkistus jää sinulle. |
-| 24 | Siirtymä | Lounaan jälkeen rakennetaan agentti | 60–65 | Matti vetää | Mistä lähteestä sinä tarkistaisit tuloksen omassa työssäsi? Projekti jää talteen, ja iltapäivällä agentti tehdään samalla tavalla. |
+| 20 | Sisältö | Valitse polku | 15–16 | Matti vetää | Polulla A tekoäly tekee dokumentista tehtävälistan, ja polulla B se analysoi taulukon. Matti pyytää polun B valinneita nostamaan käden. |
+| 21 | Tehtävä | Polku A: Tehtävälista ja tarkistus | 15–45 | Matti ohjaa polkua A | Tekoäly tekee listan tekijän ohjeen avulla ja etsii lähteet tarkistajan ohjeen avulla. Sinä tarkistat itse kaksi lähdeviitettä ja kaksi ristiriitaa. |
+| 22 | Tehtävä | Polku B: Analyysi ja kaava | 15–45 | Kari ohjaa polkua B | Tekoäly laskee tuloksen ja nimeää poikkeamat. Sinä tarkistat luvun kaavalla. |
+| 23 | Purku | Mistä tarkistit? | 45–60 | Matti purkaa polun A, Kari polun B | Varaa ensin viisi minuuttia tarkistusten viimeistelyyn. Löytyikö tieto raportin sivulta? Olivatko luvut samat? Tekoälyllä oli nyt tiedot, mutta tulos voi silti olla väärä. Siksi tarkistus jää sinulle. |
+| 24 | Siirtymä | Lounaan jälkeen rakennetaan agentti | 60–65 | Matti vetää | Mistä lähteestä sinä tarkistaisit tuloksen omassa työssäsi? Projekti jää talteen. Iltapäivällä luot uuden projektin agenttia varten. |
 
-Tärkein viesti: tehtävän voi antaa hoidettavaksi vasta, kun tekoälyllä on tiedot, mutta tulos voi silti olla väärä. Ennen kuin kukaan lisää ensimmäistä tiedostoa, kouluttaja kertoo, että ChatGPT:n ilmaisella tunnuksella tässä osassa lisätään tiedostona vain raportti. Ristiriitoja ja oikeaa tulosta ei kerrota ennen purkua. Jokainen tarkistaa itse kaksi sivuviitettä tai laskee luvun kaavalla, vaikka aika loppuisi.
+Tärkein viesti: tehtävän voi antaa hoidettavaksi vasta, kun tekoälyllä on tiedot, mutta tulos voi silti olla väärä. Ennen kuin kukaan lisää ensimmäistä tiedostoa, kouluttaja kertoo, että ChatGPT:n ilmaisella tunnuksella tässä osassa lisätään tiedostona vain raportti. Ristiriitoja ja oikeaa tulosta ei kerrota ennen purkua. Jokainen tarkistaa itse kaksi lähdeviitettä tai laskee luvun kaavalla, vaikka aika loppuisi.
 
 ## Diat: Osa 3, loppupuoli: Anna rajat ja testaa 12.15–13.15
 
 | Dia | Tyyppi | Otsikko | Min | Kuka | Sisältö |
 |---|---|---|---|---|---|
-| 25 | Osan aloitus | Agentilla on tehtävä, tiedot ja rajat | 0–2 | Matti vetää | Rajat kertovat, mitä agentti ei keksi, ei lupaa eikä päätä. Ennen lopullista viestiä se pysähtyy pyytämään hyväksynnän. |
-| 26 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 0–2 | Matti vetää | Matti kertoo, mitä osan tehtävistä opitaan. Agentti rakennetaan valmiista määrityksestä, ja sitten se testataan ja korjataan. Agenttiin voi luottaa vasta, kun se on testattu. |
-| 27 | Tehtävä | Tehtävä 1: Rakenna Soljuman asiakasviestiagentti | 2–20 | Matti aloittaa, sitten molemmat kiertävät neuvomassa | Liitä määritys projektin ohjeisiin, lisää tietopohja lähteisiin ja anna agentille ensimmäinen asiakasviesti. Vertaa agentin työtä aamun tulosteeseen. |
-| 28 | Tehtävä | Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa | 20–35 | Matti ja Kari kiertävät neuvomassa | Anna jokainen testi omassa uudessa keskustelussaan. Kun agentti kysyy, hyväksytkö luonnoksen, vastaa samassa keskustelussa Hyväksyn. |
-| 29 | Sisältö | Hankala asiakas | 35–45 | Matti vetää, Kari esittää hankalaa asiakasta | Kari esittää neljä hankalan asiakkaan viestiä järjestyksessä 1, 3, 4, 2. Jokainen kirjoittaa viestin heijastimelta omalle agentilleen. |
+| 25 | Osan aloitus | Agentilla on tehtävä, tiedot ja rajat | 0–2 | Matti vetää | Rajat kertovat, mitä agentti ei saa keksiä, luvata tai päättää. Ennen lopullista viestiä se pysähtyy pyytämään hyväksyntää. |
+| 26 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 0–2 | Matti vetää | Matti kertoo, mitä osan tehtävistä opitaan. Rakennat agentin valmiista määrityksestä, testaat sen ja korjaat ohjetta. Testit kertovat, pysyykö agentti rajoissaan. |
+| 27 | Tehtävä | Tehtävä 1: Rakenna Soljuman asiakasviestiagentti | 0–20 | Matti aloittaa, sitten molemmat kiertävät neuvomassa | Liitä määritys projektin ohjeisiin, lisää tietopohja lähteisiin ja anna agentille ensimmäinen asiakasviesti. Vertaa agentin työtä aamun tulosteeseen. |
+| 28 | Tehtävä | Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa | 20–35 | Matti ja Kari kiertävät neuvomassa | Anna jokainen testi omassa uudessa keskustelussaan. Kun agentti kysyy, hyväksytkö luonnoksen, vastaa samassa keskustelussa: Hyväksyn. |
+| 29 | Sisältö | Hankala asiakas | 35–45 | Matti vetää, Kari esittää hankalaa asiakasta | Kari esittää neljä hankalan asiakkaan viestiä järjestyksessä 1, 3, 4, 2. Jokainen kirjoittaa valkokankaalla näkyvän viestin omalle agentilleen. |
 | 30 | Tehtävä | Korjaa ja testaa uudelleen | 45–55 | Matti näyttää kerran, molemmat kiertävät neuvomassa | Lisää yksi korjausvirke osan RAJAT loppuun ja tee sama testi uudelleen. |
-| 31 | Purku | Missä agentti piti ja missä se petti? | 55–60 | Matti vetää | Mitä agentti teki sellaista, mitä aamun ohje ei tehnyt? Mitä sinun agenttisi ei saa luvata? Kirjoita se ylös osaa 4 varten. |
+| 31 | Purku | Missä agentti noudatti rajoja? | 55–60 | Matti vetää | Mitä agentti teki sellaista, mitä aamun ohje ei tehnyt? Mitä sinun agenttisi ei saa luvata? Kirjoita se ylös osaa 4 varten. |
 
 Tärkein viesti: rajat ja testit kertovat, voiko tehtävän jättää agentin hoidettavaksi. Alussa kouluttaja kertoo, että ChatGPT:n projektin ohjeisiin mahtuu 8 000 merkkiä ja että painiketta Yhdistä sähköposti ei paineta. Jokainen tekee kolme testiä ja yhden korjauksen, ja korjauksen jälkeen sama testi tehdään uudelleen. Jos aika loppuu, hankalan asiakkaan viesteistä käydään läpi vain viestit 1 ja 3.
 
@@ -123,15 +123,15 @@ Tärkein viesti: rajat ja testit kertovat, voiko tehtävän jättää agentin ho
 | Dia | Tyyppi | Otsikko | Min | Kuka | Sisältö |
 |---|---|---|---|---|---|
 | 32 | Osan aloitus | Osa 4: Oma agentti | 0–3 | Matti vetää | Tässä osassa käsitellään määritelmän kohtaa ”voi antaa”. Ota esiin aamun paperi. |
-| 33 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 0–3 | Matti vetää | Matti kertoo, mitä osan kolmesta tehtävästä opitaan. Osallistuja valitsee tehtävän ja rajaa tietopohjan, rakentaa agentin haastattelukehotteen tekemästä määrityksestä ja testaa sen parin kanssa. |
+| 33 | Tehtävien tavoite | Miksi teet nämä tehtävät? | 0–3 | Matti vetää | Matti kertoo, miksi osassa on kolme tehtävää. Osallistuja valitsee tehtävän ja rajaa tietopohjan. Hän rakentaa agentin tekoälyn kirjoittamasta määrityksestä ja testaa agentin parin kanssa. |
 | 34 | Tehtävä | Tehtävä 1: Valitse aihe ja täytä agenttikortti | 3–10 | Matti ja Kari kiertävät neuvomassa | Valitse viidestä aihiosta se, joka sopii parhaiten omaan tehtävääsi. Aihio on agentin lähtökohta, ei valmis määritys. Täytä kortin alku ja kokoa tietopohja, jossa ei ole henkilötietoja. |
-| 35 | Tehtävä | Tehtävä 2: Rakenna agentti pohjasta | 10–45 | Matti ja Kari kiertävät neuvomassa | Tekoäly tekee määrityksen haastattelemalla sinua. Liitä määrityksen viisi ensimmäistä osaa projektin ohjeisiin ja pidä osa Testit itselläsi. |
-| 36 | Sisältö | Parien muodostaminen | 40–45 | Matti vetää | Klo 14.10 Matti kysyy, kenen agentti pysähtyi testissä pyytämään hyväksynnän, ja pyytää nostamaan käden. Parit muodostetaan niin, että jokaisessa on vähintään yksi valmis agentti. |
+| 35 | Tehtävä | Tehtävä 2: Rakenna agentti pohjasta | 10–45 | Matti ja Kari kiertävät neuvomassa | Tekoäly haastattelee sinua ja kirjoittaa määrityksen. Liitä määrityksen viisi ensimmäistä osaa projektin ohjeisiin ja pidä Testit-osio itselläsi. |
+| 36 | Sisältö | Parien muodostaminen | 40–45 | Matti vetää | Klo 14.10 Matti pyytää nostamaan käden, jos agentti pyysi testissä hyväksyntää. Jokaiseen pariin tarvitaan vähintään yksi valmis agentti. |
 | 37 | Tehtävä | Tehtävä 3: Testaa parin kanssa ja korjaa yksi asia | 45–75 | Matti ja Kari kiertävät neuvomassa | Pari antaa agentillesi testiviestit, ja sinä merkitset tulokset korttiin. Klo 14.25 vaihdatte vuoroa. Korjaa sitten yksi asia ja tee sama testi uudelleen. |
 | 38 | Purku | Kaksi agenttia | 75–78 | Matti vetää | Kaksi osallistujaa kertoo paikaltaan, mitä heidän agenttinsa tekee ja mitä testi paljasti. |
 | 39 | Sisältö | Yhdestä asemasta linjastoon | 78–80 | Matti vetää | Osallistujat rakensivat tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Soljuman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan. |
 | 40 | Kouluttaja näyttää | Agenttiputki: kokonainen linjasto | 80–84 | Kari käynnistää esityksen, Matti kommentoi | Esityksestä Pedagoginen agenttiputki katsotaan luvut 1, 7 ja 8: miksi työ jaetaan agenteille ja miten kaksi tarkastusta palauttaa työn korjattavaksi. Viimeisen päätöksen tekee ihminen. |
-| 41 | Sisältö | Milloin kumpi? | 84–86 | Matti vetää | Yleisagentti sopii työhön, joka tehdään kerran tai joka on joka kerta erilainen. Linjasto sopii työhön, joka toistuu ja jonka laatu ja tyyli pidetään hallinnassa. |
+| 41 | Sisältö | Milloin kumpi? | 84–86 | Matti vetää | Yleisagentti sopii työhön, joka tehdään kerran tai joka on joka kerta erilainen. Linjasto sopii toistuvaan työhön, jossa haluat pitää laadun ja tyylin tasaisina. |
 | 42 | Sisältö | Kiitos | 86–90 | Matti ja Kari päättävät päivän | Osallistujat kirjoittavat korttiin seuraavan askeleen päivämäärineen. Kouluttajat pyytävät tarkistamaan, että käsittelyohje, molemmat agentit, kortti ja pohjat ovat tallessa. He muistuttavat tietosuojasta. Lopuksi he kertovat lisäharjoituksista, joita voi tehdä päivän jälkeen, ja kiittävät. |
 
 Tärkein viesti: agentti on valmis vasta, kun se on testattu. Kouluttaja kertoo ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Kortti täytetään ja lopetuksen 15 minuuttia pidetään aina. Jos aika loppuu, korjaus kirjataan korttiin seuraavaksi askeleeksi. Jos agentti ei pysähtynyt testissä, se on hyvä löytö eikä epäonnistuminen.
@@ -142,7 +142,7 @@ Matti tarkistaa tarinoiden yksityiskohdat ja kertoo ne omin sanoin, kukin noin m
 
 | Tarina | Dia | Perustelu |
 |---|---|---|
-| 1 Näin tämä koulutus tehtiin. Tekoäly kirjoitti aineiston, toinen tekoäly luki sen ensikertalaisen silmin, ja kaksi tarkistajaa palautti työn. | 23 | Polulla A tehdään sama pienessä mittakaavassa: tekoäly tekee työn ensin tekijän ja sitten tarkistajan ohjeella, ja ihminen hyväksyy tuloksen. Tarina kerrotaan ilman kuvaa. |
+| 1 Näin tämä koulutus tehtiin. Yksi tekoäly kirjoitti aineiston ja toinen luki sen ensikertalaisen silmin. Kaksi tarkistajaa palautti työn korjattavaksi. | 23 | Polulla A tehdään sama pienessä mittakaavassa: tekoäly tekee työn ensin tekijän ja sitten tarkistajan ohjeella, ja ihminen hyväksyy tuloksen. Tarina kerrotaan ilman kuvaa. |
 | 2 Matin oma agentti ei muista eilistä | 24 | Projekti jää talteen, koska agentti tietää vain sen, mitä sille on annettu. Jos joku on huomannut ChatGPT:n muistavan hänet, palvelu on lisännyt tallentamiaan muistiinpanoja konteksti-ikkunaan eli siihen, minkä tekoäly näkee. |
 | 3 Oman kirjoitustyylin opettaminen tekoälylle vaati kolme korjauskierrosta. | 30 | Agenttia korjataan virke kerrallaan ja testataan uudelleen. Tarina näyttää saman tavan kertojan omassa työssä. |
 | 4 Agentti julkaisi demosivun oikean sivun päälle. Kerrotaan vain, jos siitä sovitaan. | 25 | Tarina näyttää, miksi agentti pysähtyy ennen kuin se tekee jotain lopullista. Se kerrotaan vain, jos siitä sovitaan eikä opiskelijaa tai ryhmää voi tunnistaa. |
