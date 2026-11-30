@@ -6,7 +6,7 @@ Ajo repon juuresta:  python3 tools/build.py
 Lähteet (kansio lahde/):
   canvas.json                      Design-kanvaksen järjestys, otsikot ja puhujan muistiinpanot
   diat/*.dc.html                   esittäjien diat (Main = dia 1, dia-02 ... dia-27)
-  luento/*.dc.html                 luennoijan diat (luento-01 ... luento-37)
+  luento/*.dc.html                 luennoijan diat (luento-01 ... luento-42)
   kouluttaja/sivu-*.dc.html        kouluttajan sivut
   osallistuja/index.html + tiedostot/   osallistujan sivusto sellaisenaan
   video/<nimi>.html                sarjakuvaesitysmoottorin valmis video (standalone.html puheraitoineen)
@@ -429,7 +429,7 @@ p{{margin:0}}
 # ---------------------------------------------------------------- osallistuja
 
 # Luentodiojen jako osallistujan sivun osiin (kanvaksen numerot, ks. puhujan muistiinpanojen kellonajat).
-OSIEN_DIAT = {1: range(1, 9), 2: range(9, 15), 3: range(15, 28), 4: range(28, 38)}
+OSIEN_DIAT = {1: range(1, 10), 2: range(10, 17), 3: range(17, 32), 4: range(32, 43)}
 LAMMITTELY = MALLIT / 'lammittely'
 KUVAT = MALLIT / 'kuvat'
 KOULUTTAJAT = {'matti': 'Matti', 'kari': 'Kari'}
@@ -629,7 +629,7 @@ def main():
     n1, m1 = rakenna_diat(
         canvas, 'diat', 'diat', lambda k: k.startswith('dia-') or k == 'Main.dc.html', 'muistiinpano-%02d',
         ROOT / 'diat' / 'esittajat', 'Esittäjien diat · Kehotteesta automaatioon', 'Esittäjien diat')
-    # Koko päivän diat osiin jaettuina (osa 0 Lämmittely + luentodiat 1-37). Luentodioilla säilyy kanvaksen numero,
+    # Koko päivän diat osiin jaettuina (osa 0 Lämmittely + luentodiat 1-42). Luentodioilla säilyy kanvaksen numero,
     # jota käsikirjoitukset käyttävät (esim. "Dia 28"); URL-hash on sama numero (#28), Lämmittelyllä #0.1 ...
     luento_n = len(jarjestys(canvas, 'luentodiat', lambda k: k.startswith('luento-')))
     kaikki = set()

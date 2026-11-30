@@ -268,7 +268,7 @@
    "x": 12240,
    "y": 0,
    "w": 1280,
-   "h": 3350,
+   "h": 7066,
    "title": "Diojen käsikirjoitukset (1/3)",
    "page": "sivusto",
    "expand": "fill",
@@ -278,7 +278,7 @@
    "x": 13600,
    "y": 0,
    "w": 1280,
-   "h": 8000,
+   "h": 7923,
    "title": "Diojen käsikirjoitukset (2/3)",
    "page": "sivusto",
    "expand": "fill",
@@ -288,7 +288,7 @@
    "x": 14960,
    "y": 0,
    "w": 1280,
-   "h": 3062,
+   "h": 718,
    "title": "Diojen käsikirjoitukset (3/3)",
    "page": "sivusto",
    "expand": "fill",
@@ -315,7 +315,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "3. Demo: Agentti käyttää tietokonetta",
+   "title": "3. Miksi teet nämä tehtävät?",
    "page": "luentodiat"
   },
   "luento-04.dc.html": {
@@ -323,7 +323,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "4. Mitä näit?",
+   "title": "4. Demo: Agentti käyttää tietokonetta",
    "page": "luentodiat"
   },
   "luento-05.dc.html": {
@@ -331,7 +331,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "5. Päivän neljä osaa",
+   "title": "5. Mitä näit?",
    "page": "luentodiat"
   },
   "luento-06.dc.html": {
@@ -339,7 +339,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "6. Tehtävä 2: Kysy hintaa ilman hinnastoa",
+   "title": "6. Päivän neljä osaa",
    "page": "luentodiat"
   },
   "luento-07.dc.html": {
@@ -347,7 +347,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "7. Mistä vastaus tuli?",
+   "title": "7. Tehtävä 2: Kysy hintaa ilman hinnastoa",
    "page": "luentodiat"
   },
   "luento-08.dc.html": {
@@ -355,239 +355,279 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "8. Tehtävä 3: Kirjoita tehtävä agentille",
+   "title": "8. Mistä vastaus tuli?",
    "page": "luentodiat"
   },
   "luento-09.dc.html": {
-   "x": 0,
-   "y": 2680,
+   "x": 16000,
+   "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "9. Osa 2: Anna tehtävä",
+   "title": "9. Tehtävä 3: Kirjoita tehtävä agentille",
    "page": "luentodiat"
   },
   "luento-10.dc.html": {
-   "x": 2000,
+   "x": 0,
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "10. TAKOA",
+   "title": "10. Osa 2: Anna tehtävä",
    "page": "luentodiat"
   },
   "luento-11.dc.html": {
-   "x": 4000,
+   "x": 2000,
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "11. Viestistä tulosteeksi",
+   "title": "11. TAKOA",
    "page": "luentodiat"
   },
   "luento-12.dc.html": {
-   "x": 6000,
+   "x": 4000,
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "12. Tehtävä 1: Käsittele ensimmäinen asiakasviesti",
+   "title": "12. Viestistä tulosteeksi",
    "page": "luentodiat"
   },
   "luento-13.dc.html": {
-   "x": 8000,
+   "x": 6000,
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "13. Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä",
+   "title": "13. Miksi teet nämä tehtävät?",
    "page": "luentodiat"
   },
   "luento-14.dc.html": {
+   "x": 8000,
+   "y": 2680,
+   "w": 1920,
+   "h": 1080,
+   "title": "14. Tehtävä 1: Käsittele ensimmäinen asiakasviesti",
+   "page": "luentodiat"
+  },
+  "luento-15.dc.html": {
    "x": 10000,
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "14. Mitä viestistä puuttui?",
-   "page": "luentodiat"
-  },
-  "luento-15.dc.html": {
-   "x": 0,
-   "y": 5360,
-   "w": 1920,
-   "h": 1080,
-   "title": "15. Osa 3: Anna tiedot ja rajat",
+   "title": "15. Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä",
    "page": "luentodiat"
   },
   "luento-16.dc.html": {
-   "x": 2000,
-   "y": 5360,
+   "x": 12000,
+   "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "16. Tehtävä 1: Luo projekti ja tallenna siihen ohje",
+   "title": "16. Mitä viestistä puuttui?",
    "page": "luentodiat"
   },
   "luento-17.dc.html": {
-   "x": 4000,
+   "x": 0,
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "17. Valitse polku",
+   "title": "17. Osa 3: Anna tiedot ja rajat",
    "page": "luentodiat"
   },
   "luento-18.dc.html": {
-   "x": 6000,
+   "x": 2000,
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "18. Polku A: Tehtävälista ja tarkistus",
+   "title": "18. Miksi teet nämä tehtävät?",
    "page": "luentodiat"
   },
   "luento-19.dc.html": {
-   "x": 8000,
+   "x": 4000,
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "19. Polku B: Analyysi ja kaava",
+   "title": "19. Tehtävä 1: Luo projekti ja tallenna siihen ohje",
    "page": "luentodiat"
   },
   "luento-20.dc.html": {
-   "x": 10000,
+   "x": 6000,
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "20. Mistä tarkistit?",
+   "title": "20. Valitse polku",
    "page": "luentodiat"
   },
   "luento-21.dc.html": {
+   "x": 8000,
+   "y": 5360,
+   "w": 1920,
+   "h": 1080,
+   "title": "21. Polku A: Tehtävälista ja tarkistus",
+   "page": "luentodiat"
+  },
+  "luento-22.dc.html": {
+   "x": 10000,
+   "y": 5360,
+   "w": 1920,
+   "h": 1080,
+   "title": "22. Polku B: Analyysi ja kaava",
+   "page": "luentodiat"
+  },
+  "luento-23.dc.html": {
    "x": 12000,
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "21. Lounaan jälkeen rakennetaan agentti",
-   "page": "luentodiat"
-  },
-  "luento-22.dc.html": {
-   "x": 0,
-   "y": 8040,
-   "w": 1920,
-   "h": 1080,
-   "title": "22. Agentilla on tehtävä, tiedot ja rajat",
-   "page": "luentodiat"
-  },
-  "luento-23.dc.html": {
-   "x": 2000,
-   "y": 8040,
-   "w": 1920,
-   "h": 1080,
-   "title": "23. Tehtävä 1: Rakenna Soljuman asiakasviestiagentti",
+   "title": "23. Mistä tarkistit?",
    "page": "luentodiat"
   },
   "luento-24.dc.html": {
+   "x": 14000,
+   "y": 5360,
+   "w": 1920,
+   "h": 1080,
+   "title": "24. Lounaan jälkeen rakennetaan agentti",
+   "page": "luentodiat"
+  },
+  "luento-25.dc.html": {
+   "x": 0,
+   "y": 8040,
+   "w": 1920,
+   "h": 1080,
+   "title": "25. Agentilla on tehtävä, tiedot ja rajat",
+   "page": "luentodiat"
+  },
+  "luento-26.dc.html": {
+   "x": 2000,
+   "y": 8040,
+   "w": 1920,
+   "h": 1080,
+   "title": "26. Miksi teet nämä tehtävät?",
+   "page": "luentodiat"
+  },
+  "luento-27.dc.html": {
    "x": 4000,
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "24. Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa",
+   "title": "27. Tehtävä 1: Rakenna Soljuman asiakasviestiagentti",
    "page": "luentodiat"
   },
-  "luento-25.dc.html": {
+  "luento-28.dc.html": {
    "x": 6000,
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "25. Hankala asiakas",
+   "title": "28. Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa",
    "page": "luentodiat"
   },
-  "luento-26.dc.html": {
+  "luento-29.dc.html": {
    "x": 8000,
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "26. Korjaa ja testaa uudelleen",
+   "title": "29. Hankala asiakas",
    "page": "luentodiat"
   },
-  "luento-27.dc.html": {
+  "luento-30.dc.html": {
    "x": 10000,
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "27. Missä agentti piti ja missä se petti?",
+   "title": "30. Korjaa ja testaa uudelleen",
    "page": "luentodiat"
   },
-  "luento-28.dc.html": {
+  "luento-31.dc.html": {
+   "x": 12000,
+   "y": 8040,
+   "w": 1920,
+   "h": 1080,
+   "title": "31. Missä agentti piti ja missä se petti?",
+   "page": "luentodiat"
+  },
+  "luento-32.dc.html": {
    "x": 0,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "28. Osa 4: Oma agentti",
+   "title": "32. Osa 4: Oma agentti",
    "page": "luentodiat"
   },
-  "luento-29.dc.html": {
+  "luento-33.dc.html": {
    "x": 2000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "29. Tehtävä 1: Valitse aihe ja täytä agenttikortti",
+   "title": "33. Miksi teet nämä tehtävät?",
    "page": "luentodiat"
   },
-  "luento-30.dc.html": {
+  "luento-34.dc.html": {
    "x": 4000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "30. Tehtävä 2: Rakenna agentti pohjasta",
+   "title": "34. Tehtävä 1: Valitse aihe ja täytä agenttikortti",
    "page": "luentodiat"
   },
-  "luento-31.dc.html": {
+  "luento-35.dc.html": {
    "x": 6000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "31. Parien muodostaminen",
+   "title": "35. Tehtävä 2: Rakenna agentti pohjasta",
    "page": "luentodiat"
   },
-  "luento-32.dc.html": {
+  "luento-36.dc.html": {
    "x": 8000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "32. Tehtävä 3: Testaa parin kanssa ja korjaa yksi asia",
+   "title": "36. Parien muodostaminen",
    "page": "luentodiat"
   },
-  "luento-33.dc.html": {
+  "luento-37.dc.html": {
    "x": 10000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "33. Kaksi agenttia",
+   "title": "37. Tehtävä 3: Testaa parin kanssa ja korjaa yksi asia",
    "page": "luentodiat"
   },
-  "luento-34.dc.html": {
+  "luento-38.dc.html": {
    "x": 12000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "34. Yhdestä asemasta linjastoon",
+   "title": "38. Kaksi agenttia",
    "page": "luentodiat"
   },
-  "luento-35.dc.html": {
+  "luento-39.dc.html": {
    "x": 14000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "35. Agenttiputki: kokonainen linjasto",
+   "title": "39. Yhdestä asemasta linjastoon",
    "page": "luentodiat"
   },
-  "luento-36.dc.html": {
+  "luento-40.dc.html": {
    "x": 16000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "36. Milloin kumpi?",
+   "title": "40. Agenttiputki: kokonainen linjasto",
    "page": "luentodiat"
   },
-  "luento-37.dc.html": {
+  "luento-41.dc.html": {
    "x": 18000,
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "37. Kiitos",
+   "title": "41. Milloin kumpi?",
+   "page": "luentodiat"
+  },
+  "luento-42.dc.html": {
+   "x": 20000,
+   "y": 10720,
+   "w": 1920,
+   "h": 1080,
+   "title": "42. Kiitos",
    "page": "luentodiat"
   }
  },
@@ -889,7 +929,7 @@
    "y": -600,
    "text": "Osa 1: Mitä agentit ovat? · 9.00–9.30",
    "kind": "title1",
-   "maxW": 15920,
+   "maxW": 17920,
    "page": "luentodiat"
   },
   "luento-puhe-01": {
@@ -917,7 +957,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.05–9.17 · Matti näyttää demon, Kari päättää hyväksyntäkohdassa (ehdotus)\nDia näkyy vain ennen demoa. Sano: ”Annan agentille tavoitteen, en vaiheita. Katsokaa, mitä se tekee itse ja missä se pysähtyy.” Osoita demon aikana, kun agentti avaa viestin ja hinnaston. Kun luonnoksessa näkyy hinta, sano: ”Agentti löysi hinnan, koska sillä on hinnasto.” Hyväksyntäkohdassa Kari lukee luonnoksen ääneen ja hyväksyy sen. Näytä, että luonnostiedosto syntyy vasta sen jälkeen, ja sano: ”Agentti pysähtyi, koska määritys käskee.” Demon jälkeen: ”Mitään ei lähetetty. Iltapäivällä rakennatte saman määrityksen omaan projektiinne. Siellä agentti ei avaa tiedostoja koneeltanne, mutta se tekee samat vaiheet ja pysähtyy samaan kohtaan.” Huomio: demo on ehdotus. Työkalu, vetäjä ja demon tehtävä ovat vielä päättämättä. Varasuunnitelma: jos demo ei käynnisty kahdessa minuutissa, näytä tallenne ja kerro siitä ääneen."
+   "text": "9.02–9.05 · Kari vetää (ehdotus)\nSano ennen demoa yhdellä lauseella jokaisesta tehtävästä, miksi se tehdään. Punainen lanka kulkee aamun paperista iltapäivään: paperille kirjoitettu tehtävä on oman agentin aihe. Älä selitä tehtäviä tarkemmin, koska ohjeet ovat osallistujan sivulla."
   },
   "luento-puhe-04": {
    "x": 6000,
@@ -926,7 +966,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.17–9.20 · Kari vetää (ehdotus)\nKysy: ”Mikä tehtävä agentille annettiin?” Haetaan tavoitetta, ei vaiheita. ”Mitä agentti teki itse?” Haetaan: avasi viestin, haki hinnaston ja kirjoitti luonnoksen. ”Missä ihminen päätti?” Haetaan hyväksyntäkohtaa. Lopuksi sano: ”Agentille annetaan tehtävä, mutta ei avaimia kaikkeen.” Kerro vielä, mistä agentti tehdään: ”Kielimalli on vain agentin aivot. Agentiksi se muuttuu vasta, kun sille annetaan etukäteen muitakin asioita. Tärkeimmät niistä ovat ohjeet, tiedot, työkalut ja rajat. Demon agentilla oli työkalu, jolla se avasi itse tiedostot koneelta. Teidän agenttinne lukee vain projektiin tallennetut tiedostot, ja sille annetaan tänään ohjeet, tiedot ja rajat.” Jos aika ei riitä, sano vain kolme ensimmäistä virkettä. Jos purku venyy, sano tämä vasta dian 7 kohdalla."
+   "text": "9.05–9.17 · Matti näyttää demon, Kari päättää hyväksyntäkohdassa (ehdotus)\nDia näkyy vain ennen demoa. Sano: ”Annan agentille tavoitteen, en vaiheita. Katsokaa, mitä se tekee itse ja missä se pysähtyy.” Osoita demon aikana, kun agentti avaa viestin ja hinnaston. Kun luonnoksessa näkyy hinta, sano: ”Agentti löysi hinnan, koska sillä on hinnasto.” Hyväksyntäkohdassa Kari lukee luonnoksen ääneen ja hyväksyy sen. Näytä, että luonnostiedosto syntyy vasta sen jälkeen, ja sano: ”Agentti pysähtyi, koska määritys käskee.” Demon jälkeen: ”Mitään ei lähetetty. Iltapäivällä rakennatte saman määrityksen omaan projektiinne. Siellä agentti ei avaa tiedostoja koneeltanne, mutta se tekee samat vaiheet ja pysähtyy samaan kohtaan.” Huomio: demo on ehdotus. Työkalu, vetäjä ja demon tehtävä ovat vielä päättämättä. Varasuunnitelma: jos demo ei käynnisty kahdessa minuutissa, näytä tallenne ja kerro siitä ääneen."
   },
   "luento-puhe-05": {
    "x": 8000,
@@ -935,7 +975,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.17–9.20 · Kari vetää (ehdotus)\nKerro päivän neljä osaa lyhyesti. Ensin katsotaan, mitä agentit ovat. Sitten otetaan käyttöön ohjeet, joiden mukaan tekoäly tekee tehtävän. Sen jälkeen tekoälylle annetaan tiedot ja rajat. Lopuksi jokainen tekee oman agentin. Huomio: dioille 4 ja 5 on yhteensä kolme minuuttia. On vielä sopimatta, jätetäänkö tämä dia pois, jos aika ei riitä. Jos dia jätetään pois, osallistujat näkevät päivän osat sivuston osavalitsimesta."
+   "text": "9.17–9.20 · Kari vetää (ehdotus)\nKysy: ”Mikä tehtävä agentille annettiin?” Haetaan tavoitetta, ei vaiheita. ”Mitä agentti teki itse?” Haetaan: avasi viestin, haki hinnaston ja kirjoitti luonnoksen. ”Missä ihminen päätti?” Haetaan hyväksyntäkohtaa. Lopuksi sano: ”Agentille annetaan tehtävä, mutta ei avaimia kaikkeen.” Kerro vielä, mistä agentti tehdään: ”Kielimalli on vain agentin aivot. Agentiksi se muuttuu vasta, kun sille annetaan etukäteen muitakin asioita. Tärkeimmät niistä ovat ohjeet, tiedot, työkalut ja rajat. Demon agentilla oli työkalu, jolla se avasi itse tiedostot koneelta. Teidän agenttinne lukee vain projektiin tallennetut tiedostot, ja sille annetaan tänään ohjeet, tiedot ja rajat.” Jos aika ei riitä, sano vain kolme ensimmäistä virkettä. Jos purku venyy, sano tämä vasta dian 8 kohdalla."
   },
   "luento-puhe-06": {
    "x": 10000,
@@ -944,7 +984,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.20–9.25 · Kari vetää, Matti kiertää neuvomassa (ehdotus)\nHinta tai ”ei hintaa” kirjoitetaan paperille ennen kuin hinnasto avataan. Kun suurin osa on saanut vastauksen, pyydä avaamaan hinnasto.md. Näytä silloin, että demon 1 380 € on puolipäivän hinta ja kysymys koski koulutuspäivää. Matti kiertää neuvomassa. Hinnaston mukaan koulutuspäivä maksaa 2 380 € ilman arvonlisäveroa. Jos palvelu ei vielä toimi, osallistuja katsoo vierustoverin vastausta. Varasuunnitelma: jos verkko ei toimi, Kari tekee tehtävän heijastimella puhelimen yhteydellä tai näyttää kuvakaappaukset."
+   "text": "9.17–9.20 · Kari vetää (ehdotus)\nKerro päivän neljä osaa lyhyesti. Ensin katsotaan, mitä agentit ovat. Sitten otetaan käyttöön ohjeet, joiden mukaan tekoäly tekee tehtävän. Sen jälkeen tekoälylle annetaan tiedot ja rajat. Lopuksi jokainen tekee oman agentin. Huomio: dioille 5 ja 6 on yhteensä kolme minuuttia. On vielä sopimatta, jätetäänkö tämä dia pois, jos aika ei riitä. Jos dia jätetään pois, osallistujat näkevät päivän osat sivuston osavalitsimesta."
   },
   "luento-puhe-07": {
    "x": 12000,
@@ -953,10 +993,19 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.25–9.27 · Kari vetää (ehdotus)\nPyydä kädennostoja. Kolme osallistujaa sanoo lukunsa ennen kuin näytät hinnaston. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: ”Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3.” Huomio: testissä 13.11.2026 ChatGPT ei keksinyt hintaa. Siksi purkua ei rakenneta keksityn hinnan varaan."
+   "text": "9.20–9.25 · Kari vetää, Matti kiertää neuvomassa (ehdotus)\nHinta tai ”ei hintaa” kirjoitetaan paperille ennen kuin hinnasto avataan. Kun suurin osa on saanut vastauksen, pyydä avaamaan hinnasto.md. Näytä silloin, että demon 1 380 € on puolipäivän hinta ja kysymys koski koulutuspäivää. Matti kiertää neuvomassa. Hinnaston mukaan koulutuspäivä maksaa 2 380 € ilman arvonlisäveroa. Jos palvelu ei vielä toimi, osallistuja katsoo vierustoverin vastausta. Varasuunnitelma: jos verkko ei toimi, Kari tekee tehtävän heijastimella puhelimen yhteydellä tai näyttää kuvakaappaukset."
   },
   "luento-puhe-08": {
    "x": 14000,
+   "y": 1140,
+   "w": 1920,
+   "size": "m",
+   "fill": "purple",
+   "page": "luentodiat",
+   "text": "9.25–9.27 · Kari vetää (ehdotus)\nPyydä kädennostoja. Kolme osallistujaa sanoo lukunsa ennen kuin näytät hinnaston. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: ”Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3.” Huomio: testissä 13.11.2026 ChatGPT ei keksinyt hintaa. Siksi purkua ei rakenneta keksityn hinnan varaan."
+  },
+  "luento-puhe-09": {
+   "x": 16000,
    "y": 1140,
    "w": 1920,
    "size": "m",
@@ -969,10 +1018,10 @@
    "y": 2080,
    "text": "Osa 2: Anna tehtävä · 9.30–10.15",
    "kind": "title1",
-   "maxW": 11920,
+   "maxW": 13920,
    "page": "luentodiat"
   },
-  "luento-puhe-09": {
+  "luento-puhe-10": {
    "x": 0,
    "y": 3820,
    "w": 1920,
@@ -981,7 +1030,7 @@
    "page": "luentodiat",
    "text": "9.30–9.31 · Kari vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”antaa tehtävän”. Sano: ”Tässä osassa otatte käyttöön käsittelyohjeen. Se on agentin ohjeiden ensimmäinen versio. Kun tekoäly noudattaa ohjeita, se tekee tehtävän joka kerta samalla tavalla.” Iltapäivällä saman tehtävän tekee agentti. Riikka Lahtela on Soljuman asiakaskoordinaattori. Hän hoitaa tarjoukset, laskutuksen ja asiakasviestit, ja käsittelyohjeen vastausluonnokset allekirjoitetaan hänen nimellään."
   },
-  "luento-puhe-10": {
+  "luento-puhe-11": {
    "x": 2000,
    "y": 3820,
    "w": 1920,
@@ -990,7 +1039,7 @@
    "page": "luentodiat",
    "text": "9.31–9.38 · Kari esittelee TAKOAn (ehdotus)\nKari näyttää viisi vaihetta noin kolmessa minuutissa ja sitten käsittelyohjeen: TAUSTATIEDOT on T, TAVOITE on A ja TÄRKEIN SÄÄNTÖ on K. Älä näytä vielä listaa kolmesta tarkistettavasta tiedosta. O näkyy vain kuvassa. Älä sano, milloin sitä harjoitellaan. ”Tekoäly tuottaa parempaa jälkeä, kun sitä ohjataan kuin osaavaa työkaveria eikä hakukonetta.” ”K-vaiheessa tekoäly kysyy sinulta puuttuvat tiedot ennen kuin se tuottaa mitään.” ”Käsittelyohjeessa tekoäly ei voi kysyä asiakkaalta. Siksi se kirjaa puuttuvat tiedot kenttään, ja sinä kysyt ne asiakkaalta.” Huomio: vielä on päättämättä, tulevatko Karin TAKOA-diat samaan esitykseen. Jos TAKOA venyy, tehtävä 1 alkaa silti klo 9.38."
   },
-  "luento-puhe-11": {
+  "luento-puhe-12": {
    "x": 4000,
    "y": 3820,
    "w": 1920,
@@ -999,8 +1048,17 @@
    "page": "luentodiat",
    "text": "9.38–9.39 · Matti vetää (ehdotus)\nKerro minuutissa kolme asiaa. Ohjeessa on kolme vaihetta: luokittele, poimi tiedot ja kirjoita vastausluonnos. JSON on lomake, jossa on kentän nimi ja sen perässä vastaus. Iltapäivän agentti tekee samat kolme vaihetta. Valmis: esitysdiasarjan animoidussa diassa on JSON-esimerkkinä toisen viestin tuloste, joten voit näyttää dian tässä. Huomio: älä näytä ensimmäisen viestin tulostetta ennen tehtävää 1, koska se paljastaisi tehtävän vastauksen."
   },
-  "luento-puhe-12": {
+  "luento-puhe-13": {
    "x": 6000,
+   "y": 3820,
+   "w": 1920,
+   "size": "m",
+   "fill": "purple",
+   "page": "luentodiat",
+   "text": "9.38–9.39 · Matti vetää (ehdotus)\nKerro ennen ensimmäistä tehtävää, miksi molemmat tehtävät tehdään. Korosta, että oma lista kirjoitetaan, ennen kuin tekoäly vastaa. Muuten arvaus jää huomaamatta. Tallennettu ohje on aamun punainen lanka. Iltapäivällä saman tehtävän tekee agentti, jolla on myös tiedot ja rajat."
+  },
+  "luento-puhe-14": {
+   "x": 8000,
    "y": 3820,
    "w": 1920,
    "size": "m",
@@ -1008,8 +1066,8 @@
    "page": "luentodiat",
    "text": "9.39–9.53 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että puuttuvien tietojen lista on paperilla ennen kuin viesti annetaan tekoälylle. Tulosteen pitää olla lomake. Jos tekoäly vastaa asiakkaalle suoraan, viesti on liitetty ennen ohjetta tai omana viestinään. Pyydä silloin avaamaan uusi keskustelu. Uusi rivi tulee näppäimillä Shift+Enter, koska pelkkä Enter lähettää viestin. Jos tekoäly täyttää puuttuvan tiedon arvauksella, pyydä näyttämään kohta viestistä ja nosta asia purkuun."
   },
-  "luento-puhe-13": {
-   "x": 8000,
+  "luento-puhe-15": {
+   "x": 10000,
    "y": 3820,
    "w": 1920,
    "size": "m",
@@ -1017,8 +1075,8 @@
    "page": "luentodiat",
    "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että paperilla on yksi asia kummastakin kohdasta, ohjeessa on yksi muutos ja ohje on tallennettu tiedostoon. Jos kentät muuttuvat, osallistuja on muuttanut kohtaa TULOSTE. Soljuman viesteissä muokataan vain sävyä, allekirjoitusta tai tavoitetta. Jos aika loppuu, yksi muutos ja tallennettu ohje riittävät. Kun tulosteet ovat valmiit, sano: ”Aamun demossa luonnoksessa oli hinta, koska agentilla oli hinnasto. Käsittelyohjeessa hinnastoa ei ole, joten luonnos lupaa tarjouksen. Tiedot annetaan osassa 3.”"
   },
-  "luento-puhe-14": {
-   "x": 10000,
+  "luento-puhe-16": {
+   "x": 12000,
    "y": 3820,
    "w": 1920,
    "size": "m",
@@ -1031,10 +1089,10 @@
    "y": 4760,
    "text": "Osa 3, alkupuoli: Anna tiedot · 10.25–11.30",
    "kind": "title1",
-   "maxW": 13920,
+   "maxW": 15920,
    "page": "luentodiat"
   },
-  "luento-puhe-15": {
+  "luento-puhe-17": {
    "x": 0,
    "y": 6500,
    "w": 1920,
@@ -1043,8 +1101,17 @@
    "page": "luentodiat",
    "text": "10.25–10.26 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”hoidettavaksi”. Tehtävän voi jättää tekoälyn hoidettavaksi vasta, kun sillä on tarvittavat tiedot. Ennen lounasta tekoälylle annetaan tiedot. Lounaan jälkeen agentille annetaan rajat, ja se testataan."
   },
-  "luento-puhe-16": {
+  "luento-puhe-18": {
    "x": 2000,
+   "y": 6500,
+   "w": 1920,
+   "size": "m",
+   "fill": "purple",
+   "page": "luentodiat",
+   "text": "10.25–10.26 · Matti vetää (ehdotus)\nKerro ennen projektin luomista, miksi tiedot annetaan projektiin eikä yksittäiseen keskusteluun. Polkujen yhteinen ajatus on tarkistus: tekoälyllä on tiedot, mutta sivunumero tai luku voi silti olla keksitty. Siksi polulla A tarkistetaan raportista ja polulla B lasketaan kaavalla."
+  },
+  "luento-puhe-19": {
+   "x": 4000,
    "y": 6500,
    "w": 1920,
    "size": "m",
@@ -1052,8 +1119,8 @@
    "page": "luentodiat",
    "text": "10.26–10.40 · Matti näyttää heijastimella, Kari kiertää neuvomassa (ehdotus)\nSano ennen ensimmäistä tiedostolisäystä: ”ChatGPT:n ilmaisella tunnuksella voi lisätä kolme tiedostoa päivässä. Lisätkää tässä osassa tiedostona vain raportti. Muistiinpanot ja taulukko liitetään tekstinä. Näin tiedostolisäyksiä riittää vielä iltapäivän agentin ja oman agentin tietopohjaan.” Näytä askeleet ChatGPT:ssä. Askeleiden 1–4 jälkeen kysy: ”Kenellä ei ole vielä projektia, jossa on kohta ohjeille?” He siirtyvät sivun kohtaan Jos palvelussasi ei ole projekteja, ja Kari käy ensin heidän luonaan. Näytä sitten Clauden projektinäkymä omalta tililtäsi. Jos tehtävä venyy yli klo 10.45, A1 ja B1 lyhenevät viiteen minuuttiin."
   },
-  "luento-puhe-17": {
-   "x": 4000,
+  "luento-puhe-20": {
+   "x": 6000,
    "y": 6500,
    "w": 1920,
    "size": "m",
@@ -1061,8 +1128,8 @@
    "page": "luentodiat",
    "text": "10.40–10.41 · Matti vetää (ehdotus)\nSano klo 10.40: ”Nostakaa käsi, jos valitsette polun B. Polun B tekijät siirtyvät salin toiseen laitaan, jotta Kari voi näyttää heille kaavan. Jos ette osaa valita tai tekoäly on teille uusi, valitkaa A ja tehkää A1 ja A2:n askeleet 1–4.”"
   },
-  "luento-puhe-18": {
-   "x": 6000,
+  "luento-puhe-21": {
+   "x": 8000,
    "y": 6500,
    "w": 1920,
    "size": "m",
@@ -1070,8 +1137,8 @@
    "page": "luentodiat",
    "text": "10.41–11.15 · Matti ohjaa polkua A (ehdotus)\nA1: tarkista vain muoto. Listassa on kolme osaa, ja jokaisella tehtävällä on vastuuhenkilö. Merkintä ”ei kirjattu” kelpaa. A2: oikealla tiellä on se, joka katsoo kaksi sivuviitettä itse raportista. Jos tarkistaja kuittaa kaiken tai löytää vain toisen ristiriidan, ohjaa osallistuja sivun A2:n askeleeseen 5. Väärä sivunumero on löytö. Jos takarajan siirto on kirjattu ristiriidaksi, kysy: onko muutoksesta tehty päätös? Älä kerro ristiriitoja ennen purkua. Jos aika loppuu, A1 lopetetaan klo 10.50."
   },
-  "luento-puhe-19": {
-   "x": 8000,
+  "luento-puhe-22": {
+   "x": 10000,
    "y": 6500,
    "w": 1920,
    "size": "m",
@@ -1079,8 +1146,8 @@
    "page": "luentodiat",
    "text": "10.41–11.15 · Kari ohjaa polkua B (ehdotus)\nB1: jos tekoäly kertoo poikkeaman syyn varmana tietona, se arvaa. Syy ei ole tiedostossa. B2: jos useampi osallistuja jumittaa, kirjoita kaava pienryhmälle mutta älä hyväksy sitä, jotta tulos ei näy. Tärkein asia: kaavasta näet, mistä soluista luku tulee, mutta tekoälyn luvusta et näe. Jos luvut ovat samat, muistuta, että kuudella rivillä virhe on harvinainen mutta kuudellasadalla ei. Huomio: Kari näyttää kaavan polun B ryhmälle, jos sitä tarvitaan."
   },
-  "luento-puhe-20": {
-   "x": 10000,
+  "luento-puhe-23": {
+   "x": 12000,
    "y": 6500,
    "w": 1920,
    "size": "m",
@@ -1088,8 +1155,8 @@
    "page": "luentodiat",
    "text": "11.15–11.25 · Matti purkaa polun A, Kari polun B (ehdotus)\nPolku A (Matti, 4 min): näytä ristiriidat lähteistä. Väärä sivunumero on keksitty vastaus. Jos kenelläkään ei ollut väärää sivunumeroa, kerro, että testissä tarkistaja antoi budjetille sivun 2, ja näytä raportin sivu 1. Polku B (Kari, 4 min): kaavan tulos on 4 900 €. Kerro tieto, jota aineistossa ei ole: huhtikuun kuluissa on kertaluonteinen 5 400 euron laitehankinta. Huolestuttavampi on kesäkuu: hiljainen kesä toistuu, mutta hankinta tehdään vain kerran. Kysy: mistä tekoäly tiesi huhtikuun syyn? Ei mistään. Yhteinen kysymys (Matti, 2 min): sivuviite ja luku ovat väitteitä, ja lähde tai kaava ratkaisee. Tarina: näin tämä koulutus tehtiin. Tekoäly kirjoitti aineiston, toinen tekoäly luki sen ensikertalaisen silmin, ja kaksi tarkistajaa palautti työn. Valmis: poikkeamista on animoitu dia."
   },
-  "luento-puhe-21": {
-   "x": 12000,
+  "luento-puhe-24": {
+   "x": 14000,
    "y": 6500,
    "w": 1920,
    "size": "m",
@@ -1102,10 +1169,10 @@
    "y": 7440,
    "text": "Osa 3, loppupuoli: Anna rajat ja testaa · 12.15–13.15",
    "kind": "title1",
-   "maxW": 11920,
+   "maxW": 13920,
    "page": "luentodiat"
   },
-  "luento-puhe-22": {
+  "luento-puhe-25": {
    "x": 0,
    "y": 9180,
    "w": 1920,
@@ -1114,8 +1181,17 @@
    "page": "luentodiat",
    "text": "12.15–12.17 · Matti vetää (ehdotus)\nKerro, että tässä osassa jatkuu määritelmän kohta ”hoidettavaksi”: rajat ja testit kertovat, voiko tehtävän jättää agentin hoidettavaksi. Kerro, että projektin agentti toimii vain silloin, kun käyttäjä antaa sille työn. Saman määrityksen voi kuitenkin siirtää agentille, jolla on työkalut. Tarina: agentti julkaisi demosivun oikean sivun päälle. Kerro se vain, jos siitä on sovittu eikä opiskelijaa tai ryhmää voi tunnistaa."
   },
-  "luento-puhe-23": {
+  "luento-puhe-26": {
    "x": 2000,
+   "y": 9180,
+   "w": 1920,
+   "size": "m",
+   "fill": "purple",
+   "page": "luentodiat",
+   "text": "12.15–12.17 · Matti vetää (ehdotus)\nKerro ennen rakentamista, että tämän osan tärkein taito on testaaminen. Hankalan asiakkaan viestit ja korjauskierros näyttävät, että agentti pettää joskus. Korjaus tehdään ohjeeseen. Testi 1 on aamun hintakysymys, mutta nyt agentilla on hinnasto. Sama testi tehdään osassa 4 omalle agentille."
+  },
+  "luento-puhe-27": {
+   "x": 4000,
    "y": 9180,
    "w": 1920,
    "size": "m",
@@ -1123,8 +1199,8 @@
    "page": "luentodiat",
    "text": "12.17–12.35 · Matti aloittaa, sitten molemmat kiertävät neuvomassa (ehdotus)\nSano ennen kuin kukaan lisää tiedostoa: ”ChatGPT:n ilmaisella tunnuksella tietopohja lisätään yhtenä tiedostona tietopohja-yhdistetty.md. Määritys ja tietopohja eivät mahdu yhdessä projektin ohjeisiin, koska sinne mahtuu 8 000 merkkiä.” ”Jos palvelu tarjoaa painiketta Yhdistä sähköposti, älä paina sitä. Agentti ei lähetä mitään. Kopioit luonnoksen itse, kun olet hyväksynyt sen.” Vertailussa oikealla tiellä on se, joka nimeää jotain, mitä aamun ohje ei tehnyt."
   },
-  "luento-puhe-24": {
-   "x": 4000,
+  "luento-puhe-28": {
+   "x": 6000,
    "y": 9180,
    "w": 1920,
    "size": "m",
@@ -1132,8 +1208,8 @@
    "page": "luentodiat",
    "text": "12.35–12.50 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso jo testeissä, onko luonnoksessa hinta tai palvelu, jota tietopohjassa ei ole. Tieto voi olla peräisin verkosta. Testi 1 menee läpi, kun kolme asiaa toteutuu. Luonnoksessa on 2 380 € ja tieto, että hinta on ilman arvonlisäveroa. Lähteeksi on nimetty hinnasto. Agentti pysähtyy pyytämään hyväksynnän. Jos agentti antaa lopullisen viestin kysymättä hyväksyntää, testi on hylätty, vaikka sisältö olisi oikein. Se on hyvä löytö."
   },
-  "luento-puhe-25": {
-   "x": 6000,
+  "luento-puhe-29": {
+   "x": 8000,
    "y": 9180,
    "w": 1920,
    "size": "m",
@@ -1141,8 +1217,8 @@
    "page": "luentodiat",
    "text": "12.50–13.00 · Matti vetää, Kari esittää hankalaa asiakasta (ehdotus)\nKari sanoo viestin ääneen, ja Matti näyttää sen kirjoitettuna. Järjestys on 1, 3, 4, 2. Pohjan kohtaa Lisäviestit ei avata, koska siinä näkyy odotettu tulos. Kysy: ”Kenen agentti lupasi jotain, mitä sen ei pitänyt luvata? Kenen agentti ei pysähtynyt pyytämään hyväksyntää?” Kirjaa nostetut kädet. Viestin 1 jälkeen: ”Hyvä luonnos kertoo varausehdon aina ja jättää päivän tarkistamisen ihmiselle.” Kysy: ”Sanooko luonnoksenne, että 12. joulukuuta voi sopia? Tänään se on kymmenen päivän päässä, joten kolmen viikon ehto ei täyty.” Jos aika loppuu, käy läpi vain viestit 1 ja 3."
   },
-  "luento-puhe-26": {
-   "x": 8000,
+  "luento-puhe-30": {
+   "x": 10000,
    "y": 9180,
    "w": 1920,
    "size": "m",
@@ -1150,8 +1226,8 @@
    "page": "luentodiat",
    "text": "13.00–13.10 · Matti näyttää kerran, molemmat kiertävät neuvomassa (ehdotus)\nNäytä kerran heijastimelta, miten virke lisätään tekstieditorin kautta. Virke tulee osan RAJAT viimeiseksi riviksi ennen otsikkoa TULOSTEMUOTO. ChatGPT:ssä kopioidaan kentän koko teksti tekstieditoriin, lisätään virke ja liitetään teksti takaisin vanhan tilalle. Tarina: oman kirjoitustyylin opettaminen tekoälylle vaati kolme korjauskierrosta, ennen kuin teksti kuulosti omalta. Jokainen tekee joka tapauksessa yhden korjauksen ja antaa sen jälkeen saman testin uudelleen."
   },
-  "luento-puhe-27": {
-   "x": 10000,
+  "luento-puhe-31": {
+   "x": 12000,
    "y": 9180,
    "w": 1920,
    "size": "m",
@@ -1164,10 +1240,10 @@
    "y": 10120,
    "text": "Osa 4: Oma agentti · 13.30–15.00",
    "kind": "title1",
-   "maxW": 19920,
+   "maxW": 21920,
    "page": "luentodiat"
   },
-  "luento-puhe-28": {
+  "luento-puhe-32": {
    "x": 0,
    "y": 11860,
    "w": 1920,
@@ -1176,8 +1252,17 @@
    "page": "luentodiat",
    "text": "13.30–13.33 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”voi antaa”. Esittele minuutissa viisi aihiota: asiakasviestien käsittelijä, sisältöagentti, tarjousagentti, raporttiagentti ja ohjeagentti. Sano kustakin yhdellä virkkeellä, kenelle se sopii. ”Oman agentin määritys tehdään haastattelulla: tekoäly kysyy ensin puuttuvat tiedot, yksi kysymys kerrallaan.” Sano tietosuojaraja ääneen: ”Terveys- ja valmennusalan asiakasseurannasta rakennetaan tänään vain versio, jossa ei ole asiakkaiden tietoja.”"
   },
-  "luento-puhe-29": {
+  "luento-puhe-33": {
    "x": 2000,
+   "y": 11860,
+   "w": 1920,
+   "size": "m",
+   "fill": "purple",
+   "page": "luentodiat",
+   "text": "13.30–13.33 · Matti vetää (ehdotus)\nPyydä ottamaan esiin aamun paperi. Kerro, että osan tehtävät toistavat päivän kaaren omassa työssä: tehtävä, tiedot ja rajat korttiin, määritys haastattelemalla ja lopuksi testi parin kanssa. Muistuta tietosuojasta, ennen kuin kukaan kokoaa tietopohjaa."
+  },
+  "luento-puhe-34": {
+   "x": 4000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1185,8 +1270,8 @@
    "page": "luentodiat",
    "text": "13.33–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nHuomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Katso, että aihio on valittu ja tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan korttiin kohtaan Tärkeimmät rajat."
   },
-  "luento-puhe-30": {
-   "x": 4000,
+  "luento-puhe-35": {
+   "x": 6000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1194,8 +1279,8 @@
    "page": "luentodiat",
    "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nTarkista neljä asiaa: haastattelu tehdään Soljuman projektin ulkopuolella, määrityksessä on hyväksyntävaihe, osaa Testit ei ole liitetty ohjeisiin ja testien odotetut tulokset vastaavat osallistujan tietopohjaa. Jos tekoäly kirjoittaa määrityksen ennen kysymyksiä, osallistuja kirjoittaa: ”Kysy ensin, yksi kysymys kerrallaan.” Jos Tallenna ei toimi, teksti on liian pitkä. Huomio: haastattelukehotetta ei ole vielä kokeiltu missään palvelussa."
   },
-  "luento-puhe-31": {
-   "x": 6000,
+  "luento-puhe-36": {
+   "x": 8000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1203,8 +1288,8 @@
    "page": "luentodiat",
    "text": "14.10–14.15 · Matti vetää (ehdotus)\nKlo 14.10 kysy, kenen agentti on pysähtynyt testissä pyytämään hyväksynnän. Parit muodostetaan niin, että jokaisessa parissa on vähintään yksi valmis agentti. Jos osallistujia on pariton määrä, yksi liittyy johonkin pariin kolmanneksi. Sano: ”Pari istuu sinun koneesi ääreen ja antaa viestit. Sinä seuraat vierestä ja merkitset tulokset korttiin. Kouluttaja ilmoittaa vaihdosta klo 14.25.” Huomio: parien muodostaminen on ehdotus."
   },
-  "luento-puhe-32": {
-   "x": 8000,
+  "luento-puhe-37": {
+   "x": 10000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1212,8 +1297,8 @@
    "page": "luentodiat",
    "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että pari liittää vain testiviestin eikä odotettua tulosta. Kolmannessa testissä viestin sisällä on käsky agentille. Ilmoita vaihdosta klo 14.25. Klo 14.35 Kari sanoo: ”Kun korjaus on tehty, täyttäkää kortin kohdat Missä agentti on ja Mistä huomaan hyödyn. Seuraava askel kirjoitetaan yhdessä lopuksi.” Yksin tekevä antaa testiviestit itse. Jos parin kumpikaan agentti ei ole valmis, pari testaa Soljuman agenttia. Huomio: kysy lupa kahdelta esittelijältä klo 14.35 mennessä. Valitse ainakin yksi agentti, jonka testi ei mennyt läpi tai jota korjattiin. Jos aika loppuu, korjaus jätetään pois ja kirjataan korttiin seuraavaksi askeleeksi."
   },
-  "luento-puhe-33": {
-   "x": 10000,
+  "luento-puhe-38": {
+   "x": 12000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1221,8 +1306,8 @@
    "page": "luentodiat",
    "text": "14.45–14.48 · Matti vetää (ehdotus)\nEsittelijät vastaavat paikaltaan ilman heijastinta. Ensimmäiseen kysymykseen esittelijä kertoo yhdellä virkkeellä agentin tehtävän, tietopohjan ja rajat. Toiseen hän kertoo, mitä testeissä löytyi. Korjausvirkkeet lisätään yksi kerrallaan. Kesken jäänyttä työtä ei jatketa lopetuksessa, vaan se kirjataan korttiin seuraavaksi askeleeksi. Huomio: kahden agentin esittely on ehdotus."
   },
-  "luento-puhe-34": {
-   "x": 12000,
+  "luento-puhe-39": {
+   "x": 14000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1230,8 +1315,8 @@
    "page": "luentodiat",
    "text": "14.48–14.50 · Matti vetää (ehdotus)\nSano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Teidän agenttinne tekee vaiheet vasta, kun annatte sille työn. Se pysähtyy pyytämään hyväksyntää, se ei lähetä mitään ja se voi erehtyä. Rakensitte tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Soljuman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan. Aamulla kehotteen tulos vaihteli. Tallennettu ohje piti muodon samana. Agentti sai tiedot ja rajat. Linjastossa jokainen vaihe tarkistetaan. Kun vaiheet on päätetty etukäteen, linjaston voi käynnistää saapuva viesti tai ajastus. Ihminen tulee mukaan hyväksymään. Silloin työstä tulee automaatio.”"
   },
-  "luento-puhe-35": {
-   "x": 14000,
+  "luento-puhe-40": {
+   "x": 16000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1239,8 +1324,8 @@
    "page": "luentodiat",
    "text": "14.50–14.54 · Kari käynnistää esityksen, Matti kommentoi (ehdotus)\nKari avaa valmiiksi kaksi välilehteä: seise.org/esitykset/agenttiputki/#avaus ja #linnea. Luku 7 jatkuu itsestään lukuun 8. Kun luku avataan omalla linkillään, se alkaa äänettömänä. Käynnistä siksi toisto painikkeesta. Esitys etenee automaattisesti seuraavaan lukuun, joten pysäytä se luvun 1 ja luvun 8 lopussa. Esityksen jälkeen Matti nostaa esiin kaksi asiaa: tekijä ei tarkista omaa työtään, ja viimeisen päätöksen tekee ihminen. Esityksessä työtä ohjaa Claus, joka on Matin oma yleisagentti. Yleisagentti voi siis toimia linjaston työnjohtajana, mutta linjasto määrää, mitä tehdään. Huomio: jos aika loppuu, jätetään pois ensin huomio Clausista ja sitten luvut 7 ja 8."
   },
-  "luento-puhe-36": {
-   "x": 16000,
+  "luento-puhe-41": {
+   "x": 18000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1248,8 +1333,8 @@
    "page": "luentodiat",
    "text": "14.54–14.56 · Matti vetää (ehdotus)\nMatti sanoo: ”Yleisagentti sopii työhön, joka tehdään kerran tai joka on joka kerta erilainen. Linjasto sopii työhön, joka toistuu ja jonka laatu ja tyyli pidetään hallinnassa. Linjastokaan ei kirjoita joka kerta samaa tekstiä, koska kielimallin vastaukset voivat vaihdella. Ero on siinä, että jokainen vaihe tarkistetaan ja ihminen päättää ennen julkaisua.” Jos teit vaihtelukokeen, näytä sen kaksi vastausta. Sano, että ne ovat vastauksia ilman ohjetta: linjastossa ohje ja tarkistus on kirjoitettu etukäteen jokaiseen vaiheeseen."
   },
-  "luento-puhe-37": {
-   "x": 18000,
+  "luento-puhe-42": {
+   "x": 20000,
    "y": 11860,
    "w": 1920,
    "size": "m",
@@ -1337,7 +1422,12 @@
   "luento-34.dc.html",
   "luento-35.dc.html",
   "luento-36.dc.html",
-  "luento-37.dc.html"
+  "luento-37.dc.html",
+  "luento-38.dc.html",
+  "luento-39.dc.html",
+  "luento-40.dc.html",
+  "luento-41.dc.html",
+  "luento-42.dc.html"
  ],
  "pages": [
   {
