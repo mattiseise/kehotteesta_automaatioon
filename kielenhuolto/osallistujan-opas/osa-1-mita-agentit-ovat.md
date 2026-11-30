@@ -6,10 +6,10 @@ Korostus: koko
 Tunnet agentin määritelmän ja olet nähnyt, miten agentti tekee tehtävän alusta loppuun.
 
 ## Määritelmän kohta
-Tässä osassa näet, mitä koko määritelmä tarkoittaa. Päivän muissa osissa sen kohdat käydään läpi yksi kerrallaan.
+Ensin näet, mitä määritelmä tarkoittaa kokonaisuutena. Päivän mittaan käyt sen läpi kohta kerrallaan.
 
 ## Miksi
-Näet, mitä agentti tekee itse ja missä kohdassa ihminen päättää. Silloin tiedät, mitä agentille pitää antaa. Omassa kokeilussasi näet, mistä tekoäly ottaa vastauksen, kun sillä ei ole tietoja.
+Näet, mitä agentti tekee itse ja missä kohtaa ihminen päättää. Silloin tiedät, mitä agentille pitää antaa. Kokeilet myös, miten tekoäly vastaa ilman aineistoa.
 
 ## Kouluttaja näyttää
 - 1 Mitä agentit ovat?: miltä agentti näyttää, kun se tekee työtä?
@@ -17,7 +17,7 @@ Näet, mitä agentti tekee itse ja missä kohdassa ihminen päättää. Silloin 
 - 3 Anna tiedot ja rajat: mitä agentti tarvitsee työhönsä?
 - 4 Oma agentti: minkä tehtävän sinä voit antaa?
 
-Kouluttaja kertoo ensin määritelmän. Sitten hän näyttää noin 12 minuutin demossa agentin, joka käyttää tietokonetta itse. Demon agentti on yleisagentti. Ilman ohjeita se päättää itse, miten etenee. Demossa se saa kuitenkin tavoitteen ja Soljuman määrityksen. Päivän lopussa näet, miten se eroaa agenttien linjastosta. Demon jälkeen kouluttaja käy läpi päivän neljä osaa.
+Kouluttaja kertoo ensin määritelmän ja näyttää sitten noin 12 minuutin demossa, miten yleisagentti käyttää tietokonetta. Ilman ohjeita agentti päättää itse, miten etenee. Demossa se saa tavoitteen ja Soljuman määrityksen. Päivän lopussa näet, miten yleisagentti eroaa agenttien linjastosta. Demon jälkeen kouluttaja esittelee päivän neljä osaa.
 
 ## Tehtävä 1: Seuraa, mitä agentti tekee itse
 Aikaa: 12 minuuttia, demon aikana
@@ -25,8 +25,8 @@ Tarvitset: paperin ja kynän.
 1. Kirjoita paperille kolme otsikkoa: Tehtävä, Agentti teki itse ja Ihminen päätti.
 2. Kirjoita ensimmäisen otsikon alle, minkä tehtävän agentti sai.
 3. Kirjoita toisen otsikon alle kaksi asiaa, jotka agentti teki itse.
-4. Kirjoita kolmannen otsikon alle, missä kohdassa agentti pysähtyi. Kirjoita myös, kuka päätti, mitä seuraavaksi tehdään.
-Onnistui, kun: osaat sanoa agentin tehtävän, kaksi asiaa, jotka se teki itse, ja kohdan, jossa ihminen päätti.
+4. Kirjoita kolmannen otsikon alle, missä kohdassa agentti pysähtyi. Kirjaa myös, kuka päätti seuraavasta vaiheesta.
+Onnistui, kun: osaat kertoa agentin tehtävän, kaksi asiaa, jotka se teki itse, ja kohdan, jossa ihminen teki päätöksen.
 
 ## Tehtävä 2: Kysy hintaa ilman hinnastoa
 Aikaa: 5 minuuttia
@@ -37,30 +37,30 @@ KUVA: cg-uusi-keskustelu.png
 3. Kirjoita paperille hinta, jonka tekoäly kertoi. Jos se ei kertonut hintaa, kirjoita "ei hintaa".
 4. Avaa tiedosto hinnasto.md ja etsi taulukosta rivi "Tekoäly työssä, koulutuspäivä".
 AINEISTO: hinnasto.md
-5. Vertaa hinnaston hintaa paperille kirjoittamaasi hintaan. Soljuma on keksitty yritys, joten sen hinnat löytyvät vain tästä tiedostosta.
-Onnistui, kun: osaat sanoa, oliko tekoälyn vastaus sama kuin hinnastossa, ja mistä tarkistit sen.
+5. Vertaa hinnastoa paperille merkitsemääsi hintaan. Käytä vertailussa keksityn Soljuman harjoitushinnastoa.
+Onnistui, kun: osaat kertoa, täsmäsikö tekoälyn vastaus hinnastoon ja mistä tarkistit hinnan.
 
 ## Tehtävä 3: Kirjoita tehtävä agentille
 Aikaa: 3 minuuttia
 Tarvitset: paperin ja kynän.
-1. Minkä toistuvan työtehtävän haluaisit antaa agentin hoidettavaksi? Se voisi olla esimerkiksi kurssitiedusteluihin vastaaminen tai tarjousten laatiminen.
+1. Minkä toistuvan työtehtävän antaisit agentille? Voisit valita esimerkiksi kurssitiedustelut tai tarjousten laatimisen.
 2. Kirjoita tehtävä paperille yhdellä virkkeellä.
 3. Poista virkkeestä asiakkaiden ja työkavereiden nimet. Poista myös muut tiedot, joista ihmisen voi tunnistaa.
-4. Pidä paperi tallessa. Otat sen esiin osassa 4.
+4. Säästä paperi osaa 4 varten.
 Onnistui, kun: paperilla on yksi virke, jossa ei ole kenenkään nimeä.
 
 ## Jos jumitut
 - Jos jokin kohta demosta meni ohi, kysy siitä kouluttajalta demon jälkeen.
-- Jos palvelusi ei vielä toimi, katso vierustoverisi vastausta ja vertailkaa yhdessä. Kouluttaja auttaa tunnuksen kanssa.
-- Jos sivun tiedostot eivät aukea, saat aineiston kouluttajalta. Jos hinnasto ei aukea, katso se vierustoverin koneelta. Hinnaston mukaan koulutuspäivä maksaa 2 380 € ilman arvonlisäveroa.
-- Jos tiedosto hinnasto.md avautuu oudossa ohjelmassa, avaa se tekstieditorilla, esimerkiksi Muistiolla tai TextEditillä.
-- Jos palvelusi hakee vastauksen verkosta, katso, minkä yrityksen tiedoista vastaus on koottu. Soljuman hinnastoa ei ole verkossa.
+- Jos palvelusi ei vielä toimi, tutki vierustoverisi vastausta hänen kanssaan. Kouluttaja auttaa tunnuksen kanssa.
+- Jos sivun tiedostot eivät aukea, saat aineiston kouluttajalta. Jos hinnasto ei aukea, katso se vierustoverin koneelta.
+- Jos hinnasto.md aukeaa vieraassa ohjelmassa, avaa se tekstieditorissa, kuten Muistiossa tai TextEditissä.
+- Jos palvelusi käyttää verkkohakua, katso, mistä sen vastaus on peräisin. Tarkista hinta tämän harjoituksen hinnastosta.
 - Jos käytät ChatGPT:n ilmaista tunnusta, vastauksen alla voi näkyä mainos, jonka kulmassa lukee Mainos. Se ei kuulu tekoälyn vastaukseen.
 - Jos et keksi työtehtävää, mieti, minkä viestin tai tekstin kirjoitat lähes samanlaisena joka viikko.
 - Jos työtehtävässäsi käsitellään asiakkaiden terveystietoja tai henkilöstötietoja, valitse siitä osa, jossa niitä ei tarvita. Se voi olla esimerkiksi yleinen ohje tai pohja.
 
 ## Käsitteet
-- Agentti: tekoäly, jolle voi antaa tehtävän hoidettavaksi. Agentit, joita tänään käytät, tekevät työn vaiheittain ja pysähtyvät pyytämään hyväksynnän.
+- Agentti: tekoäly, jolle voi antaa tehtävän hoidettavaksi. Tänään käyttämäsi agentit etenevät vaiheittain ja pysähtyvät pyytämään hyväksynnän.
 - Soljuma Oy: keksitty harjoitusyritys, jonka aineistolla harjoittelet koko päivän.
 
 ## Seuraavaksi

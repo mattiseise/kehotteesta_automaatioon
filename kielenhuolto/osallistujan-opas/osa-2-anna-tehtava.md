@@ -3,7 +3,7 @@ Aika: 9.30–10.15
 Korostus: antaa tehtävän
 
 ## Lupaus
-Sinulla on tallessa oma käsittelyohje, jolla tekoäly käsittelee asiakasviestin aina samalla tavalla.
+Sinulla on tallessa käsittelyohje, jolla tekoäly käsittelee asiakasviestit aina samalla tavalla.
 
 ## Määritelmän kohta
 Tässä osassa käsitellään määritelmän kohtaa "antaa tehtävän". Iltapäivällä saman tehtävän tekee agentti.
@@ -18,22 +18,22 @@ Kun kirjoitat kehotteen joka kerta uudestaan, tulos vaihtelee. Tallennetussa ohj
 - O Optimoi vaihtoehdoista: pyydä useita vaihtoehtoja, arvioi ne ja paranna paras.
 - A Arkistoi onnistuminen: tallenna toimiva ohje, jotta voit käyttää sitä uudelleen.
 
-Kouluttaja näyttää kahdeksassa minuutissa, missä T ja A näkyvät käsittelyohjeessa. Hän kertoo myös, miksi kysyt puuttuvat tiedot asiakkaalta itse.
+Kouluttaja näyttää kahdeksassa minuutissa käsittelyohjeen T- ja A-kohdat. Hän kertoo myös, miksi kysyt puuttuvat tiedot asiakkaalta itse.
 
 ## Tehtävä 1: Käsittele ensimmäinen asiakasviesti
 Aikaa: 15 minuuttia
 Tarvitset: asiakasviesti-1.txt, paperin ja tekstieditorin.
 1. Lue viesti tiedostosta asiakasviesti-1.txt.
 AINEISTO: asiakasviesti-1.txt
-2. Mitä tietoja tarjoukseen tarvitaan, mutta viestistä puuttuu? Kirjoita ne paperille ennen kuin annat viestin tekoälylle.
+2. Mitkä tarjouksessa tarvittavat tiedot puuttuvat viestistä? Kirjoita ne paperille ennen kuin annat viestin tekoälylle.
 3. Avaa uusi keskustelu ja liitä käsittelyohje viestikenttään.
 POHJA: h1-kasittelyohje
 KUVA: cg-ohje-viestikentassa.png
-4. Liitä viesti rivin LIITÄ ASIAKKAAN VIESTI TÄHÄN tilalle ja lähetä.
+4. Korvaa rivi LIITÄ ASIAKKAAN VIESTI TÄHÄN asiakkaan viestillä ja lähetä.
 KUVA: cg-viesti-rivin-tilalla.png
 5. Vertaa tulosteen kenttää puuttuvat_tiedot paperille kirjoittamaasi listaan.
-6. Lue vastausluonnos. Jos siinä on tieto, jota asiakas ei kirjoittanut, se on tekoälyn arvaus. Tällainen tieto voi olla esimerkiksi hinta tai päivämäärä.
-7. Kopioi tuloste painamalla vastauksen alla olevaa ensimmäistä kuvaketta. Tallenna tuloste nimellä tuloste-viesti-1.txt. Iltapäivällä vertaat agentin työtä siihen.
+6. Lue vastausluonnos. Merkitse tarkistettavaksi väite, jolle et löydä tukea asiakkaan viestistä tai käsittelyohjeen taustatiedoista.
+7. Kopioi tuloste painamalla vastauksen alla olevaa ensimmäistä kuvaketta. Tallenna tuloste nimellä tuloste-viesti-1.txt iltapäivän vertailua varten.
 KUVA: cg-kopioi.png
 Onnistui, kun: olet verrannut kenttää puuttuvat_tiedot omaan listaasi ja osaat sanoa, olivatko niissä samat tiedot.
 
@@ -41,22 +41,22 @@ Onnistui, kun: olet verrannut kenttää puuttuvat_tiedot omaan listaasi ja osaat
 Aikaa: 12 minuuttia
 Tarvitset: asiakasviesti-2.txt, paperin ja tekstieditorin.
 1. Etsi ohjeesta T ja A eli kohdat TAUSTATIEDOT ja TAVOITE. Kun otat ohjeen omaan työhösi, muutat juuri nämä kohdat.
-2. Mitä kumpikin kohta kertoo tekoälylle? Kirjoita paperille yksi asia kummastakin.
+2. Mitä tekoäly saa tietää kummastakin kohdasta? Kirjaa paperille yksi asia kummastakin.
 3. Kopioi ohje tekstieditoriin.
 POHJA: h1-kasittelyohje
-4. Tee ohjeeseen yksi muutos. Voit vaihtaa sinuttelun teitittelyksi, kirjoittaa allekirjoitukseen oman nimesi tai lisätä TAVOITE-kohtaan, että vastaus on enintään viisi virkettä. Älä vielä vaihda Soljuman taustatietoja omiisi. Muuten vastaus kirjoitetaan väärän yrityksen nimissä.
+4. Tee ohjeeseen yksi muutos: vaihda sinuttelu teitittelyksi, lisää allekirjoitukseen oma nimesi tai rajaa TAVOITE-kohdassa vastaus enintään viiteen virkkeeseen. Älä vielä vaihda Soljuman taustatietoja omiisi. Muuten vastaus kirjoitetaan väärän yrityksen nimissä.
 5. Tallenna ohje uudella nimellä, esimerkiksi oma-kasittelyohje.txt.
 6. Avaa uusi keskustelu ja liitä siihen muokattu ohje.
-7. Korvaa ohjeen viimeinen rivi tiedoston asiakasviesti-2.txt viestillä ja lähetä.
+7. Korvaa ohjeen viimeinen rivi tiedoston asiakasviesti-2.txt sisällöllä ja lähetä.
 AINEISTO: asiakasviesti-2.txt
-8. Lue viesti itse. Tarkista sitten kenttä kerrallaan, että asiakkaan, organisaation ja koulutuksen tiedot löytyvät viestistä ja että kentät ovat ennallaan.
-Onnistui, kun: paperilla on yksi asia kummastakin kohdasta, muutoksesi näkyy tulosteessa, kentät ovat ennallaan ja puuttuvat_tiedot vastaa viestiä.
+8. Lue viesti itse. Tarkista kenttä kerrallaan, että asiakkaan, organisaation ja koulutuksen tiedot ovat peräisin viestistä. Katso myös, että kentät ovat ennallaan.
+Onnistui, kun: paperilla on yksi asia kummastakin kohdasta, muutoksesi näkyy tulosteessa ja kentät ovat ennallaan. Kenttä puuttuvat_tiedot vastaa viestiä.
 
 ## Jos jumitut
-- Jos tekoäly vastaa asiakkaalle suoraan eikä palauta lomaketta, viesti on todennäköisesti ohjeen edessä tai omana viestinään. Avaa uusi keskustelu ja liitä ensin ohje ja sitten viesti ohjeen viimeisen rivin tilalle.
+- Jos tekoäly vastaa asiakkaalle suoraan eikä palauta lomaketta, viesti on todennäköisesti ennen ohjetta tai erillisessä viestissä. Avaa uusi keskustelu ja liitä ensin ohje ja sitten viesti ohjeen viimeisen rivin tilalle.
 - Jos rivin korvaaminen viestillä ei onnistu, siirry ohjeen loppuun, paina Shift+Enter ja liitä viesti uudelle riville. Pelkkä Enter lähettää viestin heti.
 - Jos tekoäly kirjoittaa lomakkeen ympärille selityksiä tai otsikoita, se ei haittaa. Riittää, että kentät löytyvät.
-- Jos toisessa tehtävässä tulosteen kentät muuttuvat, tarkista, ettet muuttanut ohjeen kohtaa TULOSTE. Jos TAVOITE-kohdan muutos ei näy, tee muutos sen sijaan sävyyn tai allekirjoitukseen.
+- Jos kentät muuttuvat toisessa tehtävässä, tarkista, että ohjeen kohta TULOSTE on ennallaan. Jos TAVOITE-kohdan muutos ei näy, tee muutos sen sijaan sävyyn tai allekirjoitukseen.
 - Jos et ehdi tallentaa tulostetta, jätä keskustelu auki tai palaa siihen myöhemmin palvelusi keskusteluhistoriasta.
 - Jos aika loppuu kesken toisen tehtävän, tallenna ohje. Yksi muutos ja tallennettu ohje riittävät.
 
