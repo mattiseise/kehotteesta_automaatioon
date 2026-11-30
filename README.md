@@ -18,8 +18,9 @@ osallistuja/               osallistujan sivusto (itsenäinen)
 
 esittely/                  koulutuskokonaisuuden esittely (kulku, diat, video, testitehtävät)
 diat/esittajat/            esittäjien diat (21 kpl), itsenäinen
-diat/luennoija/            päivän diat osallistujille (37 kpl, EI puhujan muistiinpanoja), itsenäinen
-diat/kouluttaja/           samat diat puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä)
+diat/luennoija/            päivän diat osallistujille osiin jaettuina (osa 0 Lämmittely 4 + luentodiat 37, EI muistiinpanoja);
+                           katselimessa osanapit 0–4, ruudukko osittain; hash = dian numero (#28, Lämmittely #0.1)
+diat/kouluttaja/           samat osiin jaetut diat puhujan muistiinpanoineen (Lämmittelyllä ei muistiinpanoja) (linkki vain kouluttajan pikalinkeistä)
 diat/osa-0/ … osa-4/      osallistujan sivun osakohtaiset sarjat: osa 0 Lämmittely (tools/mallit/lammittely/),
                            osat 1–4 luentodioista 1–8, 9–14, 15–27 ja 28–37 (OSIEN_DIAT build.py:ssä)
   index.html               katselin
@@ -45,7 +46,7 @@ Jokainen osio (`osallistuja/`, `diat/esittajat/`, `diat/luennoija/`, `kouluttaja
 - Nuolinäppäimet, välilyönti, Page Up ja Page Down siirtävät diasta toiseen. Home ja End hyppäävät alkuun ja loppuun.
 - `G` avaa ruudukkoyleiskatsauksen, `N` näyttää puhujan muistiinpanot, `F` vaihtaa koko ruudun.
 - Kosketuslaitteella dioja pyyhkäistään, ja alapalkissa on napit.
-- Diaindeksi on URL-hashissa, esimerkiksi `diat/luennoija/#9` avaa 9. dian.
+- Dian numero on URL-hashissa, esimerkiksi `diat/luennoija/#9` avaa luentodian 9 ja `#0.2` Lämmittelyn toisen dian. Esittäjien dioissa hash on järjestysnumero.
 - Dia (1920 × 1080) skaalautuu ikkunaan kuvasuhde säilyttäen.
 - Animoiduissa dioissa (esittäjien diat 8, 9 ja 11) animaatio toistuu, kun dia avautuu. Dialla on painike "Toista animaatio". Jos selain pyytää vähemmän liikettä (`prefers-reduced-motion`), loppu­tila näytetään heti.
 

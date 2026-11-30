@@ -205,6 +205,57 @@ def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsi
     return len(dias), sum(1 for d in dias if d['note'])
 
 
+OSAT_META = {
+    0: ('Lämmittely', '8.30–9.00', '#5F596C'),
+    1: ('Mitä agentit ovat?', '9.00–9.30', '#6B4FD8'),
+    2: ('Anna tehtävä', '9.30–10.15', '#96650A'),
+    3: ('Anna tiedot ja rajat', '10.25–11.30 ja 12.15–13.15', '#0F766E'),
+    4: ('Oma agentti', '13.30–15.00', '#B4235A'),
+}
+
+
+def paivan_diat(canvas, osat, muistiinpanot):
+    """Koulutuspäivän diat osittain: osa 0 = Lämmittelyn omat diat (tunnus 0.1, 0.2 ...),
+    osat 1-4 = luentodiat kanvaksen numeroin (OSIEN_DIAT). Palauttaa listan sarjan dioista."""
+    luento = jarjestys(canvas, 'luentodiat', lambda k: k.startswith('luento-'))
+    diat = []
+    for osa in osat:
+        if osa == 0:
+            for j, polku in enumerate(sorted(LAMMITTELY.glob('lammittely-*.dc.html')), 1):
+                diat.append({'lahde': polku, 'osa': 0, 'nro': '0.%d' % j, 'note': ''})
+        else:
+            for i in OSIEN_DIAT[osa]:
+                k = luento[i - 1]
+                note = muistiinpano(canvas, 'luento-puhe-%02d' % i, canvas['boards'][k]) if muistiinpanot else ''
+                diat.append({'lahde': k, 'osa': osa, 'nro': str(i), 'note': note})
+    return diat
+
+
+def kirjoita_sarja(canvas, kohde, otsikko, kuvaus, diat, paluu=('../../index.html', 'Etusivu')):
+    """Kirjoittaa osiin jaetun diasarjan (katselin näyttää osat ja ruudukon osittain)."""
+    tyhjenna(kohde)
+    ulos = []
+    for n, d in enumerate(diat, 1):
+        if isinstance(d['lahde'], Path):
+            src = kouluttajakuvat(lue(d['lahde']), '../assets/', 250, kohde / 'assets')
+            sivu, nimi = dia_sivu(src, d['lahde'].name, '../assets/logo-valkoinen.png')
+            nimi = re.sub(r'^[^:]*:\s*', '', nimi)
+        else:
+            sivu, _ = dia_sivu(lue(LAHDE / 'luento' / d['lahde']), d['lahde'], '../assets/logo-valkoinen.png')
+            nimi = re.sub(r'^\d+\.\s*', '', canvas['boards'][d['lahde']]['title'])
+        kirjoita(kohde / 'slides' / ('%02d.html' % n), sivu)
+        ulos.append({'src': 'slides/%02d.html' % n, 'title': nimi, 'note': d['note'], 'osa': d['osa'], 'nro': d['nro']})
+    for f in ('slide.js', 'viewer.js', 'viewer.css'):
+        tuo(MALLIT / f, kohde / 'assets' / f)
+    tuo(LAHDE / 'assets' / 'logo-valkoinen.png', kohde / 'assets' / 'logo-valkoinen.png')
+    tuo(LAHDE / 'assets' / 'logo-tumma.png', kohde / 'assets' / 'logo-tumma.png')
+    osat = sorted({d['osa'] for d in ulos})
+    meta = [{'nro': o, 'nimi': OSAT_META[o][0], 'aika': OSAT_META[o][1], 'vari': OSAT_META[o][2]} for o in osat]
+    data = json.dumps({'title': otsikko, 'slides': ulos, 'osat': meta}, ensure_ascii=False).replace('</', '<\\/')
+    kirjoita(kohde / 'index.html', katselin(otsikko, kuvaus, data, paluu))
+    return len(ulos), sum(1 for d in ulos if d['note'])
+
+
 def katselin(otsikko, kuvaus, data, paluu=('../../index.html', 'Etusivu')):
     return """<!doctype html>
 <html lang="fi">
@@ -379,7 +430,6 @@ p{{margin:0}}
 
 # Luentodiojen jako osallistujan sivun osiin (kanvaksen numerot, ks. puhujan muistiinpanojen kellonajat).
 OSIEN_DIAT = {1: range(1, 9), 2: range(9, 15), 3: range(15, 28), 4: range(28, 38)}
-OSIEN_NIMET = {0: 'Lämmittely', 1: 'Mitä agentit ovat?', 2: 'Anna tehtävä', 3: 'Anna tiedot ja rajat', 4: 'Oma agentti'}
 LAMMITTELY = MALLIT / 'lammittely'
 KUVAT = MALLIT / 'kuvat'
 KOULUTTAJAT = {'matti': 'Matti', 'kari': 'Kari'}
@@ -579,31 +629,28 @@ def main():
     n1, m1 = rakenna_diat(
         canvas, 'diat', 'diat', lambda k: k.startswith('dia-') or k == 'Main.dc.html', 'muistiinpano-%02d',
         ROOT / 'diat' / 'esittajat', 'Esittäjien diat · Kehotteesta automaatioon', 'Esittäjien diat')
-    n2, m2 = rakenna_diat(
-        canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
-        ROOT / 'diat' / 'luennoija', 'Diat · Kehotteesta automaatioon', 'Diat', muistiinpanot=False)
-    # Kouluttajan versio samoista dioista puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä).
-    n3, m3 = rakenna_diat(
-        canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
-        ROOT / 'diat' / 'kouluttaja', 'Kouluttajan diat · Kehotteesta automaatioon', 'Kouluttajan diat')
-    # Osallistujan sivun osakohtaiset sarjat: Lämmittely (osa 0) omista dioistaan, osat 1-4 luentodioista ilman muistiinpanoja.
+    # Koko päivän diat osiin jaettuina (osa 0 Lämmittely + luentodiat 1-37). Luentodioilla säilyy kanvaksen numero,
+    # jota käsikirjoitukset käyttävät (esim. "Dia 28"); URL-hash on sama numero (#28), Lämmittelyllä #0.1 ...
+    luento_n = len(jarjestys(canvas, 'luentodiat', lambda k: k.startswith('luento-')))
     kaikki = set()
     for r in OSIEN_DIAT.values():
         if kaikki & set(r):
             sys.exit('Osien diat menevät päällekkäin')
         kaikki |= set(r)
-    if kaikki != set(range(1, n2 + 1)):
-        sys.exit('Osien diat eivät kata luentodioja 1-%d' % n2)
+    if kaikki != set(range(1, luento_n + 1)):
+        sys.exit('Osien diat eivät kata luentodioja 1-%d' % luento_n)
+    n2, m2 = kirjoita_sarja(canvas, ROOT / 'diat' / 'luennoija', 'Diat · Kehotteesta automaatioon', 'Diat',
+                            paivan_diat(canvas, range(5), False))
+    # Kouluttajan versio samoista dioista puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä).
+    n3, m3 = kirjoita_sarja(canvas, ROOT / 'diat' / 'kouluttaja', 'Kouluttajan diat · Kehotteesta automaatioon',
+                            'Kouluttajan diat', paivan_diat(canvas, range(5), True))
+    # Osallistujan sivun osakohtaiset sarjat (ilman muistiinpanoja).
     diamaarat = {}
-    diamaarat[0], _ = rakenna_diat(
-        canvas, sorted(LAMMITTELY.glob('lammittely-*.dc.html')), None, None, None,
-        ROOT / 'diat' / 'osa-0', 'Osa 0: Lämmittely · Kehotteesta automaatioon', 'Osa 0: Lämmittely',
-        muistiinpanot=False, paluu=('../../osallistuja/#osa-0', 'Takaisin osaan 0'))
-    for osa, r in OSIEN_DIAT.items():
-        diamaarat[osa], _ = rakenna_diat(
-            canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
-            ROOT / 'diat' / ('osa-%d' % osa), 'Osa %d: %s · Kehotteesta automaatioon' % (osa, OSIEN_NIMET[osa]),
-            'Osa %d: %s' % (osa, OSIEN_NIMET[osa]), muistiinpanot=False, valinta=set(r),
+    for osa in range(5):
+        nimi = OSAT_META[osa][0]
+        diamaarat[osa], _ = kirjoita_sarja(
+            canvas, ROOT / 'diat' / ('osa-%d' % osa), 'Osa %d: %s · Kehotteesta automaatioon' % (osa, nimi),
+            'Osa %d: %s' % (osa, nimi), paivan_diat(canvas, [osa], False),
             paluu=('../../osallistuja/#osa-%d' % osa, 'Takaisin osaan %d' % osa))
     k = rakenna_kouluttaja()
     o = rakenna_osallistuja(diamaarat)

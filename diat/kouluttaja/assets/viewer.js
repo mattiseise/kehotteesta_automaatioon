@@ -7,6 +7,11 @@
   var fsSallittu = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
   var DATA = JSON.parse(document.getElementById('dia-data').textContent);
   var S = DATA.slides, N = S.length;
+  /* Osiin jaettu sarja: jokaisella dialla on osa ja numero (luentodioilla kanvaksen numero, Lämmittelyllä 0.1 ...). */
+  var OSAT = DATA.osat || [];
+  var OSA = {}; OSAT.forEach(function (o) { OSA[o.nro] = o; });
+  function tunnus(i) { return S[i].nro || String(i + 1); }
+  function osanDiat(o) { var a = []; S.forEach(function (s, i) { if (s.osa === o) a.push(i); }); return a; }
   var kehys = document.getElementById('dia');
   var laskuri = document.getElementById('laskuri');
   var otsikko = document.getElementById('otsikko');
@@ -42,12 +47,41 @@
     try { if (w && typeof w.diaKaikki === 'function') { w.diaKaikki(); return; } } catch (e) {}
     if (w) w.postMessage({ dia: 'kaikki' }, '*');
   });
-  function paivitaLaskuri() { laskuri.textContent = (idx + 1) + ' / ' + N + vaiheTeksti; }
+  function paivitaLaskuri() {
+    var s = S[idx];
+    if (OSAT.length && s.osa !== undefined) {
+      var d = osanDiat(s.osa);
+      laskuri.textContent = 'Osa ' + s.osa + ' · ' + (d.indexOf(idx) + 1) + ' / ' + d.length + vaiheTeksti;
+    } else laskuri.textContent = (idx + 1) + ' / ' + N + vaiheTeksti;
+  }
+  /* Osanapit (vain kun sarjassa on useampi osa): hyppy osan ensimmäiseen diaan. */
+  var osaNapit = [];
+  if (OSAT.length > 1) {
+    var ryhma = document.createElement('div');
+    ryhma.className = 'osat'; ryhma.setAttribute('role', 'group'); ryhma.setAttribute('aria-label', 'Päivän osat');
+    OSAT.forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'osa'; b.textContent = o.nro;
+      b.style.setProperty('--osa', o.vari);
+      b.title = 'Osa ' + o.nro + ': ' + o.nimi + ' (' + o.aika + ')';
+      b.setAttribute('aria-label', b.title);
+      b.addEventListener('click', function () { nayta(osanDiat(o.nro)[0]); });
+      ryhma.appendChild(b); osaNapit.push({ nro: o.nro, nappi: b });
+    });
+    laskuri.parentNode.insertBefore(ryhma, edellinen);
+  }
+  function paivitaOsat() {
+    var s = S[idx];
+    osaNapit.forEach(function (x) { x.nappi.setAttribute('aria-current', x.nro === s.osa ? 'true' : 'false'); });
+  }
   var muistiinpanoja = S.some(function (s) { return s.note; });
   if (!muistiinpanoja) muistNappi.hidden = true;
 
   function lue() {
-    var n = parseInt(location.hash.replace(/^#/, ''), 10);
+    var h = location.hash.replace(/^#/, '');
+    for (var i = 0; i < N; i++) if (S[i].nro && S[i].nro === h) return i;
+    if (S[0] && S[0].nro) return 0;
+    var n = parseInt(h, 10);
     return isNaN(n) ? 0 : Math.max(0, Math.min(N - 1, n - 1));
   }
   function nayta(i, paivitaHash) {
@@ -57,12 +91,14 @@
     kehys.title = s.title;
     vaiheTeksti = '';
     paivitaLaskuri();
-    otsikko.textContent = s.title;
+    var o = OSAT.length && s.osa !== undefined ? OSA[s.osa] : null;
+    otsikko.textContent = (s.nro ? s.nro + '. ' : '') + s.title + (o && OSAT.length > 1 && s.title.indexOf('Osa ' + o.nro) !== 0 ? ' · Osa ' + o.nro + ': ' + o.nimi : '');
+    paivitaOsat();
     edellinen.disabled = idx === 0;
     seuraava.disabled = idx === N - 1;
-    document.title = (idx + 1) + '. ' + s.title + ' · ' + DATA.title;
+    document.title = tunnus(idx) + '. ' + s.title + ' · ' + DATA.title;
     if (paivitaHash !== false) {
-      var h = '#' + (idx + 1);
+      var h = '#' + tunnus(idx);
       if (location.hash !== h) history.replaceState(null, '', h);
     }
     paivitaMuist();
@@ -93,13 +129,24 @@
   }
   function rakennaRuudukko() {
     var rivi = ruudukko.querySelector('.rivi');
+    var edellinenOsa = null;
     S.forEach(function (s, i) {
+      if (OSAT.length > 1 && s.osa !== edellinenOsa) {
+        edellinenOsa = s.osa;
+        var o = OSA[s.osa], h = document.createElement('h3');
+        h.className = 'osa-otsikko'; h.style.setProperty('--osa', o.vari);
+        h.innerHTML = '<span class="nro"></span><span class="nimi"></span><span class="aika"></span>';
+        h.querySelector('.nro').textContent = o.nro;
+        h.querySelector('.nimi').textContent = o.nimi;
+        h.querySelector('.aika').textContent = o.aika + ' · ' + osanDiat(o.nro).length + ' diaa';
+        rivi.appendChild(h);
+      }
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'ruutu' + (i === idx ? ' nyt' : '');
       var kuva = document.createElement('div'); kuva.className = 'kuva';
       var f = document.createElement('iframe'); f.src = s.src; f.loading = 'lazy'; f.tabIndex = -1; f.setAttribute('aria-hidden', 'true'); f.title = '';
       kuva.appendChild(f);
-      var t = document.createElement('span'); t.innerHTML = '<b></b> '; t.querySelector('b').textContent = (i + 1) + '.'; t.appendChild(document.createTextNode(s.title));
+      var t = document.createElement('span'); t.innerHTML = '<b></b> '; t.querySelector('b').textContent = tunnus(i) + '.'; t.appendChild(document.createTextNode(s.title));
       b.appendChild(kuva); b.appendChild(t);
       b.addEventListener('click', function () { nayta(i); ruudukkoNakyviin(false); });
       rivi.appendChild(b);
