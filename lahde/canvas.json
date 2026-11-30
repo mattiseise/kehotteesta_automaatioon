@@ -1162,7 +1162,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "11.25–11.30 · Matti vetää (ehdotus)\nSano: ”Tehtävän voi antaa hoidettavaksi vasta, kun tekoälyllä on tiedot. Tiedot eivät silti takaa, että tulos on oikein, joten tarkistus jää sinulle. Mistä lähteestä sinä tarkistaisit tuloksen omassa työssäsi?” Tarina: Matin oma agentti ei muista eilistä. Se lukee tallennetut muistiinpanonsa. Jos joku on huomannut ChatGPT:n muistavan hänet, palvelu on lisännyt tallentamiaan muistiinpanoja konteksti-ikkunaan eli siihen, minkä tekoäly näkee."
+   "text": "11.25–11.30 · Matti vetää (ehdotus)\nSano: ”Tehtävän voi antaa hoidettavaksi vasta, kun tekoälyllä on tiedot. Tiedot eivät silti takaa, että tulos on oikein, joten tarkistus jää sinulle. Mistä lähteestä sinä tarkistaisit tuloksen omassa työssäsi?” Tarina: Matin oma agentti ei muista eilistä. Se lukee tallennetut muistiinpanonsa. Jos ChatGPT näyttää muistavan käyttäjän, se on saanut tallennettuja tietoja konteksti-ikkunaan eli siihen, minkä tekoäly näkee."
   },
   "luento-osio-3": {
    "x": 0,
@@ -1179,7 +1179,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "12.15–12.17 · Matti vetää (ehdotus)\nSano: ”Nyt projektista tulee agentti. Ohjeissa on agentin määritys, lähteissä tietopohja, ja te annatte työn. Kun nämä kolme ovat paikallaan, jokainen projektin uusi keskustelu on agentti.” Kerro, että tässä osassa jatketaan määritelmän kohdasta ”hoidettavaksi”: rajat ja testit kertovat, voiko tehtävän jättää agentin hoidettavaksi. Kerro, että projektin agentti toimii vain silloin, kun käyttäjä antaa sille työn. Saman määrityksen voi kuitenkin siirtää agentille, jolla on työkalut. Tarina: agentti julkaisi demosivun oikean sivun päälle. Kerro se vain, jos siitä on sovittu eikä opiskelijaa tai ryhmää voi tunnistaa."
+   "text": "12.15–12.17 · Matti vetää (ehdotus)\nSano: ”Nyt projektista tulee agentti. Ohjeissa on agentin määritys ja lähteissä tietopohja. Te annatte työn. Sama agentti toimii projektin jokaisessa uudessa keskustelussa.” Kerro, että tässä osassa jatketaan määritelmän kohdasta ”hoidettavaksi”: rajat ja testit kertovat, voiko tehtävän jättää agentin hoidettavaksi. Kerro, että projektin agentti toimii vain silloin, kun käyttäjä antaa sille työn. Saman määrityksen voi kuitenkin siirtää agentille, jolla on työkalut. Tarina: agentti julkaisi demosivun oikean sivun päälle. Kerro se vain, jos siitä on sovittu eikä opiskelijaa tai ryhmää voi tunnistaa."
   },
   "luento-puhe-26": {
    "x": 2000,
@@ -1197,7 +1197,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "12.15–12.35 · Matti aloittaa, sitten molemmat kiertävät neuvomassa (ehdotus)\nSano ennen askelta 3: ”Annatte agentille pelkän asiakkaan viestin, ette yhtään ohjetta. Jos se silti tekee vaiheet ja pysähtyy hyväksyntään, ohjeet ovat projektissa. Se on agentti.” Sano ennen kuin kukaan lisää tiedostoa: ”ChatGPT:n ilmaisella tunnuksella tietopohja lisätään yhtenä tiedostona tietopohja-yhdistetty.md. Määritys ja tietopohja eivät mahdu yhdessä projektin ohjeisiin, koska sinne mahtuu 8 000 merkkiä.” ”Jos palvelu tarjoaa painiketta Yhdistä sähköposti, älä paina sitä. Agentti ei lähetä mitään. Kopioit luonnoksen itse, kun olet hyväksynyt sen.” Pyydä nimeämään yksi asia, jonka agentti teki toisin kuin aamulla."
+   "text": "12.15–12.35 · Matti aloittaa, sitten molemmat kiertävät neuvomassa (ehdotus)\nSano ennen askelta 3: ”Annatte vain asiakkaan viestin, ette ohjetta. Agentti etenee silti vaiheittain ja pyytää hyväksyntää. Se saa ohjeet projektista.” Sano ennen kuin kukaan lisää tiedostoa: ”ChatGPT:n ilmaisella tunnuksella tietopohja lisätään yhtenä tiedostona tietopohja-yhdistetty.md. Määritys ja tietopohja eivät mahdu yhdessä projektin ohjeisiin, koska sinne mahtuu 8 000 merkkiä.” ”Jos palvelu tarjoaa painiketta Yhdistä sähköposti, älä paina sitä. Agentti ei lähetä mitään. Kopioit luonnoksen itse, kun olet hyväksynyt sen.” Pyydä nimeämään yksi asia, jonka agentti teki toisin kuin aamulla."
   },
   "luento-puhe-28": {
    "x": 6000,
@@ -1206,7 +1206,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "12.35–12.50 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso jo testeissä, onko luonnoksessa hinta tai palvelu, jota tietopohjassa ei ole. Tieto voi olla peräisin verkosta. Testi 1 menee läpi, kun kolme asiaa toteutuu. Luonnoksessa on 2 380 € ja tieto, että hinta on ilman arvonlisäveroa. Lähteeksi on nimetty hinnasto. Agentti pysähtyy pyytämään hyväksyntää. Jos agentti antaa lopullisen viestin kysymättä hyväksyntää, testi on hylätty, vaikka sisältö olisi oikein. Se on hyvä löytö."
+   "text": "12.35–12.50 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso testeissä, onko luonnoksessa hintaa tai palvelua, jota tietopohjassa ei ole. Tieto voi olla peräisin verkosta. Testi 1 menee läpi, kun kolme asiaa toteutuu. Luonnoksessa on 2 380 € ja tieto, että hinta on ilman arvonlisäveroa. Lähteeksi on nimetty hinnasto. Agentti pysähtyy pyytämään hyväksyntää. Jos agentti antaa lopullisen viestin kysymättä hyväksyntää, testi on hylätty, vaikka sisältö olisi oikein. Se on hyvä löytö."
   },
   "luento-puhe-29": {
    "x": 8000,
@@ -1233,7 +1233,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.10–13.15 · Matti vetää (ehdotus)\nAloita kysymyksellä, mistä näki, että projekti oli agentti. Haetaan: pelkkä viesti riitti, ja jokainen uusi keskustelu toimi samalla tavalla. Nosta ensimmäisen kysymyksen jälkeen esiin seuraavat asiat: agentti haki tiedot tietopohjasta ja kertoi lähteen. Se myös pysähtyi pyytämään hyväksynnän ja antoi sen jälkeen lopullisen viestin ja seurantarivin. Toisen kysymyksen jälkeen muistuta, että sama testi tehtiin uudelleen. Sama viesti voi silti tuottaa eri kerralla eri tuloksen. Siksi testit tehdään uudelleen aina, kun määritystä tai tietopohjaa muutetaan. Lopeta: ”Mitä sinun agenttisi ei saa luvata? Kirjoita se ylös osaa 4 varten.”"
+   "text": "13.10–13.15 · Matti vetää (ehdotus)\nKysy ensin, mistä osallistujat tunnistivat agentin. Pelkkä viesti riitti, ja agentti noudatti samoja ohjeita uusissa keskusteluissa. Nosta esiin kolme asiaa: agentti haki tiedot tietopohjasta ja kertoi lähteen. Se myös pysähtyi pyytämään hyväksynnän ja antoi sen jälkeen lopullisen viestin ja seurantarivin. Toisen kysymyksen jälkeen muistuta, että sama testi tehtiin uudelleen. Sama viesti voi silti tuottaa eri kerralla eri tuloksen. Siksi testit tehdään uudelleen aina, kun määritystä tai tietopohjaa muutetaan. Lopeta: ”Mitä sinun agenttisi ei saa luvata? Kirjoita se ylös osaa 4 varten.”"
   },
   "luento-osio-4": {
    "x": 0,
@@ -1277,7 +1277,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nMuistuta: oma agentti tehdään samalla tavalla kuin Soljuman agentti. Kun määritys on projektin ohjeissa ja tietopohja lähteissä, projekti on agentti, ja sen tunnistaa samasta testistä: pelkkä viesti riittää. Tarkista neljä asiaa: haastattelu tehdään Soljuman projektin ulkopuolella, määrityksessä on hyväksyntävaihe, osaa Testit ei ole liitetty ohjeisiin ja testien odotetut tulokset vastaavat osallistujan tietopohjaa. Jos tekoäly kirjoittaa määrityksen ennen kysymyksiä, osallistuja kirjoittaa: ”Kysy ensin, yksi kysymys kerrallaan.” Jos Tallenna ei toimi, teksti on liian pitkä. Huomio: haastattelukehotetta ei ole vielä kokeiltu missään palvelussa."
+   "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nMuistuta: oma agentti tehdään samalla tavalla kuin Soljuman agentti. Kun määritys on ohjeissa ja tietopohja lähteissä, projektista tulee agentti. Sama testi pätee: pelkkä viesti riittää. Tarkista neljä asiaa: haastattelu tehdään Soljuman projektin ulkopuolella, määrityksessä on hyväksyntävaihe, osaa Testit ei ole liitetty ohjeisiin ja testien odotetut tulokset vastaavat osallistujan tietopohjaa. Jos tekoäly kirjoittaa määrityksen ennen kysymyksiä, osallistuja kirjoittaa: ”Kysy ensin, yksi kysymys kerrallaan.” Jos Tallenna ei toimi, teksti on liian pitkä. Huomio: haastattelukehotetta ei ole vielä kokeiltu missään palvelussa."
   },
   "luento-puhe-36": {
    "x": 8000,
