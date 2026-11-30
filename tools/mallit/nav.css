@@ -17,3 +17,14 @@ li.tarkistus-vaihe label{display:flex;gap:12px;align-items:flex-start;cursor:poi
 li.tarkistus-vaihe input{flex:none;width:22px;height:22px;margin:.15em 0 0;accent-color:#9D7DFF;cursor:pointer}
 li.tarkistus-vaihe input:focus-visible{outline:3px solid #FFFFFF;outline-offset:2px}
 li.tarkistus-vaihe input:checked + span{opacity:.65}
+/* Kapealla näytöllä taulukon rivit kortteina: jokaisen arvon edessä sarakkeen otsikko (data-otsikko, build.py). */
+@media (max-width: 600px) {
+  .dok .taulu { overflow-x: visible; }
+  .dok table, .dok tbody, .dok tr, .dok td { display: block; width: 100%; box-sizing: border-box; }
+  .dok thead { display: none; }
+  .dok tr { margin: 0 0 12px; border: 1px solid var(--viiva); }
+  .dok td { border: 0; border-top: 1px solid var(--viiva); padding: 6px 10px; }
+  .dok td:first-child { border-top: 0; font-weight: 600; }
+  .dok td:empty { display: none; }
+  .dok td[data-otsikko]::before { content: attr(data-otsikko); display: block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .75; }
+}

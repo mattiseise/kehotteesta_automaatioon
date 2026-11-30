@@ -18,7 +18,8 @@ osallistuja/               osallistujan sivusto (itsenäinen)
 
 esittely/                  koulutuskokonaisuuden esittely (kulku, diat, video, testitehtävät)
 diat/esittajat/            esittäjien diat (21 kpl), itsenäinen
-diat/luennoija/            luennoijan diat (36 kpl, puhujan muistiinpanot), itsenäinen
+diat/luennoija/            päivän diat osallistujille (37 kpl, EI puhujan muistiinpanoja), itsenäinen
+diat/kouluttaja/           samat diat puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä)
   index.html               katselin
   slides/NN.html           yksittäiset diat
   assets/                  katselimen ja diojen skriptit, tyylit ja logo

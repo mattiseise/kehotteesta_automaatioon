@@ -166,7 +166,8 @@ def muistiinpano(canvas, avain, taulu):
     return re.sub(r'^Puhujan muistiinpano:\s*', '', t)
 
 
-def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsikko, tekija_kuvaus):
+def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsikko, tekija_kuvaus, muistiinpanot=True):
+    """muistiinpanot=False: osallistujan versio, puhujan muistiinpanoja ei kirjoiteta sivulle lainkaan."""
     tyhjenna(kohde)
     avaimet = jarjestys(canvas, sivu_id, tunnistin)
     dias = []
@@ -176,7 +177,7 @@ def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsi
         kirjoita(kohde / 'slides' / ('%02d.html' % n), sivu)
         taulu = canvas['boards'][k]
         nimi = re.sub(r'^\d+\.\s*', '', taulu['title'])
-        dias.append({'src': 'slides/%02d.html' % n, 'title': nimi, 'note': muistiinpano(canvas, nimiavain % n, taulu)})
+        dias.append({'src': 'slides/%02d.html' % n, 'title': nimi, 'note': muistiinpano(canvas, nimiavain % n, taulu) if muistiinpanot else ''})
     # katselin
     for f in ('slide.js', 'viewer.js', 'viewer.css'):
         tuo(MALLIT / f, kohde / 'assets' / f)
@@ -257,6 +258,27 @@ def kouluttaja_nav(aktiivinen):
     return ''.join(rivit)
 
 
+
+def taulukko_otsikot(body):
+    """Lisää jokaiseen taulukon soluun data-otsikko sarakkeen otsikosta, jotta kapealla näytöllä
+    rivit voidaan näyttää kortteina (tyylit tools/mallit/nav.css)."""
+    def taulu(m):
+        t = m.group(0)
+        thead = re.search(r'<thead>(.*?)</thead>', t, re.S)
+        if not thead:
+            return t
+        otsikot = [re.sub(r'<[^>]+>', '', h).strip() for h in re.findall(r'<th[^>]*>(.*?)</th>', thead.group(1), re.S)]
+        def rivi(r):
+            i = [0]
+            def solu(c):
+                n = i[0]; i[0] += 1
+                if n >= len(otsikot) or 'data-otsikko' in c.group(0):
+                    return c.group(0)
+                return '<td data-otsikko="%s"' % html.escape(otsikot[n], quote=True)
+            return re.sub(r'<td(?=[\s>])', solu, r.group(0))
+        return re.sub(r'<tr[\s>].*?</tr>', rivi, t, flags=re.S)
+    return re.sub(r'<table[\s>].*?</table>', taulu, body, flags=re.S)
+
 def rakenna_kouluttaja():
     kohde = ROOT / 'kouluttaja'
     tyhjenna(kohde)
@@ -264,6 +286,7 @@ def rakenna_kouluttaja():
         src = lue(LAHDE / 'kouluttaja' / lahde_nimi)
         otsikko, helmet, body = pura_dc(src, lahde_nimi)
         body = body.replace(LOGO_BLOB, 'assets/logo-valkoinen.png')
+        body = taulukko_otsikot(body)
         body, ruutuja = re.subn(r'<li>\[( |x)\] (.*?)</li>',
                                 lambda m: '<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"%s><span>%s</span></label></li>'
                                 % (' checked' if m.group(1) == 'x' else '', m.group(2)), body, flags=re.S)
@@ -458,7 +481,11 @@ def main():
         ROOT / 'diat' / 'esittajat', 'Esittäjien diat · Kehotteesta automaatioon', 'Esittäjien diat')
     n2, m2 = rakenna_diat(
         canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
-        ROOT / 'diat' / 'luennoija', 'Diat · Kehotteesta automaatioon', 'Diat')
+        ROOT / 'diat' / 'luennoija', 'Diat · Kehotteesta automaatioon', 'Diat', muistiinpanot=False)
+    # Kouluttajan versio samoista dioista puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä).
+    n3, m3 = rakenna_diat(
+        canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
+        ROOT / 'diat' / 'kouluttaja', 'Kouluttajan diat · Kehotteesta automaatioon', 'Kouluttajan diat')
     k = rakenna_kouluttaja()
     o = rakenna_osallistuja()
     v = rakenna_video()
@@ -467,7 +494,8 @@ def main():
     rakenna_kouluttajat()
     f = lisaa_faviconit()
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
-    print('Luennoijan diat: %d (muistiinpano %d)' % (n2, m2))
+    print('Luennoijan diat osallistujille: %d (muistiinpano %d)' % (n2, m2))
+    print('Luennoijan diat kouluttajille: %d (muistiinpano %d)' % (n3, m3))
     print('Kouluttajan sivut: %d' % k)
     print('Osallistujan liitteet: %d' % o)
     print('Videot: %d' % v)
