@@ -24,8 +24,10 @@
 .osan-diat:focus-visible { outline: 3px solid var(--osa-t); outline-offset: 2px; }
 .aikataulu td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .aikataulu tr.tauko td { color: var(--himmea); }
-.kouluttajat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-@media (max-width: 600px) { .kouluttajat { grid-template-columns: 1fr; } }
-.kouluttaja { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start; background: var(--pinta); padding: 14px; }
-.kouluttaja img, .kouluttaja .kirjain { width: 96px; height: 96px; display: block; object-fit: cover; }
+.kouluttajat { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.kouluttaja { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 18px; align-items: start; background: var(--pinta); padding: 14px; }
+.kouluttaja img, .kouluttaja .kirjain { width: 120px; height: 120px; display: block; object-fit: cover; }
 .kouluttaja .kirjain { background: var(--o0); color: var(--kirkas); font-size: 40px; font-weight: 700; display: grid; place-items: center; }
+.kouluttaja .esittely { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.kouluttaja .tanaan { color: var(--himmea); font-size: 15.5px; }
+@media (max-width: 520px) { .kouluttaja { grid-template-columns: minmax(0, 1fr); gap: 12px; } .kouluttaja img, .kouluttaja .kirjain { width: 96px; height: 96px; } }
