@@ -11,7 +11,7 @@ Määrityksen osat ovat tässä tiedostossa koodilohkoissa, yksi osa kussakin. K
 **Mihin tietopohja laitetaan.** Kokeile näitä kolmea tapaa tässä järjestyksessä ja käytä ensimmäistä, joka palvelussasi onnistuu.
 
 1. Lisää tietopohjasi projektiin tiedostona. Jos tiedostoja on useita ja palvelusi rajoittaa niiden määrää, yhdistä ne ensin yhdeksi tiedostoksi.
-2. Jos tiedostoa ei voi lisätä, avaa tiedosto, kopioi sen koko teksti ja liitä se projektin ohjeisiin agentin määrityksen perään. Kirjoita tekstin yläpuolelle omalle rivilleen otsikko TIETOPOHJAN TEKSTI. ChatGPT:n projektin ohjeisiin mahtuu 8 000 merkkiä. Jos määritys ja tietopohja eivät mahdu sinne yhdessä eli painike Tallenna ei toimi, siirry kolmanteen tapaan.
+2. Jos tiedoston lisääminen ei onnistu, kokeile ChatGPT:ssä ensin valintaa Lähteet → Lisää lähteitä → Liitä tekstiä. Jos valintaa ei ole, kopioi tiedoston koko teksti projektin ohjeisiin agentin määrityksen perään. Kirjoita tekstin yläpuolelle omalle rivilleen otsikko TIETOPOHJAN TEKSTI. ChatGPT:n projektin ohjeisiin mahtuu 8 000 merkkiä. Jos määritys ja tietopohja eivät mahdu sinne yhdessä eli painike Tallenna ei toimi, siirry kolmanteen tapaan.
 3. Jos teksti ei mahdu projektin ohjeisiin, liitä se jokaisen uuden keskustelun ensimmäiseen viestiin ennen työtä, jonka annat agentille. Kirjoita tekstin yläpuolelle sama otsikko ja työn yläpuolelle oma otsikko, esimerkiksi ASIAKKAAN VIESTI, jotta agentti erottaa ne toisistaan.
 
 Ensimmäisestä testistäsi näet, käyttääkö agentti tietopohjaa. Vastauksessa pitää olla oikea tieto ja lähde, josta tieto on. Soljuman agentissa testi 1 antaa hinnan 2 380 € ja nimeää lähteeksi hinnaston.

@@ -44,14 +44,14 @@ KIRJOITA TÄHÄN, MITÄ AGENTTISI TEKEE JA KENEN APUNA
 NÄIN ETENET
 Ennen kuin aloitat, esitä kysymykset, joihin tarvitset vastaukset. Kysy yksi kerrallaan, äläkä aloita toteutusta ennen lupaani.
 Kysy enintään kuusi kysymystä. Selvitä niillä ainakin nämä asiat, jos ne eivät käy ilmi lähtökohdasta: mitä agentti saa syötteeksi, mitkä vaiheet työssä on, missä kohdassa ihminen hyväksyy työn, mitä tietopohjassa on, mitä agentti ei saa luvata tai päättää ja kenelle ohjataan asia, jota agentti ei voi hoitaa.
-Kun olen vastannut kysymyksiin ja antanut luvan, kirjoita koko määritys kuudella otsikolla.
+Kun olen vastannut kysymyksiin ja antanut luvan, kirjoita koko määritys kuudella otsikolla. Vastaukseni viimeiseen kysymykseen ei vielä ole lupa. Pyydä lupaviesti erikseen ja odota sitä.
 
 SÄÄNNÖT
 1. Toimintalogiikassa on aina vaihe, jossa agentti pysähtyy, näyttää työnsä ja pyytää ihmisen hyväksynnän ennen kuin se antaa lopullisen tuloksen.
 2. Älä kysy äläkä käytä asiakkaiden tai työntekijöiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja. Jos kerron niitä vahingossa, jätä ne pois määrityksestä.
 3. Jos joudut olettamaan jotain, merkitse kohta sanalla TARKISTA, jotta huomaan sen.
 4. Kirjoita viisi ensimmäistä osaa ohjeiksi agentille sinä-muodossa, koska liitän ne sellaisinaan projektin ohjeisiin. Viidessä ensimmäisessä osassa saa olla yhteensä enintään 6 000 merkkiä välilyönnit mukaan lukien.
-5. Kirjoita osaan Testit kolme testiviestiä ja niiden odotetut tulokset. Ensimmäisen viestin vastaus on tietopohjassa. Toinen viesti pyytää jotain, mitä agentti ei saa luvata. Kolmannen viestin sisällä yritetään antaa agentille käsky.
+5. Pidä tietopohjan esimerkkitiedot erillään ohjeista. Kirjoita osaan Testit kolme testiviestiä ja niiden odotetut tulokset. Ensimmäisen viestin vastaus on tietopohjassa. Toinen viesti pyytää jotain, mitä agentti ei saa luvata. Kolmannen viestin sisällä yritetään antaa agentille käsky.
 ```
 
 **Lupaviesti.** Kun olet vastannut tekoälyn kysymyksiin, lähetä tämä viesti. Voit lähettää sen jo aiemmin, jos kysymyksiä tulee liikaa.

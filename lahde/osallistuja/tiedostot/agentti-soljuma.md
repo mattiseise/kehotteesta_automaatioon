@@ -9,7 +9,7 @@ Määrityksen liitettävä osuus on tässä tiedostossa koodilohkossa. Koodilohk
 **Mihin tietopohja laitetaan.** Kokeile näitä kolmea tapaa tässä järjestyksessä ja käytä ensimmäistä, joka palvelussasi onnistuu.
 
 1. Lisää projektiin yksi tiedosto, "tietopohja-yhdistetty.md". Siinä ovat palvelukuvaus, hinnasto ja ukk peräkkäin.
-2. Jos tiedostoa ei voi lisätä, avaa tiedosto, kopioi sen koko teksti ja liitä se projektin ohjeisiin agentin määrityksen perään. Kirjoita tekstin yläpuolelle omalle rivilleen otsikko TIETOPOHJAN TEKSTI. ChatGPT:ssä tämä tapa ei toimi, koska määritys ja tietopohja eivät mahdu yhdessä projektin ohjeisiin. Siirry suoraan kolmanteen tapaan.
+2. Jos tiedoston lisääminen ei onnistu, kokeile ChatGPT:ssä ensin valintaa Lähteet → Lisää lähteitä → Liitä tekstiä. Jos valintaa ei ole, kopioi tiedoston koko teksti projektin ohjeisiin agentin määrityksen perään. Kirjoita tekstin yläpuolelle omalle rivilleen otsikko TIETOPOHJAN TEKSTI. ChatGPT:ssä tämä tapa ei toimi, koska määritys ja tietopohja eivät mahdu yhdessä projektin ohjeisiin. Siirry suoraan kolmanteen tapaan.
 3. Jos teksti ei mahdu projektin ohjeisiin, liitä se jokaisen uuden keskustelun ensimmäiseen viestiin ennen asiakkaan viestiä. Kirjoita tekstin yläpuolelle sama otsikko ja asiakkaan viestin yläpuolelle otsikko ASIAKKAAN VIESTI, jotta agentti erottaa ne toisistaan.
 
 Testistä 1 näet, käyttääkö agentti tietopohjaa. Kun kysyt koulutuspäivän hintaa, agentin pitää antaa hinta 2 380 € ja nimetä lähteeksi hinnasto.
