@@ -478,7 +478,7 @@ def lisaa_osa0(src, diamaarat):
     oma = re.sub(r' aria-current="page"', '', valitsin).replace(paiva, paiva + nolla.replace('href="#osa-0"', 'href="#osa-0" aria-current="page"'))
     vanha_rivi = '<li class="tauko">Aloitus 8.30–9.00: työkalut auki ja lyhyt lämmittely</li>'
     uusi_rivi = ('<li class="o0"><a class="rivi" href="#osa-0"><span class="nro">0</span><span class="mita"><b>Lämmittely</b>'
-                 '<span>Työkalut auki, kouluttajat sekä päivän sisältö ja aikataulu.</span></span><span class="kello">8.30–9.00</span></a></li>')
+                 '<span>Työkalut auki, kouluttajat, päivän kulku ja yhdessä katsottava video Mitä agentit ovat?</span></span><span class="kello">8.30–9.00</span></a></li>')
     if vanha_rivi not in src:
         sys.exit('osallistuja: alkunäkymän aloitusriviä ei löydy')
     src = src.replace(vanha_rivi, uusi_rivi)

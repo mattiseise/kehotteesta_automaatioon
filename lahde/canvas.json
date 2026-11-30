@@ -876,7 +876,7 @@
    "x": 4000,
    "y": 9460,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Iltapäivän agentti rakennetaan ChatGPT:llä tai Claudella. Oletuksena osallistujilla on maksullinen tilaus, mutta perustehtävät onnistuvat myös ilmaisella tunnuksella, ja ohjeissa on varareitti ilmaisille tileille. Ennakkoviestissä jokaista pyydetään hankkimaan tunnus jompaankumpaan. Jos osallistuja käyttää työssään Geminiä tai Copilotia, hän luo iltapäivää varten ilmaisen tunnuksen ChatGPT:hen tai Claudeen. Demon agentti käyttää tietokonetta ja vaatii maksullisen tilauksen, mutta osallistujat eivät tarvitse sitä. Polulla B tulos tarkistetaan Excelissä tai Google Sheetsissä.",
+   "text": "Puhujan muistiinpano: Iltapäivän agentti rakennetaan ChatGPT:llä tai Claudella. Oletuksena osallistujilla on maksullinen tilaus, mutta perustehtävät onnistuvat myös ilmaisella tunnuksella, ja ohjeissa on varareitti ilmaisille tileille. Jokainen kirjautuu jompaankumpaan palveluun päivän alussa lämmittelyssä. Jos osallistuja käyttää työssään Geminiä tai Copilotia, hän luo iltapäivää varten ilmaisen tunnuksen ChatGPT:hen tai Claudeen, ja kouluttajat auttavat siinä. Demon agentti käyttää tietokonetta ja vaatii maksullisen tilauksen, mutta osallistujat eivät tarvitse sitä. Polulla B tulos tarkistetaan Excelissä tai Google Sheetsissä.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -939,7 +939,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.00–9.02 · Kari vetää (ehdotus)\nToivota osallistujat tervetulleiksi ja esittele yhdellä lauseella päivän aihe ja kouluttajat. Ennen alkua Matti on katsonut aamulla vastanneiden listan, ja aineiston varakanava (muistitikut tai lyhyt linkki heijastimella) on valmiina. Tekoälyä vähän käyttäneet istuvat kokeneemman viereen ja lähelle kiertävää kouluttajaa. Nimiä ei kirjata aineistoon."
+   "text": "9.00–9.02 · Kari vetää (ehdotus)\nToivota osallistujat tervetulleiksi ja esittele yhdellä lauseella päivän aihe ja kouluttajat. Ennakkoviestiä ei lähetetty, joten tunnukset on avattu lämmittelyssä, ja aineiston varakanava (muistitikut tai lyhyt linkki heijastimella) on valmiina. Tekoälyä vähän käyttäneet istuvat kokeneemman viereen ja lähelle kiertävää kouluttajaa. Nimiä ei kirjata aineistoon."
   },
   "luento-puhe-02": {
    "x": 2000,
