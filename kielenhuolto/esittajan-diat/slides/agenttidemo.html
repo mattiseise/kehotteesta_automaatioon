@@ -1,0 +1,60 @@
+<section id="agenttidemo" data-transition="fade" style="background:#1A0530;color:#FFFFFF;font-family:'Montserrat', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;gap:32px">
+<img src="/_blob/cc51735461024521d38cdd7f407a82a4" alt="Business College Pro" style="position:absolute;right:80px;top:64px;width:171px;height:52px">
+<x-shape kind="diamond" style="position:absolute;left:1760px;top:920px;width:320px;height:320px;background:#9D7DFF"></x-shape>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:center;gap:20px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#FFFFFF;background:#6B4FD8;padding:6px 16px">Osa 1</p>
+<p style="font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#9D7DFF">9.00–9.30 · demo, noin 12 min</p>
+</div>
+<h2 style="font-size:68px;font-weight:700;line-height:1.12;color:#FFFFFF">Agentti käyttää tietokonetta</h2>
+</div>
+<x-embed style="position:absolute;left:128px;top:304px;width:1664px;height:470px"><!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;height:100%;background:transparent;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#fff;overflow:hidden}
+.n{position:absolute;top:0;width:252px;height:150px;box-sizing:border-box;padding:18px 20px;background:#2A1446;transition:background-color .4s,color .4s}
+.n b{display:block;font-size:28px;line-height:1.2;font-weight:700}
+.n i{display:block;font-style:normal;font-size:24px;line-height:1.3;color:#CFC9DC;margin-top:6px;transition:color .4s}
+.n.on{background:#33195A}
+.n.hu.on{background:#9D7DFF;color:#1A0530}
+.n.hu.on i{color:#1A0530}
+.k{position:absolute;top:66px;width:0;height:0;border-left:16px solid #5B4690;border-top:10px solid transparent;border-bottom:10px solid transparent;transition:border-left-color .4s}
+.k.on{border-left-color:#9D7DFF}
+.t{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;background:#BBA53D;transform:rotate(45deg);transition:left 1s cubic-bezier(.65,0,.35,1),opacity .3s;left:126px;top:168px;opacity:0}
+.t.on{opacity:1}
+.log{position:absolute;left:0;top:196px;width:1664px;height:274px;box-sizing:border-box;padding:18px 24px;background:#12031F;font-family:Consolas,"Cascadia Mono","SF Mono",ui-monospace,monospace;font-size:24px;line-height:1.42}
+.log .hd{color:#CFC9DC;letter-spacing:2px;margin-bottom:4px;font-family:Montserrat,"Segoe UI",Arial,sans-serif;font-weight:600}
+.l{opacity:0;transition:opacity .4s}.l.on{opacity:1}
+.v{color:#9D7DFF}.y{color:#BBA53D}
+@media (prefers-reduced-motion: reduce){.t,.n,.k,.l{transition:none}}
+</style></head><body>
+<div class="n" id="n0" style="left:0"><b>Tavoite</b><i>kouluttaja antaa</i></div>
+<div class="k" id="k1" style="left:260px"></div>
+<div class="n" id="n1" style="left:282px"><b>Viesti</b><i>agentti avaa itse</i></div>
+<div class="k" id="k2" style="left:542px"></div>
+<div class="n" id="n2" style="left:564px"><b>Hinnasto</b><i>agentti hakee itse</i></div>
+<div class="k" id="k3" style="left:824px"></div>
+<div class="n" id="n3" style="left:846px"><b>Luonnos</b><i>agentti näyttää ensin</i></div>
+<div class="k" id="k4" style="left:1106px"></div>
+<div class="n hu" id="n4" style="left:1128px"><b>Hyväksyntä</b><i>ihminen päättää</i></div>
+<div class="k" id="k5" style="left:1388px"></div>
+<div class="n" id="n5" style="left:1410px"><b>Tallennus</b><i>vasta hyväksynnän jälkeen</i></div>
+<div class="t" id="t"></div>
+<div class="log"><div class="hd">SUUNNITELTU KULKU</div>
+<div class="l" id="l0"><span class="v">✓</span> Tavoite: käsittele saapuneet viestit määrityksen mukaan</div>
+<div class="l" id="l1"><span class="v">✓</span> Avattu asiakasviesti-2.txt</div>
+<div class="l" id="l2"><span class="v">✓</span> Luettu agentti-soljuma.md ja hinnasto.md · <span class="v">sama määritys kuin iltapäivällä</span></div>
+<div class="l" id="l3"><span class="v">→</span> Luonnoksessa on hinta 1 380 € (alv 0 %) ja lähteenä hinnasto</div>
+<div class="l" id="l4"><span class="y">‖</span> Pysähtyy: ”Hyväksytkö luonnoksen, vai muutetaanko jotain?”</div>
+<div class="l" id="l5"><span class="v">✓</span> Hyväksytty: luonnos tallennettu · <span class="y">mitään ei lähetetty</span></div>
+</div>
+<script>
+function $(i){return document.getElementById(i)}
+var T=[],M=$('t'),X=[126,408,690,972,1254,1536],S=[500,1800,3100,4400,5800,8400],ALL=[].slice.call(document.querySelectorAll('.n,.k,.l,.t'));
+function go(k){M.style.left=X[k]+'px';M.classList.add('on');$('n'+k).classList.add('on');if(k>0)$('k'+k).classList.add('on');$('l'+k).classList.add('on')}
+function reset(){T.forEach(clearTimeout);T=[];ALL.forEach(function(e){e.classList.remove('on')});M.style.left=X[0]+'px'}
+function play(){reset();S.forEach(function(s,k){T.push(setTimeout(function(){go(k)},s))})}
+function kaikki(){[0,1,2,3,4,5].forEach(go)}
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;if(RM){kaikki()}else if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[es.length-1].isIntersecting?play():reset()},{threshold:0.4}).observe(document.body)}else play();
+</script></body></html></x-embed>
+<p style="position:absolute;left:128px;top:800px;width:1664px;font-size:28px;line-height:1.4;color:#FFFFFF;background:#24103F;padding:16px 22px"><b>Osallistuja kirjaa demosta kolme asiaa:</b> minkä tehtävän agentti sai, mitä se teki itse ja missä kohdassa ihminen päätti.</p>
+<aside>Dia näyttää demon suunnitellun kulun kuutena vaiheena. Kouluttaja antaa tavoitteen. Agentti avaa viestin ja hakee hinnaston itse. Se näyttää luonnoksen, jossa hinta on 1 380 € ilman arvonlisäveroa ja lähteenä on hinnasto. Sitten se pysähtyy kysymään, hyväksytäänkö luonnos. Tallennus tehdään vasta hyväksynnän jälkeen, eikä mitään lähetetä. Iltapäivällä osallistujat rakentavat saman määrityksen omaan projektiinsa.</aside>
+</section>

@@ -1,0 +1,61 @@
+{
+  "v": 4,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-04T10:00:00Z"
+  },
+  "lists": "css",
+  "title": "Kehotteesta automaatioon: koulutuksen rakenne",
+  "order": [
+    "cover",
+    "idea",
+    "maaritelma",
+    "osallistujat",
+    "paiva",
+    "virtaama",
+    "osa1-demo",
+    "agenttidemo",
+    "h1",
+    "osa3-tiedot",
+    "h3",
+    "osa3-rajat",
+    "osa4-oma",
+    "linjasto",
+    "alustaton",
+    "asteikko",
+    "takoa",
+    "muutokset",
+    "tyokalut",
+    "matti",
+    "tyonjako"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Lähtökohta: päivän idea, määritelmä ja neljä osaa, osallistujat ennakkokyselyn mukaan ja päiväohjelma 2.12.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Neljä osaa: Soljuman aineisto, \"Mitä agentit ovat?\" ja demo, \"Anna tehtävä\", \"Anna tiedot ja rajat\" (alku- ja loppupuoli) ja \"Oma agentti\", agentista linjastoon sekä agentin määritys, agentin itsenäisyys ja TAKOA.",
+      "start": "virtaama"
+    },
+    "s3": {
+      "description": "Työkalut: mikä muuttuu joulukuussa ja mitä työkalua käytetään missä osassa.",
+      "start": "muutokset"
+    },
+    "s4": {
+      "description": "Kouluttajat: Matin osaaminen koulutuksen tehtävissä ja kouluttajien työnjako päivässä.",
+      "start": "matti"
+    }
+  },
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400..700&display=swap"
+    },
+    "jetbrains-mono": {
+      "family": "JetBrains Mono",
+      "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+    }
+  },
+  "designSystems": []
+}

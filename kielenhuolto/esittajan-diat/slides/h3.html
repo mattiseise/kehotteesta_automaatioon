@@ -1,0 +1,55 @@
+<section id="h3" data-transition="fade" style="background:#1A0530;color:#FFFFFF;font-family:'Montserrat', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;gap:32px">
+<img src="/_blob/cc51735461024521d38cdd7f407a82a4" alt="Business College Pro" style="position:absolute;right:80px;top:64px;width:171px;height:52px">
+<x-shape kind="diamond" style="position:absolute;left:1760px;top:920px;width:320px;height:320px;background:#9D7DFF"></x-shape>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:center;gap:20px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#FFFFFF;background:#0F766E;padding:6px 16px">Osa 3 · alkupuoli</p>
+<p style="font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#9D7DFF">Polku B · 10.40–11.10 · Kari ohjaa</p>
+</div>
+<h2 style="font-size:68px;font-weight:700;line-height:1.12;color:#FFFFFF">Polku B: taulukon analyysi</h2>
+</div>
+<div style="display:flex;gap:36px">
+<x-embed style="width:900px;height:520px;flex:none"><!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;height:100%;background:#2A1446;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#fff;overflow:hidden}
+.lg{position:absolute;left:28px;top:24px;display:flex;gap:16px;align-items:center;font-size:24px}
+.lg i{display:inline-block;width:26px;height:26px}
+.lg span.d{color:#CFC9DC;margin-left:10px}
+.ala{position:absolute;left:28px;top:110px;width:844px;height:360px}
+.b{position:absolute;bottom:0;width:46px;height:0;transition:height 1.2s cubic-bezier(.65,0,.35,1),background-color .5s}
+.on .b{height:var(--h)}
+.m{background:#9D7DFF}.k{background:#FFFFFF}
+.on2 .p{background:#BBA53D}
+.kk{position:absolute;top:372px;width:106px;text-align:center;font-size:24px;color:#CFC9DC;transition:color .5s}
+.on2 .pk{color:#BBA53D}
+.tag{position:absolute;font-size:22px;font-weight:700;color:#1A0530;background:#BBA53D;padding:6px 12px;opacity:0;transition:opacity .5s}
+.on2 .tag{opacity:1}
+@media (prefers-reduced-motion: reduce){.b,.kk,.tag{transition:none}}
+</style></head><body>
+<div class="lg"><i style="background:#9D7DFF"></i>Myynti<i style="background:#FFFFFF"></i>Kulut<span class="d">Soljuma Oy, tammi–kesäkuu, €</span></div>
+<div class="ala" id="a"><div class="b m" style="left:24px;--h:269px;transition-delay:300ms"></div><div class="b k" style="left:76px;--h:237px;transition-delay:450ms"></div><div class="kk" style="left:20px">Tammi</div><div class="b m" style="left:164px;--h:284px;transition-delay:550ms"></div><div class="b k" style="left:216px;--h:243px;transition-delay:700ms"></div><div class="kk" style="left:160px">Helmi</div><div class="b m" style="left:304px;--h:343px;transition-delay:800ms"></div><div class="b k" style="left:356px;--h:256px;transition-delay:950ms"></div><div class="kk" style="left:300px">Maalis</div><div class="b m" style="left:444px;--h:243px;transition-delay:1050ms"></div><div class="b k p" style="left:496px;--h:356px;transition-delay:1200ms"></div><div class="kk pk" style="left:440px">Huhti</div><div class="b m" style="left:584px;--h:317px;transition-delay:1300ms"></div><div class="b k" style="left:636px;--h:250px;transition-delay:1450ms"></div><div class="kk" style="left:580px">Touko</div><div class="b m" style="left:724px;--h:213px;transition-delay:1550ms"></div><div class="b k p" style="left:776px;--h:221px;transition-delay:1700ms"></div><div class="kk pk" style="left:720px">Kesä</div>
+<div class="tag" style="left:370px;top:-40px">Kulupiikki</div>
+<div class="tag" style="left:560px;top:-40px">Tappiollinen kuukausi</div>
+</div>
+<script>
+var A=document.getElementById('a'),T=[];
+function reset(){T.forEach(clearTimeout);T=[];A.className='ala'}
+function play(){reset();void A.offsetWidth;T.push(setTimeout(function(){A.className='ala on'},300));T.push(setTimeout(function(){A.className='ala on on2'},4200))}
+function kaikki(){A.className='ala on on2'}
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;if(RM){kaikki()}else if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[es.length-1].isIntersecting?play():reset()},{threshold:0.4}).observe(document.body)}else play();
+</script></body></html></x-embed>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<div style="background:#2A1446;padding:28px;display:flex;flex-direction:column;gap:10px">
+<p style="font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#9D7DFF">B1 · 10 min</p>
+<h3 style="font-size:30px;font-weight:700;line-height:1.2;color:#FFFFFF">Pyydä analyysi taulukosta</h3>
+<p style="font-size:26px;line-height:1.4;color:#CFC9DC">Tekoäly laskee tuloksen ja nimeää poikkeamat. Osallistuja kirjaa, kertoiko se poikkeamille syyn.</p>
+</div>
+<div style="background:#33195A;padding:28px;display:flex;flex-direction:column;gap:12px">
+<p style="font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#9D7DFF">B2 · 20 min</p>
+<h3 style="font-size:30px;font-weight:700;line-height:1.2;color:#FFFFFF">Tarkista luku kaavalla</h3>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;color:#FFFFFF;background:#1A0530;padding:12px 16px">=SUMMA(B2:B7)-SUMMA(C2:C7)</p>
+<p style="font-size:26px;line-height:1.4;color:#FFFFFF">Jos luvut eroavat, kaavan tulos ratkaisee.</p>
+</div>
+</div>
+</div>
+<aside>Polun B kaavio näyttää Soljuman myynnin ja kulut puolen vuoden ajalta. Ensin pylväät kasvavat, ja sitten kaksi poikkeamaa korostuu: huhtikuun kulupiikin ja tappiollisen kesäkuun. Tekoäly huomaa poikkeamat, mutta se ei voi tietää niiden syytä, jos sitä ei ole kerrottu tiedostossa. Osallistuja laskee tuloksen itse kaavalla. Oikea tulos on 4 900 € eli 6,4 % myynnistä. Kaavasta näkee, mistä soluista luku tulee, mutta tekoälyn luvusta sitä ei näe.</aside>
+</section>
