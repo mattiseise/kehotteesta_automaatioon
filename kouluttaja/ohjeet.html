@@ -359,11 +359,11 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <h5>Nimet, aineisto ja ennakkoviesti (noin viikkoa ennen)</h5>
 <ul>
 <li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Tarkista YTJ:stä, ettei näillä keksityillä nimillä ole oikeaa yritystä: Soljuma Oy, Lehvikumpu Kiinteistöpalvelut Oy, Tilitoimisto Saldokas Oy, Rakennusliike Harjuranta Oy, Joogatila Tyyni, Insinööritoimisto Kaarisilta Oy ja Tilipalvelu Varma-Askel Oy. Tee tämä ennen kuin ennakkoviesti lähtee. Soljuma Oy ja Lehvikumpu Kiinteistöpalvelut Oy on tarkistettu 30.11.2026: kummallakaan nimellä ei ole yritystä.</span></label></li>
-<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Päätä, toimitetaanko aineistopaketti linkkinä vai liitteenä, ja mikä on varakanava paikan päällä.</span></label></li>
-<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Tarkista, että paketissa ovat <code>avaa-tama.html</code>, <code>LUE-MINUT.txt</code>, kansiot <code>pohjat</code> ja <code>aineisto</code>, tiedosto <code>aineisto/oman-alan-esimerkit.md</code> ja kansiossa <code>aineisto/soljuma</code> tiedostot <code>raportti.pdf</code>, <code>muistiinpanot.docx</code>, <code>raportti.md</code>, <code>muistiinpanot.md</code> ja <code>talous_6kk.xlsx</code>. Avaa PDF- ja Word-tiedosto kerran oikeissa ohjelmissa. PDF:n 15 sivua ja sivumerkinnät on tarkistettu ohjelmallisesti, mutta ulkoasua ei ole katsottu.</span></label></li>
-<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Tarkista, että paketti purkautuu Windowsissa ja Macissa, <code>.md</code>- ja <code>.txt</code>-tiedostot aukeavat tekstieditorissa ja koodilohkon tekstin saa kopioitua ilman ylimääräisiä merkkejä.</span></label></li>
+<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Päätä varakanava paikan päällä siltä varalta, että koulutuksen sivu ei aukea osallistujan koneella.</span></label></li>
+<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Tarkista koulutuksen sivun kohdasta Tiedostot, että pohjat, <code>oman-alan-esimerkit.md</code> ja Soljuman tiedostot <code>raportti.pdf</code>, <code>muistiinpanot.docx</code>, <code>raportti.md</code>, <code>muistiinpanot.md</code> ja <code>talous_6kk.xlsx</code> latautuvat. Avaa PDF- ja Word-tiedosto kerran oikeissa ohjelmissa. PDF:n 15 sivua ja sivumerkinnät on tarkistettu ohjelmallisesti, mutta ulkoasua ei ole katsottu.</span></label></li>
+<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Tarkista Windowsissa ja Macissa, että ladatut <code>.md</code>- ja <code>.txt</code>-tiedostot aukeavat tekstieditorissa ja koodilohkon tekstin saa kopioitua ilman ylimääräisiä merkkejä.</span></label></li>
 <li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Täytä ja lähetä ennakkoviesti (<code>ennakkoviesti.md</code>). Kirjaa vastanneet, joita autetaan aamulla ensin.</span></label></li>
-<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Lähetä halutessasi muistutus kaksi päivää ennen: laturi, tunnukset ja purettu aineistopaketti.</span></label></li>
+<li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Lähetä halutessasi muistutus kaksi päivää ennen: laturi, tunnukset ja koulutuksen sivun osoite.</span></label></li>
 <li class="tarkistus"><label><input type="checkbox" class="tarkistus-ruutu"><span>Kari päivittää TAKOA-diasarjan viidennen vaiheen: kaikki tekevät projektin, ja lisäharjoituksena on Clauden skilli tai ChatGPT:n lisäosa.</span></label></li>
 </ul>
 <h5>Demo (osa 1)</h5>
@@ -418,7 +418,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <li>Jokainen viesti annettiin kerran, ja toisella kerralla tulos voi olla eri.</li>
 </ul></div></details></section><section class="lisaa" aria-label="Demon valmistelu (osa 1)"><details><summary>Demon valmistelu (osa 1)</summary><div class="dok"><p>Tämä tiedosto kuuluu osan 1 kohtaan Demo. Demo on ehdotus, ja se on aiemman kouluttajan demon pienempi versio.</p>
 <h4>Demokansio</h4>
-<p>Valmista demokansiota ei toimiteta. Kokoa se aineistopaketista näin:</p>
+<p>Valmista demokansiota ei toimiteta. Kokoa se koulutuksen sivun Tiedostot-kohdan tiedostoista näin:</p>
 <div class="pohja"><pre id="pohja-116">soljuma-demo
   saapuneet
     asiakasviesti-2.txt
@@ -430,8 +430,8 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
   luonnokset
   seuranta.csv</pre></div>
 <ul>
-<li>Kopioi kansioihin <code>saapuneet</code> ja <code>tietopohja</code> tiedostot sellaisinaan kansiosta <code>aineisto/soljuma</code>. Kansioon <code>saapuneet</code> tulee vain asiakasviesti-2.txt. Asiakasviestiä 1 ei laiteta kansioon, koska sen puuttuvat tiedot ovat vastaus osan 2 tehtävään 1.</li>
-<li>Tiedostoon <code>agentti-soljuma.md</code> tulee pohjan <code>pohjat/agentti-soljuma.md</code> koodilohkon teksti. Näin heijastimella näkyy sama teksti, jonka osallistujat liittävät osan 3 loppupuolella projektin ohjeisiin.</li>
+<li>Kopioi kansioihin <code>saapuneet</code> ja <code>tietopohja</code> Soljuman tiedostot sellaisinaan. Kansioon <code>saapuneet</code> tulee vain asiakasviesti-2.txt. Asiakasviestiä 1 ei laiteta kansioon, koska sen puuttuvat tiedot ovat vastaus osan 2 tehtävään 1.</li>
+<li>Tiedostoon <code>agentti-soljuma.md</code> tulee pohjan <code>agentti-soljuma.md</code> koodilohkon teksti. Näin heijastimella näkyy sama teksti, jonka osallistujat liittävät osan 3 loppupuolella projektin ohjeisiin.</li>
 <li>Kansio <code>luonnokset</code> on tyhjä.</li>
 <li>Tiedostossa <code>seuranta.csv</code> on vain otsikkorivi:</li>
 </ul>
@@ -459,20 +459,19 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <p><strong>1. Tunnus tekoälypalveluun</strong></p>
 <p>Tarvitset tunnuksen ChatGPT:hen tai Claudeen, koska iltapäivällä rakennat agentin jommallakummalla. Koulutus on suunniteltu maksulliselle tilaukselle, esimerkiksi ChatGPT Plus tai Claude Pro. Päivän perustehtävät onnistuvat kuitenkin myös ilmaisella tunnuksella. Jos sinulla on tunnus molempiin, valitse se, jota käytät jo työssäsi. Jos käytät työssäsi Geminiä tai Copilotia, luo iltapäivää varten ilmainen tunnus ChatGPT:hen tai Claudeen. Luo tunnus muutamaa päivää ennen, koska vahvistusviesti voi viipyä.</p>
 <p>Kirjaudu palveluun, avaa uusi keskustelu ja lähetä kokeiluviesti: "Kerro kolmella lyhyellä virkkeellä, miten valmistaudun koko päivän koulutukseen." Jos käytät ChatGPT:n ilmaista tunnusta, vastauksen alla voi näkyä mainos, jonka kulmassa lukee Mainos. Se ei kuulu tekoälyn vastaukseen.</p>
-<p><strong>2. Aineistopaketti</strong></p>
-<p>Lataa aineistopaketti tästä: [LINKKI AINEISTOPAKETTIIN]. Pura se kansioon, jonka löydät helposti, esimerkiksi työpöydälle. Katso, että siinä ovat tiedosto avaa-tama.html sekä kansiot pohjat ja aineisto. Avaa avaa-tama.html selaimessa. Sivulla ovat päivän tehtävät, ja se toimii ilman verkkoyhteyttä. Tarkista myös, että koneellasi aukeaa Excel tai Google Sheets. Päivän tehtävät ovat myös sivustolla [LINKKI SIVUSTOON].</p>
+<p><strong>2. Koulutuksen sivu</strong></p>
+<p>Päivän tehtävät, pohjat ja aineisto ovat koulutuksen sivulla: [LINKKI SIVUSTOON]. Avaa sivu kerran ennen päivää ja katso, että se aukeaa. Tarkista myös, että koneellasi aukeaa Excel tai Google Sheets.</p>
 <p><strong>3. Tietosuoja-asetus</strong></p>
 <p>Tarkista palvelusi tietosuoja-asetuksista, käytetäänkö keskustelujasi mallin kehittämiseen. Jos käytetään, palvelun tekijä saa käyttää kirjoittamiasi viestejä, kun se opettaa tekoälyään jatkossa. ChatGPT:ssä asetus löytyy marraskuussa 2026 näin: profiilivalikko → Asetukset → Datan hallinta → Paranna mallia kaikille. Nimet voivat olla sinulla vähän toisenlaiset. Valinta on sinun.</p>
 <p>Harjoittelemme keksityn yrityksen aineistolla. Älä anna tekoälylle asiakkaiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja.</p>
 <p>Mieti myös valmiiksi, minkä viestin tai tekstin kirjoitat joka viikko lähes samanlaisena.</p>
-<p><strong>Ota mukaan</strong> oma kannettava ja sen laturi, tunnukset ja purettu aineistopaketti.</p>
-<p>Jos tunnus, paketti tai taulukkolaskenta ei toimi tai työpaikkasi kone ei päästä palveluun, vastaa tähän viestiin. Jos olet käyttänyt tekoälyä vasta vähän, kerro siitäkin vastaamalla tähän viestiin. Paikan päällä aineiston saa myös meiltä.</p>
+<p><strong>Ota mukaan</strong> oma kannettava ja sen laturi sekä tunnukset.</p>
+<p>Jos tunnus, koulutuksen sivu tai taulukkolaskenta ei toimi tai työpaikkasi kone ei päästä palveluun, vastaa tähän viestiin. Jos olet käyttänyt tekoälyä vasta vähän, kerro siitäkin vastaamalla tähän viestiin. Paikan päällä aineiston saa myös meiltä.</p>
 <p>Nähdään koulutuksessa!</p>
 <p>Terveisin</p>
 <hr />
 <p>Kouluttajalle ennen lähetystä:
-- Korvaa [LINKKI AINEISTOPAKETTIIN] paketin latauslinkillä. Jos paketti lähtee liitteenä, korvaa koko virke virkkeellä "Aineistopaketti on tämän viestin liitteenä."
-- Korvaa [LINKKI SIVUSTOON] päivän sivuston osoitteella.</p></div></details></section><section class="lisaa" aria-label="Osa 1: Mitä agentit ovat? (kouluttajan ohje)"><details><summary>Osa 1: Mitä agentit ovat? (kouluttajan ohje)</summary><div class="dok"><p>Aika: 9.00–9.30
+- Korvaa [LINKKI SIVUSTOON] koulutuksen sivun osoitteella.</p></div></details></section><section class="lisaa" aria-label="Osa 1: Mitä agentit ovat? (kouluttajan ohje)"><details><summary>Osa 1: Mitä agentit ovat? (kouluttajan ohje)</summary><div class="dok"><p>Aika: 9.00–9.30
 Vetäjä: ehdotus: Kari kertoo määritelmän, pitää purun ja ohjaa oman kokeilun. Matti näyttää demon, ja Kari päättää hyväksyntäkohdassa.
 Osallistujan sivu: osa 1</p>
 <h4>Tavoite</h4>
@@ -526,7 +525,7 @@ Osallistujan sivu: osa 1</p>
 </table></div>
 <h4>Ennen osaa</h4>
 <ul>
-<li>Ennakkoviesti (<code>ennakkoviesti.md</code>) on lähetetty noin viikkoa ennen. Siinä on kolme ennakkotehtävää, aineistopaketti ja pyyntö vastata, jos tunnus, paketti tai taulukkolaskenta ei toimi. Ennakkotehtäviä ei ole päivän sivulla.</li>
+<li>Ennakkoviesti (<code>ennakkoviesti.md</code>) on lähetetty noin viikkoa ennen. Siinä on kolme ennakkotehtävää, koulutuksen sivun osoite ja pyyntö vastata, jos tunnus, sivu tai taulukkolaskenta ei toimi. Ennakkotehtäviä ei ole päivän sivulla.</li>
 <li>Katso aamulla vastanneiden lista, jotta Matti tietää, keitä hän auttaa ensin. Aineiston varakanava (muistitikut tai lyhyt linkki heijastimella) on valmiina.</li>
 <li>Matti katsoo ennakkokyselystä ja ennakkoviestin vastauksista, ketkä ovat käyttäneet tekoälyä vasta vähän. Hän ohjaa heidät istumaan kokeneemman viereen ja lähelle kiertävää kouluttajaa. Nimiä ei kirjata aineistoon.</li>
 <li>Heijastimella ovat määritelmä, neljän osan kuva ja hinnasto.md.</li>
@@ -626,7 +625,7 @@ Osallistujan sivu: osa 1</p>
 <h4>Yleisimmät jumit</h4>
 <ol>
 <li>Tunnus ei toimi. Matti auttaa. Jos asia ei ratkea kymmenessä minuutissa, osallistuja tekee tehtävät parin kanssa, ja tunnus korjataan tauolla klo 10.15.</li>
-<li>Aineistopaketti puuttuu. Osallistuja saa sen varakanavasta ja katsoo siihen asti hinnaston heijastimelta.</li>
+<li>Koulutuksen sivu ei aukea. Osallistuja saa aineiston varakanavasta ja katsoo siihen asti hinnaston heijastimelta.</li>
 <li>Osallistuja uskoo väärään lukuun. Kun kolme osallistujaa sanoo lukunsa ääneen ja luvut eroavat, kukaan ei voi olla varma omastaan.</li>
 <li>Osallistuja ei keksi työtehtävää, tai tehtävässä on terveys- tai henkilöstötietoja. Kysy, minkä viestin hän kirjoittaa joka viikko lähes samanlaisena. Jos tehtävä on arkaluonteinen, aiheeksi otetaan sen pohja tai yleinen ohje.</li>
 <li>"Pitääkö minun saada sama aikaan ilmaistunnuksella?" Tänään jokainen rakentaa projektiversion, ja se toimii ilmaistunnuksella.</li>
