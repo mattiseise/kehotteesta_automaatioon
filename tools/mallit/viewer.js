@@ -1,6 +1,10 @@
 /* Diaesityksen katselin: yksi dia kerrallaan, nuolinäppäimet, ruudukko, muistiinpanot, koko ruutu. */
 (function () {
   'use strict';
+  var kehyksessa = false;
+  try { kehyksessa = window.self !== window.top; } catch (e) { kehyksessa = true; }
+  if (kehyksessa) document.documentElement.classList.add('upotettu');
+  var fsSallittu = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
   var DATA = JSON.parse(document.getElementById('dia-data').textContent);
   var S = DATA.slides, N = S.length;
   var kehys = document.getElementById('dia');
@@ -104,6 +108,8 @@
   }
   function kokoRuutu() {
     var d = document, el = d.documentElement;
+    /* Iframe ilman koko ruudun lupaa: avataan esitys omaan välilehteen, jossa koko ruutu toimii. */
+    if (!fsSallittu) { window.open(location.href, '_blank', 'noopener'); return; }
     try {
       if (d.fullscreenElement) d.exitFullscreen();
       else if (el.requestFullscreen) el.requestFullscreen();
@@ -155,6 +161,7 @@
   seuraava.addEventListener('click', function () { askel(1); });
   ruudukkoNappi.addEventListener('click', function () { ruudukkoNakyviin(); });
   muistNappi.addEventListener('click', function () { muistiinpanot(); });
+  if (!fsSallittu) { kokoNappi.textContent = 'Avaa omaan ikkunaan'; kokoNappi.title = 'Avaa esitys omaan välilehteen'; }
   kokoNappi.addEventListener('click', kokoRuutu);
   document.getElementById('ruudukko-sulje').addEventListener('click', function () { ruudukkoNakyviin(false); });
   window.addEventListener('hashchange', function () { var i = lue(); if (i !== idx) nayta(i, false); ruudukkoNakyviin(false); });

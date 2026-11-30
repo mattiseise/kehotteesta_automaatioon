@@ -35,3 +35,5 @@
 .bc-paluu a { display: inline-block; font: 600 14px Montserrat, Arial, sans-serif; color: #FFFFFF; background: #33195A; padding: 10px 16px; text-decoration: none; transition: background-color .2s cubic-bezier(.2,0,0,1), color .2s cubic-bezier(.2,0,0,1); }
 .bc-paluu a:hover { background: #9D7DFF; color: #1A0530; }
 .bc-paluu a:focus-visible { outline: 3px solid #9D7DFF; outline-offset: 2px; }
+.bc-paluu { display: flex; gap: 8px; flex-wrap: wrap; }
+.bc-paluu a[hidden] { display: none; }

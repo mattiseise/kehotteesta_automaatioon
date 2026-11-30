@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LAHDE = ROOT / 'lahde'
 MALLIT = ROOT / 'tools' / 'mallit'
 LOGO_BLOB = '/_blob/efed3696e0d96f7d44b8c687579618c8'
+LOGO_TUMMA_BLOB = '/_blob/12cda3339e92a6bfd07a65590f3e6402'  # vaaleat diat (kanvaksen asset)
 ROBOTS = '<meta name="robots" content="noindex">'
 
 
@@ -98,8 +99,8 @@ KOUKKU_H3 = """window.DIA_ANIM = {
       var p = (i === 3 || i === 5) && kor;
       pl[2 * i].style.height = (kasva ? M[i] : 0) + 'px';
       pl[2 * i + 1].style.height = (kasva ? KU[i] : 0) + 'px';
-      pl[2 * i + 1].style.background = p ? '#BBA53D' : '#FFFFFF';
-      kk[i].style.color = p ? '#BBA53D' : '#CFC9DC';
+      pl[2 * i + 1].style.background = p ? '#BBA53D' : '#1A0530';
+      kk[i].style.color = p ? '#735D37' : '#4A4257';
     }
     for (var j = 0; j < lp.length; j++) lp[j].style.opacity = kor ? '1' : '0';
   }
@@ -125,8 +126,8 @@ def muunna_animaatio(body, nimi):
             p = i in (3, 5)
             body = body.replace('{{ hp.m%d }}' % i, '%dpx' % M[i])
             body = body.replace('{{ hp.k%d }}' % i, '%dpx' % KU[i])
-            body = body.replace('{{ vari.k%d }}' % i, '#BBA53D' if p else '#FFFFFF')
-            body = body.replace('{{ vari.l%d }}' % i, '#BBA53D' if p else '#CFC9DC')
+            body = body.replace('{{ vari.k%d }}' % i, '#BBA53D' if p else '#1A0530')
+            body = body.replace('{{ vari.l%d }}' % i, '#735D37' if p else '#4A4257')
         body = body.replace('{{ lappu }}', '1')
         koukku = KOUKKU_H3
     return body, koukku
@@ -134,13 +135,13 @@ def muunna_animaatio(body, nimi):
 
 def dia_sivu(src, nimi, logo_polku):
     otsikko, helmet, body = pura_dc(src, nimi)
-    body = body.replace(LOGO_BLOB, logo_polku)
+    body = body.replace(LOGO_BLOB, logo_polku).replace(LOGO_TUMMA_BLOB, logo_polku.replace('logo-valkoinen', 'logo-tumma'))
     body, koukku = muunna_animaatio(body, nimi)
     sivu = (
         '<!doctype html>\n<html lang="fi">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1">\n' + ROBOTS + '\n'
         '<title>' + otsikko + '</title>\n' + helmet + '\n'
-        '<style>html,body{height:100%;margin:0;overflow:hidden;background:#1A0530}</style>\n'
+        '<style>html,body{height:100%;margin:0;overflow:hidden;background:#FFFFFF}</style>\n'
         '</head>\n<body>\n' + body + '\n'
         + ('<script>\n' + koukku + '\n</script>\n' if koukku else '')
         + '<script src="../assets/slide.js"></script>\n</body>\n</html>\n')
@@ -180,6 +181,7 @@ def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsi
     for f in ('slide.js', 'viewer.js', 'viewer.css'):
         tuo(MALLIT / f, kohde / 'assets' / f)
     tuo(LAHDE / 'assets' / 'logo-valkoinen.png', kohde / 'assets' / 'logo-valkoinen.png')
+    tuo(LAHDE / 'assets' / 'logo-tumma.png', kohde / 'assets' / 'logo-tumma.png')
     data = json.dumps({'title': otsikko, 'slides': dias}, ensure_ascii=False).replace('</', '<\\/')
     kirjoita(kohde / 'index.html', katselin(otsikko, tekija_kuvaus, data))
     return len(dias), sum(1 for d in dias if d['note'])
@@ -385,7 +387,11 @@ def rakenna_video():
         # Paluulinkki sivuston etusivulle videon yläpuolelle (React-juuren ulkopuolelle).
         if t.count('<div id="agp-root">') != 1:
             sys.exit('%s: agp-root puuttuu' % src.name)
-        t = t.replace('<div id="agp-root">', '<nav class="bc-paluu" aria-label="Sivusto"><a href="../../index.html">Etusivu</a></nav><div id="agp-root">', 1)
+        t = t.replace('<div id="agp-root">', '<nav class="bc-paluu" aria-label="Sivusto"><a href="../../index.html">Etusivu</a>'
+                      '<a class="bc-uusi" href="./" target="_blank" rel="noopener" hidden>Avaa omaan ikkunaan</a></nav>'
+                      '<script>(function(){var k=false;try{k=window.self!==window.top}catch(e){k=true}'
+                      'var fs=!!(document.fullscreenEnabled||document.webkitFullscreenEnabled);'
+                      'if(k&&!fs){var a=document.querySelector(".bc-uusi");if(a)a.hidden=false;}})();</script><div id="agp-root">', 1)
         # BC Pron ohje: ei emojeja painikkeissa.
         for emoji in ('\U0001F507 \u00c4\u00e4ni pois', '\U0001F50A \u00c4\u00e4ni p\u00e4\u00e4ll\u00e4'):
             t = t.replace(emoji, emoji[2:])
@@ -407,6 +413,12 @@ def rakenna_esittely():
 
 
 # ---------------------------------------------------------------- etusivu
+
+def rakenna_kouluttajat():
+    """Kouluttajien pikalinkit (ei linkitetty osallistujien etusivulta)."""
+    tyhjenna(ROOT / 'kouluttajat')
+    tuo(MALLIT / 'kouluttajat.html', ROOT / 'kouluttajat' / 'index.html')
+
 
 def rakenna_etusivu():
     tuo(MALLIT / 'etusivu.html', ROOT / 'index.html')
@@ -452,6 +464,7 @@ def main():
     v = rakenna_video()
     rakenna_esittely()
     rakenna_etusivu()
+    rakenna_kouluttajat()
     f = lisaa_faviconit()
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
     print('Luennoijan diat: %d (muistiinpano %d)' % (n2, m2))
