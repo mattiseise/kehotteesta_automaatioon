@@ -39,11 +39,11 @@
       "start": "virtaama"
     },
     "s3": {
-      "description": "Työkalut: mikä muuttuu joulukuussa ja mitä työkalua käytetään missä osassa.",
+      "description": "Työkalut: mikä muuttuu joulukuussa ja mitä työkaluja eri osissa käytetään.",
       "start": "muutokset"
     },
     "s4": {
-      "description": "Kouluttajat: Matin osaaminen koulutuksen tehtävissä ja kouluttajien työnjako päivässä.",
+      "description": "Kouluttajat: Matin osaaminen koulutuksen tehtävissä ja kouluttajien työnjako päivän aikana.",
       "start": "matti"
     }
   },
