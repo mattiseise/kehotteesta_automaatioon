@@ -268,7 +268,7 @@
    "x": 12240,
    "y": 0,
    "w": 1280,
-   "h": 7090,
+   "h": 7594,
    "title": "Diojen käsikirjoitukset (1/3)",
    "page": "sivusto",
    "expand": "fill",
@@ -278,7 +278,7 @@
    "x": 13600,
    "y": 0,
    "w": 1280,
-   "h": 7351,
+   "h": 7879,
    "title": "Diojen käsikirjoitukset (2/3)",
    "page": "sivusto",
    "expand": "fill",
@@ -315,7 +315,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "3. Miksi teet nämä tehtävät?",
+   "title": "3. Agentti tekee, ihminen päättää",
    "page": "luentodiat"
   },
   "luento-04.dc.html": {
@@ -363,7 +363,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "9. Tehtävä 3: Kirjoita tehtävä agentille",
+   "title": "9. Tehtävä 3: Valitse tehtävä omalle agentillesi",
    "page": "luentodiat"
   },
   "luento-10.dc.html": {
@@ -395,7 +395,7 @@
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "13. Miksi teet nämä tehtävät?",
+   "title": "13. Sama käsittelyohje, eri viesti",
    "page": "luentodiat"
   },
   "luento-14.dc.html": {
@@ -411,7 +411,7 @@
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "15. Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä",
+   "title": "15. Tehtävä 2: Muokkaa ohjetta ja testaa sitä toisella viestillä",
    "page": "luentodiat"
   },
   "luento-16.dc.html": {
@@ -435,7 +435,7 @@
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "18. Miksi teet nämä tehtävät?",
+   "title": "18. Tarkista tulos alkuperäisestä lähteestä",
    "page": "luentodiat"
   },
   "luento-19.dc.html": {
@@ -443,7 +443,7 @@
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "19. Tehtävä 1: Luo projekti ja tallenna siihen ohje",
+   "title": "19. Tehtävä 1: Luo projekti ja lisää ohje",
    "page": "luentodiat"
   },
   "luento-20.dc.html": {
@@ -499,7 +499,7 @@
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "26. Miksi teet nämä tehtävät?",
+   "title": "26. Testaa, mitä agentti ei saa tehdä",
    "page": "luentodiat"
   },
   "luento-27.dc.html": {
@@ -515,7 +515,7 @@
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "28. Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa",
+   "title": "28. Tehtävä 2: Testaa kolmella viestillä ja korjaa ohjetta",
    "page": "luentodiat"
   },
   "luento-29.dc.html": {
@@ -555,7 +555,7 @@
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "33. Miksi teet nämä tehtävät?",
+   "title": "33. Oma agentti parin testiin",
    "page": "luentodiat"
   },
   "luento-34.dc.html": {
@@ -571,7 +571,7 @@
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "35. Tehtävä 2: Rakenna agentti pohjasta",
+   "title": "35. Tehtävä 2: Rakenna agentti omalle tehtävällesi",
    "page": "luentodiat"
   },
   "luento-36.dc.html": {
@@ -587,7 +587,7 @@
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "37. Tehtävä 3: Testaa parin kanssa ja korjaa yksi asia",
+   "title": "37. Tehtävä 3: Testaa ja paranna agenttiasi",
    "page": "luentodiat"
   },
   "luento-38.dc.html": {
@@ -957,7 +957,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.02–9.05 · Kari vetää (ehdotus)\nSano ennen demoa yhdellä lauseella jokaisesta tehtävästä, miksi se tehdään. Punainen lanka kulkee aamun paperista iltapäivään: paperille kirjoitettu tehtävä on oman agentin aihe. Älä selitä tehtäviä tarkemmin, koska ohjeet ovat osallistujan sivulla."
+   "text": "9.02–9.05 · Kari vetää (ehdotus)\nEnnen demoa pyydä osallistujia huomaamaan yksi agentin työvaihe ja yksi päätös, joka jää ihmiselle. Hintatehtävässä pyydä kirjaamaan vastaus ennen hinnaston avaamista. Pyydä lopuksi nimeämään toistuva tehtävä, jonka tuloksen osallistuja osaisi itse tarkistaa. Säilytä lappu iltapäivää varten."
   },
   "luento-puhe-04": {
    "x": 6000,
@@ -1055,7 +1055,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.37–9.38 · Matti vetää (ehdotus)\nKerro ennen ensimmäistä tehtävää, miksi molemmat tehtävät tehdään. Korosta, että oma lista kirjoitetaan, ennen kuin tekoäly vastaa. Muuten arvaus jää huomaamatta. Tallennettu ohje on aamun punainen lanka. Iltapäivällä saman tehtävän tekee agentti, jolla on myös tiedot ja rajat."
+   "text": "9.37–9.38 · Matti vetää (ehdotus)\nPyydä kirjoittamaan puuttuvat tiedot ennen kuin viesti annetaan tekoälylle. Kysy purussa kaksi asiaa: mitä oma lista paljasti ja näkyikö ohjeen muutos toisessa vastauksessa, vaikka kentät pysyivät samoina? Yhdistä havainto lounaan jälkeen rakennettavaan agenttiin, jolle annetaan lisäksi tiedot ja rajat."
   },
   "luento-puhe-14": {
    "x": 8000,
@@ -1108,7 +1108,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "10.25–10.26 · Matti vetää (ehdotus)\nKerro ennen projektin luomista, miksi tiedot kannattaa lisätä projektiin eikä yksittäiseen keskusteluun. Polkujen yhteinen ajatus on tarkistus: tekoälyllä on tiedot, mutta sivunumero tai luku voi silti olla keksitty. Siksi polulla A tarkistetaan raportista ja polulla B lasketaan kaavalla."
+   "text": "10.25–10.26 · Matti vetää (ehdotus)\nKerro, että projekti auttaa ottamaan ohjeen ja aineiston uudelleen käyttöön, mutta aineiston saaminen ei tee vastauksesta oikeaa. Pyydä purussa polulta A yksi väite ja sen lähde, polulta B yksi luku ja sen tarkistus kaavalla. Älä paljasta ratkaisuja ennen tarkistusta."
   },
   "luento-puhe-19": {
    "x": 4000,
@@ -1188,7 +1188,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "12.15–12.17 · Matti vetää (ehdotus)\nKerro ennen rakentamista, että tämän osan tärkein taito on testaaminen. Hankalan asiakkaan viesteistä näet, milloin agentti poikkeaa ohjeesta. Korjaus tehdään ohjeeseen. Testi 1 on aamun hintakysymys, mutta nyt agentilla on hinnasto. Osassa 4 testaat oman agenttisi samalla tavalla."
+   "text": "12.15–12.17 · Matti vetää (ehdotus)\nEsittele kolme asiaa, joita viesteillä mitataan: löytyikö tiedolle lähde, pitikö sovittu raja ja pysähtyikö agentti hyväksyntään. Pyydä osallistujaa vertaamaan samaa testiä ennen ja jälkeen yhden muutoksen. Yksi läpäisy ei takaa, että agentti toimii aina samalla tavalla."
   },
   "luento-puhe-27": {
    "x": 4000,
@@ -1259,7 +1259,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.30–13.33 · Matti vetää (ehdotus)\nPyydä ottamaan esiin aamun paperi. Kerro, että osan tehtävät toistavat päivän kaaren omassa työssä: tehtävä, tiedot ja rajat korttiin, määritys haastattelemalla ja lopuksi testi parin kanssa. Muistuta tietosuojasta, ennen kuin kukaan kokoaa tietopohjaa."
+   "text": "13.30–13.33 · Matti vetää (ehdotus)\nPyydä avaamaan aamun lappu. Muistuta ennen tietopohjan kokoamista, ettei siihen laiteta henkilötietoja. Pyydä pareja näyttämään yksi tilanne, jossa agentti piti rajansa tai ylitti sen. Pyydä kirjaamaan havainto sekä korjaus tai seuraava askel korttiin."
   },
   "luento-puhe-34": {
    "x": 4000,
