@@ -836,7 +836,7 @@
    "x": 4000,
    "y": 9460,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Koko päivän työkaluna on ChatGPT tai Claude, ja perustehtäviin riittää ilmainen tunnus. Ennakkoviestissä jokaista pyydetään hankkimaan tunnus jompaankumpaan. Jos osallistuja käyttää työssään Geminiä tai Copilotia, hän luo päivää varten ilmaisen tunnuksen ChatGPT:hen tai Claudeen. Demon agentti käyttää tietokonetta ja vaatii maksullisen tilauksen, mutta osallistujat eivät tarvitse sitä. Polulla B tulos tarkistetaan Excelissä tai Google Sheetsissä.",
+   "text": "Puhujan muistiinpano: Koko päivän työkaluna on ChatGPT tai Claude. Oletuksena osallistujilla on maksullinen tilaus, mutta perustehtävät onnistuvat myös ilmaisella tunnuksella, ja ohjeissa on sitä varten omat varatiet. Ennakkoviestissä jokaista pyydetään hankkimaan tunnus jompaankumpaan. Jos osallistuja käyttää työssään Geminiä tai Copilotia, hän luo päivää varten ilmaisen tunnuksen ChatGPT:hen tai Claudeen. Demon agentti käyttää tietokonetta ja vaatii maksullisen tilauksen, mutta osallistujat eivät tarvitse sitä. Polulla B tulos tarkistetaan Excelissä tai Google Sheetsissä.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
