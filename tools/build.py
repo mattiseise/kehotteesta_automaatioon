@@ -183,7 +183,7 @@ def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsi
     for n, i in enumerate(numerot, 1):
         k = avaimet[i - 1]
         if lahdekansio is None:
-            src = lue(k)
+            src = kouluttajakuvat(lue(k), '../assets/', 250, kohde / 'assets')
             sivu, nimi = dia_sivu(src, k.name, '../assets/logo-valkoinen.png')
             nimi = re.sub(r'^[^:]*:\s*', '', nimi)
             nootti = ''
@@ -381,6 +381,25 @@ p{{margin:0}}
 OSIEN_DIAT = {1: range(1, 9), 2: range(9, 15), 3: range(15, 28), 4: range(28, 38)}
 OSIEN_NIMET = {0: 'Lämmittely', 1: 'Mitä agentit ovat?', 2: 'Anna tehtävä', 3: 'Anna tiedot ja rajat', 4: 'Oma agentti'}
 LAMMITTELY = MALLIT / 'lammittely'
+KUVAT = MALLIT / 'kuvat'
+KOULUTTAJAT = {'matti': 'Matti', 'kari': 'Kari'}
+
+
+def kouluttajakuvat(teksti, polku, koko, kohde_assets):
+    """<!--KUVA:x--> tai {{KUVA:x}} -> kouluttajan kuva (tools/mallit/kuvat/kouluttaja-x.jpg) tai kirjainruutu, jos kuvaa ei vielä ole."""
+    for avain, nimi in KOULUTTAJAT.items():
+        kuva = KUVAT / ('kouluttaja-%s.jpg' % avain)
+        if kuva.exists():
+            tuo(kuva, kohde_assets / kuva.name)
+            osa = ('<img src="%s%s" alt="%s" width="%d" height="%d" style="width:%dpx;height:%dpx;object-fit:cover;display:block">'
+                   % (polku, kuva.name, nimi, koko, koko, koko, koko)) if koko else '<img src="%s%s" alt="%s" width="96" height="96">' % (polku, kuva.name, nimi)
+        else:
+            osa = ('<div aria-hidden="true" style="width:%dpx;height:%dpx;background:#5F596C;color:#FFFFFF;font-size:%dpx;font-weight:700;'
+                   'display:flex;align-items:center;justify-content:center">%s</div>' % (koko, koko, koko // 2, nimi[0])) if koko \
+                else '<span class="kirjain" aria-hidden="true">%s</span>' % nimi[0]
+        teksti = teksti.replace('<!--KUVA:%s-->' % avain, osa).replace('{{KUVA:%s}}' % avain, osa)
+    return teksti
+
 
 
 def osan_diat_linkki(osa, maara):
@@ -403,7 +422,7 @@ def lisaa_osa0(src, diamaarat):
     if vanha_rivi not in src:
         sys.exit('osallistuja: alkunäkymän aloitusriviä ei löydy')
     src = src.replace(vanha_rivi, uusi_rivi)
-    artikkeli = lue(MALLIT / 'osallistuja-osa0.html').strip()
+    artikkeli = kouluttajakuvat(lue(MALLIT / 'osallistuja-osa0.html').strip(), 'assets/', 0, ROOT / 'osallistuja' / 'assets')
     artikkeli = artikkeli.replace('{{VALITSIN}}', oma).replace('{{DIAT}}', osan_diat_linkki(0, diamaarat[0]))
     osa1 = '<article class="sivu o1 nakyma" id="osa-1"'
     if osa1 not in src:

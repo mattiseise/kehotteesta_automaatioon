@@ -36,7 +36,7 @@ tools/build.py             lähteistä sivustoksi
 tools/mallit/              rakennuksen mallipohjat ja skriptit
 ```
 
-Osallistujan sivun osa 0 (Lämmittely, 8.30–9.00) ja osien dialinkit lisätään rakennuksessa (`tools/mallit/osallistuja-osa0.html`, `lisaa_osa0` build.py:ssä); lähdesivuun ei tarvitse koskea. Dialinkit viittaavat kansioon `diat/osa-N/`, joten ne pitää siirtää mukana, kun osallistujaosio lohkotaan omaksi sivustokseen.
+Osallistujan sivun osa 0 (Lämmittely, 8.30–9.00) ja osien dialinkit lisätään rakennuksessa (`tools/mallit/osallistuja-osa0.html`, `lisaa_osa0` build.py:ssä); lähdesivuun ei tarvitse koskea. Dialinkit viittaavat kansioon `diat/osa-N/`, joten ne pitää siirtää mukana, kun osallistujaosio lohkotaan omaksi sivustokseen. Kouluttajien kuvat ovat `tools/mallit/kuvat/kouluttaja-<nimi>.jpg` (neliö, 640 px, ei metatietoja). Jos kuvaa ei ole, dialla ja sivulla näkyy kirjainruutu.
 
 Jokainen osio (`osallistuja/`, `diat/esittajat/`, `diat/luennoija/`, `kouluttaja/`) on itsenäinen: se ei viittaa toisten osioiden tiedostoihin, ja sen tarvitsemat jaetut resurssit (logo, skriptit) ovat sen omassa `assets/`-kansiossa.
 
