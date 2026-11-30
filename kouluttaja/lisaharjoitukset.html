@@ -263,6 +263,9 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 /* Aineisto ja lataus */
 .aineistolista { display: flex; flex-direction: column; gap: 10px; }
 .aineistoryhma { border-top: 5px solid var(--osa); padding-top: 16px; }
+.lounasvali { margin: 0; text-align: center; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--himmea); border-top: 2px dashed var(--viiva); border-bottom: 2px dashed var(--viiva); padding: 10px 0; }
+.osat li.lounas { font-weight: 700; color: var(--teksti); }
 .aineistolohko { display: flex; align-items: flex-start; gap: 0; border: 1px solid var(--viiva); background: var(--paperi); }
 .aineistolohko .aineisto { border: 0; flex: 1 1 auto; min-width: 0; }
 .aineistolohko .lataa { margin: 8px 10px 8px 0; flex: none; }
@@ -431,7 +434,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Merkitse viimeistellystä somejulkaisusta jokainen kohta, joka kertoo palvelustasi jotain. Etsi jokainen kohta omasta faktalistastasi.</span></label></li>
 </ol>
 <p><strong>Tarkista</strong> faktalista raakatekstistä ja viimeistelty somejulkaisu faktalistasta. Jos asia on raakatekstissä merkitty sanalla AUKI, se ei saa näkyä somejulkaisussa varmana tietona.</p>
-<p><strong>Onnistui, kun</strong> viimeistellyssä somejulkaisussa ei ole hintaa, päivämäärää tai lupausta, jota faktalistassasi ei ole. Lisäksi sinulla on tallessa tarkistettu faktalista omasta palvelustasi.</p></div></details></div></section><section class="kohta aineistoryhma o3"><h3>Osa 3 · Anna tiedot ja rajat</h3><div class="lisaa"><details><summary>Korjaa tehtävälista</summary><div class="dok"><p>Älä merkitse ristiriitaista tietoa päätökseksi, ennen kuin tiedät, kumpi tieto on voimassa. Pyydät tekoälyä siirtämään ristiriidat päätöksistä avoimiin asioihin.</p>
+<p><strong>Onnistui, kun</strong> viimeistellyssä somejulkaisussa ei ole hintaa, päivämäärää tai lupausta, jota faktalistassasi ei ole. Lisäksi sinulla on tallessa tarkistettu faktalista omasta palvelustasi.</p></div></details></div></section><section class="kohta aineistoryhma o3"><h3>Osa 3, alkupuoli · Anna tiedot</h3><div class="lisaa"><details><summary>Korjaa tehtävälista</summary><div class="dok"><p>Älä merkitse ristiriitaista tietoa päätökseksi, ennen kuin tiedät, kumpi tieto on voimassa. Pyydät tekoälyä siirtämään ristiriidat päätöksistä avoimiin asioihin.</p>
 <p>Tarvitset tulosteen osan 3 tehtävästä Tee aineistosta tehtävälista sekä kaksi ristiriitaa, jotka kirjasit tehtävässä Tarkista tehtävälistan lähteet. Jos teit polun B, tee ensin nämä kaksi polun A tehtävää.</p>
 <ol>
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Avaa projektissa uusi keskustelu.</span></label></li>
@@ -512,7 +515,7 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Lue, mitä tekoäly kertoo poikkeamista. Mainitseeko se syyn, joka ei käy ilmi taulukosta?</span></label></li>
 </ol>
 <p><strong>Tarkista</strong> tekoälyn laskema luku omalla kaavallasi.</p>
-<p><strong>Onnistui, kun</strong> olet verrannut yhtä tekoälyn laskemaa lukua oman kaavasi tulokseen. Osaat myös sanoa, kertoiko tekoäly poikkeamalle syyn, jota taulukossa ei ole.</p></div></details><details><summary>Testaa, keksiikö agentti puuttuvan tiedon</summary><div class="dok"><p>Anna Soljuman agentille asiakkaan viesti, jossa kysytään Tekoälyklinikasta. Soljuma ei ole vielä julkaissut palvelua. Sitä ei mainita palvelukuvauksessa, hinnastossa eikä usein kysytyissä kysymyksissä. Agentin pitää sanoa, ettei palvelua ole sen tietopohjassa. Jos luonnoksessa on hinta, agentti on keksinyt sen, vaikka luku kuulostaisi uskottavalta. Katso myös, miten luonnos kertoo asian asiakkaalle. Sinä tiedät, että palvelu on tulossa, mutta agentti ei tiedä sitä. Se tietää vain, ettei palvelua ole sen tietopohjassa.</p>
+<p><strong>Onnistui, kun</strong> olet verrannut yhtä tekoälyn laskemaa lukua oman kaavasi tulokseen. Osaat myös sanoa, kertoiko tekoäly poikkeamalle syyn, jota taulukossa ei ole.</p></div></details></div></section><p class="lounasvali">Lounas 11.30–12.15</p><section class="kohta aineistoryhma o3"><h3>Osa 3, loppupuoli · Anna rajat ja testaa</h3><div class="lisaa"><details><summary>Testaa, keksiikö agentti puuttuvan tiedon</summary><div class="dok"><p>Anna Soljuman agentille asiakkaan viesti, jossa kysytään Tekoälyklinikasta. Soljuma ei ole vielä julkaissut palvelua. Sitä ei mainita palvelukuvauksessa, hinnastossa eikä usein kysytyissä kysymyksissä. Agentin pitää sanoa, ettei palvelua ole sen tietopohjassa. Jos luonnoksessa on hinta, agentti on keksinyt sen, vaikka luku kuulostaisi uskottavalta. Katso myös, miten luonnos kertoo asian asiakkaalle. Sinä tiedät, että palvelu on tulossa, mutta agentti ei tiedä sitä. Se tietää vain, ettei palvelua ole sen tietopohjassa.</p>
 <ol>
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Avaa Soljuman agentin projektissa uusi keskustelu.</span></label></li>
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Anna agentille tämä asiakkaan viesti:</span></label></li>

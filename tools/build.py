@@ -183,7 +183,7 @@ def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsi
     for n, i in enumerate(numerot, 1):
         k = avaimet[i - 1]
         if lahdekansio is None:
-            src = kouluttajakuvat(lue(k), '../assets/', 250, kohde / 'assets')
+            src = kouluttajakuvat(lue(k), '../assets/', 330, kohde / 'assets')
             sivu, nimi = dia_sivu(src, k.name, '../assets/logo-valkoinen.png')
             nimi = re.sub(r'^[^:]*:\s*', '', nimi)
             nootti = ''
@@ -237,7 +237,7 @@ def kirjoita_sarja(canvas, kohde, otsikko, kuvaus, diat, paluu=('../../index.htm
     ulos = []
     for n, d in enumerate(diat, 1):
         if isinstance(d['lahde'], Path):
-            src = kouluttajakuvat(lue(d['lahde']), '../assets/', 250, kohde / 'assets')
+            src = kouluttajakuvat(lue(d['lahde']), '../assets/', 330, kohde / 'assets')
             sivu, nimi = dia_sivu(src, d['lahde'].name, '../assets/logo-valkoinen.png')
             nimi = re.sub(r'^[^:]*:\s*', '', nimi)
         else:
