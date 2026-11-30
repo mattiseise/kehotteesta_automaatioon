@@ -20,6 +20,8 @@ esittely/                  koulutuskokonaisuuden esittely (kulku, diat, video, t
 diat/esittajat/            esittäjien diat (21 kpl), itsenäinen
 diat/luennoija/            päivän diat osallistujille (37 kpl, EI puhujan muistiinpanoja), itsenäinen
 diat/kouluttaja/           samat diat puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä)
+diat/osa-0/ … osa-4/      osallistujan sivun osakohtaiset sarjat: osa 0 Lämmittely (tools/mallit/lammittely/),
+                           osat 1–4 luentodioista 1–8, 9–14, 15–27 ja 28–37 (OSIEN_DIAT build.py:ssä)
   index.html               katselin
   slides/NN.html           yksittäiset diat
   assets/                  katselimen ja diojen skriptit, tyylit ja logo
@@ -33,6 +35,8 @@ lahde/                     raakakopiot lähteistä (ks. alla)
 tools/build.py             lähteistä sivustoksi
 tools/mallit/              rakennuksen mallipohjat ja skriptit
 ```
+
+Osallistujan sivun osa 0 (Lämmittely, 8.30–9.00) ja osien dialinkit lisätään rakennuksessa (`tools/mallit/osallistuja-osa0.html`, `lisaa_osa0` build.py:ssä); lähdesivuun ei tarvitse koskea. Dialinkit viittaavat kansioon `diat/osa-N/`, joten ne pitää siirtää mukana, kun osallistujaosio lohkotaan omaksi sivustokseen.
 
 Jokainen osio (`osallistuja/`, `diat/esittajat/`, `diat/luennoija/`, `kouluttaja/`) on itsenäinen: se ei viittaa toisten osioiden tiedostoihin, ja sen tarvitsemat jaetut resurssit (logo, skriptit) ovat sen omassa `assets/`-kansiossa.
 

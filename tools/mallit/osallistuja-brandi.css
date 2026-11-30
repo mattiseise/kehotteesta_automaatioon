@@ -7,3 +7,19 @@
   --o0t: #4A4257; --o1t: #5A3FC4; --o2t: #7F5400; --o3t: #0C665F; --o4t: #A01D4F;
   color-scheme: light;
 }
+
+/* Osa 0 (Lämmittely) ja osakohtaiset diat: build.py lisää nämä lähteen päälle. */
+.valitsin { grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.2fr) repeat(4, minmax(0, 1fr)); }
+.valitsin a { overflow-wrap: break-word; }
+@media (max-width: 640px) {
+  .valitsin a { font-size: 15px; }
+  .valitsin .nimi { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+.osan-diat { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; background: var(--pinta); color: inherit;
+  text-decoration: none; border-left: 10px solid var(--osa); }
+.osan-diat b { font-size: 19px; }
+.osan-diat span { color: var(--himmea); font-size: 15.5px; }
+.osan-diat:hover { box-shadow: inset 0 0 0 3px var(--osa); }
+.osan-diat:focus-visible { outline: 3px solid var(--osa-t); outline-offset: 2px; }
+.aikataulu td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.aikataulu tr.tauko td { color: var(--himmea); }

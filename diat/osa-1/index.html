@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fi">
+<head><script>/* Upotus toisen sivuston iframeen (esim. pro.bc.fi). build.py lisää tämän jokaisen sivun <head>iin.
+   1. Sivu kertoo upottavalle sivulle korkeutensa viestillä {kehotteesta: 'korkeus', h, uusi}.
+   2. Jos upottava sivu vastaa {kehotteesta: 'kuittaus'}, se säätää iframen korkeuden: linkit aukeavat kehyksessä.
+   3. Jos kuittausta ei tule (vanha, kiinteäkorkuinen iframe), sivuston muille sivuille vievät linkit
+      aukeavat uuteen välilehteen, jotta pitkien sivujen loppu ei leikkaudu pois. */
+(function () {
+  'use strict';
+  var k = false;
+  try { k = window.self !== window.top; } catch (e) { k = true; }
+  if (!k) return;
+  var de = document.documentElement;
+  de.classList.add('upotettu');
+  var kuitattu = false, uusi = true, viimeisin = 0;
+
+  function korkeus() {
+    var b = document.body;
+    if (!b) return 0;
+    var y = window.pageYOffset || 0, ala = 0;
+    for (var i = 0; i < b.children.length; i++) {
+      var el = b.children[i], cs = getComputedStyle(el);
+      if (cs.position === 'fixed' || cs.display === 'none' || el.tagName === 'SCRIPT' || el.tagName === 'STYLE') continue;
+      var r = el.getBoundingClientRect();
+      if (r.height > 0) ala = Math.max(ala, r.bottom + y + (parseFloat(cs.marginBottom) || 0));
+    }
+    var bs = getComputedStyle(b);
+    return Math.ceil(ala + (parseFloat(bs.paddingBottom) || 0) + (parseFloat(bs.borderBottomWidth) || 0) + (parseFloat(bs.marginBottom) || 0));
+  }
+  function laheta() {
+    var h = korkeus();
+    if (!h || (h === viimeisin && !uusi)) return;
+    viimeisin = h;
+    try { window.parent.postMessage({ kehotteesta: 'korkeus', h: h, uusi: uusi }, '*'); } catch (e) { /* ei vastaanottajaa */ }
+    uusi = false;
+  }
+  var ajastin = null;
+  function pian() { clearTimeout(ajastin); ajastin = setTimeout(laheta, 60); }
+
+  window.addEventListener('message', function (e) {
+    if (e.source !== window.parent || !e.data || e.data.kehotteesta !== 'kuittaus') return;
+    if (!kuitattu) { kuitattu = true; de.classList.add('upotettu-auto'); }
+  });
+  window.addEventListener('load', function () {
+    laheta();
+    // Fontit, kuvat ja skriptien piirtämä sisältö voivat muuttaa korkeutta vielä latauksen jälkeen.
+    var n = 0, v = setInterval(function () { laheta(); if (++n > 12) clearInterval(v); }, 250);
+  });
+  window.addEventListener('resize', pian);
+  window.addEventListener('hashchange', function () { uusi = true; pian(); });
+  document.addEventListener('DOMContentLoaded', function () {
+    laheta();
+    if (window.ResizeObserver) new ResizeObserver(pian).observe(document.body);
+    if (window.MutationObserver) new MutationObserver(pian).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'hidden', 'open', 'style'] });
+  });
+  document.addEventListener('toggle', pian, true);
+
+  // Varatie kiinteäkorkuiselle iframelle: toiselle sivulle vievä linkki uuteen välilehteen.
+  document.addEventListener('click', function (e) {
+    if (kuitattu || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.target || a.hasAttribute('download')) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (er) { return; }
+    if (u.origin !== location.origin || u.pathname === location.pathname) return;
+    e.preventDefault();
+    window.open(u.href, '_blank', 'noopener');
+  }, true);
+})();
+</script><link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon.png"><link rel="icon" href="../../assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Osa 1: Mitä agentit ovat? · Kehotteesta automaatioon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/viewer.css">
+</head>
+<body>
+<main class="esitys" aria-label="Osa 1: Mitä agentit ovat? · Kehotteesta automaatioon">
+<div class="lava"><iframe id="dia" title="Dia" tabindex="0" allow="fullscreen"></iframe></div>
+<div class="palkki" role="toolbar" aria-label="Diaesityksen ohjaus">
+<a class="etusivu" href="../../osallistuja/#osa-1">Takaisin osaan 1</a>
+<button type="button" id="edellinen" aria-label="Edellinen dia">Edellinen</button>
+<span class="laskuri" id="laskuri" aria-live="polite"></span>
+<button type="button" id="seuraava" aria-label="Seuraava dia">Seuraava</button>
+<span class="otsikko" id="otsikko"></span>
+<span class="ohje">Nuolet, välilyönti, Home, End</span>
+<button type="button" id="ruudukko-nappi" aria-pressed="false" title="Ruudukko (G)">Ruudukko</button>
+<button type="button" id="muist-nappi" aria-pressed="false" title="Puhujan muistiinpanot (N)">Muistiinpanot</button>
+<button type="button" id="koko-nappi" title="Koko ruutu (F)">Koko ruutu</button>
+</div>
+<section class="muist" id="muist" aria-label="Puhujan muistiinpano">
+<h2>Puhujan muistiinpano</h2>
+<p class="aika" id="muist-aika"></p>
+<p id="muist-teksti"></p>
+</section>
+</main>
+<div class="ruudukko" id="ruudukko" role="dialog" aria-label="Diojen ruudukko">
+<h2>Osa 1: Mitä agentit ovat? <button type="button" id="ruudukko-sulje">Sulje</button></h2>
+<div class="rivi"></div>
+</div>
+<script type="application/json" id="dia-data">{"title": "Osa 1: Mitä agentit ovat? · Kehotteesta automaatioon", "slides": [{"src": "slides/01.html", "title": "Kehotteesta automaatioon", "note": ""}, {"src": "slides/02.html", "title": "Mikä agentti on?", "note": ""}, {"src": "slides/03.html", "title": "Demo: Agentti käyttää tietokonetta", "note": ""}, {"src": "slides/04.html", "title": "Mitä näit?", "note": ""}, {"src": "slides/05.html", "title": "Päivän neljä osaa", "note": ""}, {"src": "slides/06.html", "title": "Tehtävä 2: Kysy hintaa ilman hinnastoa", "note": ""}, {"src": "slides/07.html", "title": "Mistä vastaus tuli?", "note": ""}, {"src": "slides/08.html", "title": "Tehtävä 3: Kirjoita tehtävä agentille", "note": ""}]}</script>
+<script src="assets/viewer.js"></script>
+</body>
+</html>

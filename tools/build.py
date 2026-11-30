@@ -166,29 +166,46 @@ def muistiinpano(canvas, avain, taulu):
     return re.sub(r'^Puhujan muistiinpano:\s*', '', t)
 
 
-def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsikko, tekija_kuvaus, muistiinpanot=True):
-    """muistiinpanot=False: osallistujan versio, puhujan muistiinpanoja ei kirjoiteta sivulle lainkaan."""
+def rakenna_diat(canvas, sivu_id, lahdekansio, tunnistin, nimiavain, kohde, otsikko, tekija_kuvaus, muistiinpanot=True,
+                 valinta=None, paluu=('../../index.html', 'Etusivu')):
+    """muistiinpanot=False: osallistujan versio, puhujan muistiinpanoja ei kirjoiteta sivulle lainkaan.
+    valinta: diojen järjestysnumerot (1-pohjainen) kanvaksen järjestyksessä, kun tehdään osakohtainen sarja.
+    lahdekansio=None: avaimet ovat Path-olioita (Lämmittely-diat tools/mallit/lammittely/)."""
     tyhjenna(kohde)
-    avaimet = jarjestys(canvas, sivu_id, tunnistin)
+    if lahdekansio is None:
+        avaimet = list(sivu_id)
+    else:
+        avaimet = jarjestys(canvas, sivu_id, tunnistin)
+    numerot = list(range(1, len(avaimet) + 1))
+    if valinta is not None:
+        numerot = [i for i in numerot if i in valinta]
     dias = []
-    for n, k in enumerate(avaimet, 1):
-        src = lue(LAHDE / lahdekansio / k)
-        sivu, _ = dia_sivu(src, k, '../assets/logo-valkoinen.png')
+    for n, i in enumerate(numerot, 1):
+        k = avaimet[i - 1]
+        if lahdekansio is None:
+            src = lue(k)
+            sivu, nimi = dia_sivu(src, k.name, '../assets/logo-valkoinen.png')
+            nimi = re.sub(r'^[^:]*:\s*', '', nimi)
+            nootti = ''
+        else:
+            src = lue(LAHDE / lahdekansio / k)
+            sivu, _ = dia_sivu(src, k, '../assets/logo-valkoinen.png')
+            taulu = canvas['boards'][k]
+            nimi = re.sub(r'^\d+\.\s*', '', taulu['title'])
+            nootti = muistiinpano(canvas, nimiavain % i, taulu) if muistiinpanot else ''
         kirjoita(kohde / 'slides' / ('%02d.html' % n), sivu)
-        taulu = canvas['boards'][k]
-        nimi = re.sub(r'^\d+\.\s*', '', taulu['title'])
-        dias.append({'src': 'slides/%02d.html' % n, 'title': nimi, 'note': muistiinpano(canvas, nimiavain % n, taulu) if muistiinpanot else ''})
+        dias.append({'src': 'slides/%02d.html' % n, 'title': nimi, 'note': nootti})
     # katselin
     for f in ('slide.js', 'viewer.js', 'viewer.css'):
         tuo(MALLIT / f, kohde / 'assets' / f)
     tuo(LAHDE / 'assets' / 'logo-valkoinen.png', kohde / 'assets' / 'logo-valkoinen.png')
     tuo(LAHDE / 'assets' / 'logo-tumma.png', kohde / 'assets' / 'logo-tumma.png')
     data = json.dumps({'title': otsikko, 'slides': dias}, ensure_ascii=False).replace('</', '<\\/')
-    kirjoita(kohde / 'index.html', katselin(otsikko, tekija_kuvaus, data))
+    kirjoita(kohde / 'index.html', katselin(otsikko, tekija_kuvaus, data, paluu))
     return len(dias), sum(1 for d in dias if d['note'])
 
 
-def katselin(otsikko, kuvaus, data):
+def katselin(otsikko, kuvaus, data, paluu=('../../index.html', 'Etusivu')):
     return """<!doctype html>
 <html lang="fi">
 <head>
@@ -203,7 +220,7 @@ def katselin(otsikko, kuvaus, data):
 <main class="esitys" aria-label="{otsikko}">
 <div class="lava"><iframe id="dia" title="Dia" tabindex="0" allow="fullscreen"></iframe></div>
 <div class="palkki" role="toolbar" aria-label="Diaesityksen ohjaus">
-<a class="etusivu" href="../../index.html">Etusivu</a>
+<a class="etusivu" href="{paluu_href}">{paluu_nimi}</a>
 <button type="button" id="edellinen" aria-label="Edellinen dia">Edellinen</button>
 <span class="laskuri" id="laskuri" aria-live="polite"></span>
 <button type="button" id="seuraava" aria-label="Seuraava dia">Seuraava</button>
@@ -227,7 +244,8 @@ def katselin(otsikko, kuvaus, data):
 <script src="assets/viewer.js"></script>
 </body>
 </html>
-""".format(robots=ROBOTS, otsikko=html.escape(otsikko), kuvaus=html.escape(kuvaus), data=data)
+""".format(robots=ROBOTS, otsikko=html.escape(otsikko), kuvaus=html.escape(kuvaus), data=data,
+           paluu_href=html.escape(paluu[0]), paluu_nimi=html.escape(paluu[1]))
 
 
 # ---------------------------------------------------------------- kouluttaja
@@ -359,7 +377,49 @@ p{{margin:0}}
 
 # ---------------------------------------------------------------- osallistuja
 
-def rakenna_osallistuja():
+# Luentodiojen jako osallistujan sivun osiin (kanvaksen numerot, ks. puhujan muistiinpanojen kellonajat).
+OSIEN_DIAT = {1: range(1, 9), 2: range(9, 15), 3: range(15, 28), 4: range(28, 38)}
+OSIEN_NIMET = {0: 'Lämmittely', 1: 'Mitä agentit ovat?', 2: 'Anna tehtävä', 3: 'Anna tiedot ja rajat', 4: 'Oma agentti'}
+LAMMITTELY = MALLIT / 'lammittely'
+
+
+def osan_diat_linkki(osa, maara):
+    return ('<a class="osan-diat" href="../diat/osa-%d/"><b>Osan diat</b><span>%d diaa. Voit seurata niitä koulutuksen aikana '
+            'ja kerrata osan jälkikäteen.</span></a>' % (osa, maara))
+
+
+def lisaa_osa0(src, diamaarat):
+    """Lämmittely (osa 0) osallistujan sivulle: alkunäkymän rivi, oma näkymä, valitsimen linkki ja osien dialinkit."""
+    paiva = '<a class="o0" href="#alku"><span>Päivä</span></a>'
+    nolla = '<a class="o0" href="#osa-0"><span class="nro">0</span><span class="nimi"> Lämmittely</span></a>'
+    if src.count(paiva) < 4:
+        sys.exit('osallistuja: valitsimen Päivä-linkkiä ei löydy')
+    valitsin = re.search(r'<nav class="valitsin".*?</nav>', src, re.S).group(0)
+    src = src.replace(paiva, paiva + nolla)
+    oma = re.sub(r' aria-current="page"', '', valitsin).replace(paiva, paiva + nolla.replace('href="#osa-0"', 'href="#osa-0" aria-current="page"'))
+    vanha_rivi = '<li class="tauko">Aloitus 8.30–9.00: työkalut auki ja lyhyt lämmittely</li>'
+    uusi_rivi = ('<li class="o0"><a class="rivi" href="#osa-0"><span class="nro">0</span><span class="mita"><b>Lämmittely</b>'
+                 '<span>Työkalut auki, kouluttajat sekä päivän sisältö ja aikataulu.</span></span><span class="kello">8.30–9.00</span></a></li>')
+    if vanha_rivi not in src:
+        sys.exit('osallistuja: alkunäkymän aloitusriviä ei löydy')
+    src = src.replace(vanha_rivi, uusi_rivi)
+    artikkeli = lue(MALLIT / 'osallistuja-osa0.html').strip()
+    artikkeli = artikkeli.replace('{{VALITSIN}}', oma).replace('{{DIAT}}', osan_diat_linkki(0, diamaarat[0]))
+    osa1 = '<article class="sivu o1 nakyma" id="osa-1"'
+    if osa1 not in src:
+        sys.exit('osallistuja: osan 1 näkymää ei löydy')
+    src = src.replace(osa1, artikkeli + '\n' + osa1, 1)
+    for osa in (1, 2, 3, 4):
+        i = src.find('id="osa-%d"' % osa)
+        j = src.find('<div class="sisus">', i)
+        if i < 0 or j < 0:
+            sys.exit('osallistuja: osan %d sisusta ei löydy' % osa)
+        j += len('<div class="sisus">')
+        src = src[:j] + osan_diat_linkki(osa, diamaarat[osa]) + src[j:]
+    return src
+
+
+def rakenna_osallistuja(diamaarat):
     kohde = ROOT / 'osallistuja'
     tyhjenna(kohde)
     src = lue(LAHDE / 'osallistuja' / 'index.html')
@@ -378,6 +438,7 @@ def rakenna_osallistuja():
     if paa < 0:
         sys.exit('osallistuja/index.html: </style> puuttuu')
     src = src[:paa + len('</style>')] + brandi + src[paa + len('</style>'):]
+    src = lisaa_osa0(src, diamaarat)
     for huono in ('/_blob', 'support.js', 'x-dc'):
         if huono in src:
             sys.exit('osallistuja/index.html: jäännös ' + huono)
@@ -506,8 +567,27 @@ def main():
     n3, m3 = rakenna_diat(
         canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
         ROOT / 'diat' / 'kouluttaja', 'Kouluttajan diat · Kehotteesta automaatioon', 'Kouluttajan diat')
+    # Osallistujan sivun osakohtaiset sarjat: Lämmittely (osa 0) omista dioistaan, osat 1-4 luentodioista ilman muistiinpanoja.
+    kaikki = set()
+    for r in OSIEN_DIAT.values():
+        if kaikki & set(r):
+            sys.exit('Osien diat menevät päällekkäin')
+        kaikki |= set(r)
+    if kaikki != set(range(1, n2 + 1)):
+        sys.exit('Osien diat eivät kata luentodioja 1-%d' % n2)
+    diamaarat = {}
+    diamaarat[0], _ = rakenna_diat(
+        canvas, sorted(LAMMITTELY.glob('lammittely-*.dc.html')), None, None, None,
+        ROOT / 'diat' / 'osa-0', 'Osa 0: Lämmittely · Kehotteesta automaatioon', 'Osa 0: Lämmittely',
+        muistiinpanot=False, paluu=('../../osallistuja/#osa-0', 'Takaisin osaan 0'))
+    for osa, r in OSIEN_DIAT.items():
+        diamaarat[osa], _ = rakenna_diat(
+            canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
+            ROOT / 'diat' / ('osa-%d' % osa), 'Osa %d: %s · Kehotteesta automaatioon' % (osa, OSIEN_NIMET[osa]),
+            'Osa %d: %s' % (osa, OSIEN_NIMET[osa]), muistiinpanot=False, valinta=set(r),
+            paluu=('../../osallistuja/#osa-%d' % osa, 'Takaisin osaan %d' % osa))
     k = rakenna_kouluttaja()
-    o = rakenna_osallistuja()
+    o = rakenna_osallistuja(diamaarat)
     v = rakenna_video()
     rakenna_esittely()
     rakenna_etusivu()
@@ -517,6 +597,7 @@ def main():
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
     print('Luennoijan diat osallistujille: %d (muistiinpano %d)' % (n2, m2))
     print('Luennoijan diat kouluttajille: %d (muistiinpano %d)' % (n3, m3))
+    print('Osien diat: ' + ', '.join('osa %d: %d' % kv for kv in sorted(diamaarat.items())))
     print('Kouluttajan sivut: %d' % k)
     print('Osallistujan liitteet: %d' % o)
     print('Videot: %d' % v)
