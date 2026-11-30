@@ -1,21 +1,21 @@
 # Osa 1: Mitä agentit ovat? (kouluttajan ohje)
 
 Aika: 9.00–9.30
-Vetäjä: ehdotus: Kari kertoo määritelmän, pitää purun ja ohjaa oman kokeilun. Matti näyttää demon, ja Kari päättää hyväksyntäkohdassa.
+Vetäjä: ehdotus: Kari esittelee määritelmän, ohjaa osallistujien kokeilun ja vetää purun. Matti näyttää demon, ja Kari päättää hyväksyntäkohdassa.
 Osallistujan sivu: osa 1
 
 ## Tavoite
 
-Osallistuja tietää, mitä agentti tarkoittaa. Hän on nähnyt agentin tekevän tehtävän alusta loppuun. Omassa kokeilussaan hän on nähnyt, että tekoäly arvaa, kun sillä ei ole lähdettä. Lisäksi hän on kirjoittanut paperille tehtävän, jonka antaisi agentille. Osa vastaa koko määritelmään.
+Osallistuja tietää, mikä agentti on. Hän on nähnyt agentin tekevän tehtävän alusta loppuun. Omassa kokeilussaan hän on nähnyt, että tekoäly arvaa, kun sillä ei ole lähdettä. Lisäksi hän on kirjoittanut paperille tehtävän, jonka antaisi agentille. Osa käsittelee koko määritelmää.
 
 ## Aikataulu
 
 | Aika | Mitä tapahtuu | Kuka |
 |---|---|---|
-| 8.30–9.00 | Aloitus: työkalut auki ja lyhyt lämmittely | Matti ja Kari |
+| 8.30–9.00 | Lämmittely: työkalujen avaaminen ja lyhyt harjoitus | Matti ja Kari |
 | 9.00–9.05 | Määritelmä ja Soljuma Oy | Kari |
 | 9.05–9.17 | Demo, osallistujat tekevät tehtävää 1 | Matti, Kari päättää hyväksyntäkohdassa |
-| 9.17–9.20 | Demon purku, mistä agentti tehdään, ja päivän osat | Kari |
+| 9.17–9.20 | Demon purku, agentin osat ja päivän ohjelma | Kari |
 | 9.20–9.25 | Tehtävä 2 | Kari ohjaa, Matti kiertää auttamassa |
 | 9.25–9.27 | Hintakysymyksen purku | Kari |
 | 9.27–9.30 | Tehtävä 3 | Kari ohjaa, Matti kiertää auttamassa |
@@ -23,8 +23,8 @@ Osallistuja tietää, mitä agentti tarkoittaa. Hän on nähnyt agentin tekevän
 ## Ennen osaa
 
 - Ennakkoviesti (`ennakkoviesti.md`) on lähetetty noin viikkoa ennen. Siinä on kolme ennakkotehtävää, koulutuksen sivun osoite ja pyyntö vastata, jos tunnus, sivu tai taulukkolaskenta ei toimi. Ennakkotehtäviä ei ole päivän sivulla.
-- Katso aamulla vastanneiden lista, jotta Matti tietää, keitä hän auttaa ensin. Aineiston varakanava (muistitikut tai lyhyt linkki heijastimella) on valmiina.
-- Matti katsoo ennakkokyselystä ja ennakkoviestin vastauksista, ketkä ovat käyttäneet tekoälyä vasta vähän. Hän ohjaa heidät istumaan kokeneemman viereen ja lähelle kiertävää kouluttajaa. Nimiä ei kirjata aineistoon.
+- Katso aamulla vastaukset ja kerro Matille, ketkä tarvitsevat apua ensin. Aineiston varakanava (muistitikut tai lyhyt linkki heijastimella) on valmiina.
+- Matti katsoo ennakkokyselystä ja ennakkoviestin vastauksista, ketkä ovat käyttäneet tekoälyä vasta vähän. Hän ohjaa heidät istumaan kokeneemman osallistujan viereen ja lähelle kiertävää kouluttajaa. Nimiä ei kirjata aineistoon.
 - Heijastimella ovat määritelmä, neljän osan kuva ja hinnasto.md.
 - Demokone on valmiina tiedoston `demon-valmistelu.md` mukaan, ja tallenne on auki omassa ikkunassaan.
 - Varalla on kaksi kuvakaappausta, joissa samaan hintakysymykseen on tullut erilainen vastaus.
@@ -41,8 +41,8 @@ Näytä määritelmä ja kerro, että Soljuma Oy on keksitty koulutusyritys, jon
 
 ### Tehtävien aikana
 
-- Tehtävä 1: paperilla on kolme otsikkoa, ja niiden alle on tullut merkintöjä viimeistään hyväksyntäkohdassa.
-- Tehtävä 2: hinta tai "ei hintaa" on paperilla ennen kuin hinnasto avataan. Kun suurin osa on saanut vastauksen, pyydä avaamaan hinnasto.md. Kun hinnasto avataan, näytä, että demon 1 380 € on puolipäivän hinta ja kysymys koski koulutuspäivää.
+- Tehtävä 1: paperilla on kolme otsikkoa. Varmista hyväksyntäkohdassa, että niiden alla on merkintöjä.
+- Tehtävä 2: osallistujat kirjaavat hinnan tai merkinnän "ei hintaa" ennen hinnaston avaamista. Kun suurin osa on saanut vastauksen, pyydä avaamaan hinnasto.md. Näytä, että demon 1 380 € on puolipäivän hinta. Kysymys koski kokonaista koulutuspäivää.
 - Tehtävä 3: paperilla on yksi virke ilman nimiä.
 
 ### Purku
@@ -51,9 +51,9 @@ Demon jälkeen:
 
 1. "Mikä tehtävä agentille annettiin?" Haetaan: tavoite, ei vaiheita.
 2. "Mitä agentti teki itse?" Haetaan: avasi viestin, haki hinnaston, kirjoitti luonnoksen.
-3. "Missä ihminen päätti?" Haetaan hyväksyntäkohta. Lisää: "Agentille annetaan tehtävä, mutta ei avaimia kaikkeen."
+3. "Missä ihminen päätti?" Odotettu vastaus: hyväksyntäkohdassa. Lisää: "Agentille annetaan tehtävä, mutta ei avaimia kaikkeen."
 
-Kerro sitten, mistä agentti tehdään. Sama asia kerrotaan videossa Mitä agentit ovat? Jos video on lähetetty osallistujille ennakkoon, käytä samoja käsitteitä kuin siinä:
+Kerro sitten, mistä agentti koostuu. Sama asia kerrotaan videossa Mitä agentit ovat? Jos video on lähetetty osallistujille ennakkoon, käytä samoja käsitteitä kuin siinä:
 
 "Kielimalli on vain agentin aivot. Agentiksi se muuttuu vasta, kun sille annetaan etukäteen muitakin asioita. Tärkeimmät niistä ovat ohjeet, tiedot, työkalut ja rajat."
 "Demon agentilla oli työkalu, jolla se avasi itse tiedostot koneelta. Teidän agenttinne lukee vain projektiin tallennetut tiedostot, ja sille annetaan tänään ohjeet, tiedot ja rajat."
@@ -72,7 +72,7 @@ Videon sanat ja päivän sanat vastaavat toisiaan näin:
 | Työkalut | Demon agentti käyttää tietokonetta. Projektin agentti lukee vain projektiin tallennetut tiedostot. |
 | Agentti päättää itse | Agentti valitsee jokaisessa vaiheessa, mitä tietoa se tarvitsee. Hyväksyntäkohdassa päättää ihminen. |
 
-Pyydä tehtävän 2 lopussa kädennostoja: kuka sai hinnan, kuka sai vastauksen, ettei hintaa löydy, ja kuka sai muiden yritysten hintoja. Kolme osallistujaa sanoo lukunsa ennen kuin näytät hinnaston. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: "Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3."
+Pyydä tehtävän 2 lopussa nostamaan käsi: kuka sai hinnan, kenelle tekoäly sanoi, ettei hintaa löydy, ja kuka sai muiden yritysten hintoja? Kolme osallistujaa sanoo lukunsa ennen kuin näytät hinnaston. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: "Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3."
 
 ## Demo
 
@@ -80,9 +80,9 @@ Koko kohta on ehdotus, myös ääneen sanottavat virkkeet.
 
 ### Ehdotus demon tehtäväksi
 
-Demo on aiemman kouluttajan demon pienempi versio: sama Soljuman aineisto, määritys ja tavoiteteksti. Ohjeet demokansioon ja agentin tavoite ovat tiedostossa `demon-valmistelu.md`. Kansiossa `saapuneet` on vain asiakasviesti 2. Asiakasviestiä 1 ei käsitellä demossa, koska sen puuttuvat tiedot ovat vastaus osan 2 tehtävään 1 (Matin päätös 15.11.2026). Agentti avaa viestin ja hinnaston ja näyttää yhteenvedon ja luonnoksen. Ennen kuin se tallentaa mitään, se pysähtyy pyytämään hyväksynnän. Tarkista harjoituskerralla, näkyykö ruudulla, kun agentti avaa tiedostoja. Jos ei näy, demoon valitaan toinen tehtävä.
+Demo on aiemman kouluttajan demon lyhyempi versio: sama Soljuman aineisto, määritys ja tavoiteteksti. Demokansion ohjeet ja agentin tavoite ovat tiedostossa `demon-valmistelu.md`. Kansiossa `saapuneet` on vain asiakasviesti 2. Asiakasviestiä 1 ei käsitellä demossa, koska sen puuttuvat tiedot ovat vastaus osan 2 tehtävään 1 (Matin päätös 15.11.2026). Agentti avaa viestin ja hinnaston ja näyttää yhteenvedon ja luonnoksen. Ennen kuin se tallentaa mitään, se pysähtyy pyytämään hyväksynnän. Tarkista harjoitellessa, näkyykö tiedostojen avaaminen ruudulla. Jos ei, valitse demoon toinen tehtävä.
 
-Odotettu tulos: luokka on tarjouspyyntö, eikä viestistä puutu tietoja. Luonnos kertaa tiedot (12 osallistujaa, viikko 12, puolipäivä asiakkaan toimistolla). Luonnoksessa on hinta 1 380 € ilman arvonlisäveroa ja lähteenä hinnasto. Jos agentti lisää arvonlisäveron, oikea luku on 1 731,90 €. Luonnos kertoo, mitä hintaan sisältyy. Se kertoo myös, että koulutus varataan vähintään kolme viikkoa ennen toivottua päivää. Jos luonnos sanoo, että matkat sisältyvät hintaan, koska Lempäälä on Pirkanmaalla, päätelmä ei ole tietopohjasta. Se kelpaa, jos asia on mainittu kohdassa Tarkista ennen lähettämistä. Jos luonnos poikkeaa odotetusta, Kari pyytää korjausta hyväksyntäkohdassa. Demoa ei aloiteta alusta yleisön edessä.
+Odotettu tulos: luokka on tarjouspyyntö, eikä viestistä puutu tietoja. Luonnos kertaa tiedot (12 osallistujaa, viikko 12, puolipäivä asiakkaan toimistolla). Luonnoksessa on hinta 1 380 € ilman arvonlisäveroa ja lähteenä hinnasto. Jos agentti lisää arvonlisäveron, oikea luku on 1 731,90 €. Luonnos kertoo, mitä hintaan sisältyy. Se kertoo myös, että koulutus varataan vähintään kolme viikkoa ennen toivottua päivää. Jos luonnos sanoo, että matkat sisältyvät hintaan, koska Lempäälä on Pirkanmaalla, päätelmä ei perustu tietopohjaan. Se kelpaa, jos asia on mainittu kohdassa Tarkista ennen lähettämistä. Jos luonnos poikkeaa odotetusta, Kari pyytää korjausta hyväksyntäkohdassa. Demoa ei aloiteta alusta yleisön edessä.
 
 ### Mitä sanot (ehdotus)
 
@@ -96,12 +96,12 @@ Odotettu tulos: luokka on tarjouspyyntö, eikä viestistä puutu tietoja. Luonno
 - Saatavuudesta Suomessa ei ole tietoa. Kokeile demotilillä pari päivää ennen ja uudelleen aamulla 2.12.
 - Tehtävässä ei ole kirjautumista, rahaa eikä henkilötietoja. Soljuman nimet ovat keksittyjä.
 - Sulje muut sovellukset, välilehdet ja ilmoitukset ennen kuin näytät ruudun heijastimella. Windowsissa ChatGPT:n Computer Use liikuttaa osoitinta oikealla työpöydällä, joten heijastimella näkyy kaikki, mitä ruudulla on.
-- Älä säädä lupia niin, ettei agentti kysy mitään. Älä anna lupaa muuhun kuin demokansioon. Sähköposti- ja kalenteriyhteydet ovat pois päältä.
+- Älä säädä lupia niin, ettei agentti kysy mitään. Älä anna lupaa muuhun kuin demokansioon. Pidä sähköposti- ja kalenteriyhteydet pois päältä.
 
 ### Varatie
 
-- Harjoittele demo harjoituskopiolla vähintään kahdesti samoilla asetuksilla. Tee onnistuneesta kerrasta tallenne.
-- Jos suora demo ei käynnisty kahdessa minuutissa, vaihda tallenteeseen ja kerro siitä ääneen. Vikaa ei etsitä yleisön edessä.
+- Kokeile demoa harjoituskopiolla vähintään kahdesti samoilla asetuksilla. Tee onnistuneesta kerrasta tallenne.
+- Jos suora demo ei käynnisty kahdessa minuutissa, vaihda tallenteeseen ja kerro siitä ääneen. Älä etsi vikaa yleisön edessä.
 - Jos agentti ei pysähdy, kerro, että juuri siksi hyväksyntäkohta kirjoitetaan määritykseen ja testataan joka kerta.
 - Tehtävä 1 onnistuu myös tallenteen kanssa.
 
@@ -117,7 +117,7 @@ Työkalu ja vetäjä ovat vielä päättämättä, ja koko tehtävä on yhä ehd
 
 ## Yleisimmät jumit
 
-1. Tunnus ei toimi. Matti auttaa. Jos asia ei ratkea kymmenessä minuutissa, osallistuja tekee tehtävät parin kanssa, ja tunnus korjataan tauolla klo 10.15.
+1. Tunnus ei toimi. Matti auttaa. Jos ongelma ei ratkea kymmenessä minuutissa, osallistuja tekee tehtävät parin kanssa. Tunnus korjataan tauolla klo 10.15.
 2. Koulutuksen sivu ei aukea. Osallistuja saa aineiston varakanavasta ja katsoo siihen asti hinnaston heijastimelta.
 3. Osallistuja uskoo väärään lukuun. Kun kolme osallistujaa sanoo lukunsa ääneen ja luvut eroavat, kukaan ei voi olla varma omastaan.
 4. Osallistuja ei keksi työtehtävää, tai tehtävässä on terveys- tai henkilöstötietoja. Kysy, minkä viestin hän kirjoittaa joka viikko lähes samanlaisena. Jos tehtävä on arkaluonteinen, aiheeksi otetaan sen pohja tai yleinen ohje.
@@ -125,11 +125,11 @@ Työkalu ja vetäjä ovat vielä päättämättä, ja koko tehtävä on yhä ehd
 
 ## Mitä on testattu
 
-- Hintakysymys: ChatGPT:n ilmaistunnuksella 13.11.2026 hintaa ei keksitty yhdessäkään viidestä vastauksesta. Vastaukset olivat silti erilaisia. Osa sanoi, ettei hintaa löydy, ja osa kertoi muiden yritysten tai markkinan hintatasoja. Siksi purkua ei rakenneta keksityn hinnan varaan. Claudessa, Geminissä ja Copilotissa kysymystä ei ole kokeiltu.
+- Hintakysymys: ChatGPT:n ilmaistunnuksella 13.11.2026 hintaa ei keksitty yhdessäkään viidestä vastauksesta. Vastaukset olivat silti erilaisia. Osa sanoi, ettei hintaa löydy, ja osa kertoi muiden yritysten hinnoista tai yleisestä hintatasosta. Siksi purkua ei rakenneta keksityn hinnan varaan. Claudessa, Geminissä ja Copilotissa kysymystä ei ole kokeiltu.
 - Demoa ei ole kokeiltu kummallakaan työkalulla. Harjoitus ja tallenne ovat tekemättä.
 
 ## Jos aika loppuu
 
-- Jos viestin käsittely venyy, loppu näytetään tallenteelta.
+- Jos viestin käsittely venyy, näytä demon loppu tallenteelta.
 - Jos verkko ei toimi, Kari tekee tehtävän 2 heijastimella puhelimen yhteydellä tai näyttää kuvakaappaukset. Osallistujat tarkistavat hinnan omasta tiedostostaan.
 - Tehtävä 3 tehdään joka tapauksessa, koska paperia tarvitaan osassa 4.

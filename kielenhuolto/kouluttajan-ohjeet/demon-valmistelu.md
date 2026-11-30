@@ -1,10 +1,10 @@
 # Demon valmistelu (osa 1)
 
-Tämä tiedosto kuuluu osan 1 kohtaan Demo. Demo on ehdotus, ja se on aiemman kouluttajan demon pienempi versio.
+Tämä tiedosto kuuluu osan 1 kohtaan Demo. Ehdotus on aiemman kouluttajan demon lyhyempi versio.
 
 ## Demokansio
 
-Valmista demokansiota ei toimiteta. Kokoa se koulutuksen sivun Tiedostot-kohdan tiedostoista näin:
+Kokoa demokansio itse koulutussivun Tiedostot-kohdan aineistosta:
 
 ```text
 soljuma-demo
@@ -19,7 +19,7 @@ soljuma-demo
   seuranta.csv
 ```
 
-- Kopioi kansioihin `saapuneet` ja `tietopohja` Soljuman tiedostot sellaisinaan. Kansioon `saapuneet` tulee vain asiakasviesti-2.txt. Asiakasviestiä 1 ei laiteta kansioon, koska sen puuttuvat tiedot ovat vastaus osan 2 tehtävään 1.
+- Kopioi kansioihin `saapuneet` ja `tietopohja` Soljuman tiedostot sellaisinaan. Kansioon `saapuneet` tulee vain asiakasviesti-2.txt. Jätä asiakasviesti 1 pois. Siitä puuttuvat tiedot ovat vastaus osan 2 tehtävään 1.
 - Tiedostoon `agentti-soljuma.md` tulee pohjan `agentti-soljuma.md` koodilohkon teksti. Näin heijastimella näkyy sama teksti, jonka osallistujat liittävät osan 3 loppupuolella projektin ohjeisiin.
 - Kansio `luonnokset` on tyhjä.
 - Tiedostossa `seuranta.csv` on vain otsikkorivi:
@@ -30,7 +30,7 @@ Asiakas;Organisaatio;Luokka;Puuttuvat tiedot;Tila
 
 - Älä laita kansioon tiedostoa `agentti-testit.md` äläkä muuta aineistoa. Agentti käyttää kaikkea, mitä kansiossa on.
 
-Tee kansiosta kaksi kopiota. Demokopio pysyy alkutilassa demoon asti. Harjoituskopiolla harjoittelet demon etukäteen. Harjoituskopion tulokset ovat varalla, jos suora demo ei onnistu.
+Tee kansiosta kaksi kopiota. Jätä toinen kopio ennalleen demoa varten. Harjoittele toisella ja pidä sen tulokset varalla, jos demo ei onnistu.
 
 ## Agentille annettava tavoite
 
@@ -48,6 +48,6 @@ Mittaa harjoituskerralla, kauanko agentin työ kestää. Jos viestin käsittely 
 
 ## Avoimet päätökset
 
-- Työkalu: ChatGPT Work vai Claude Cowork, ja selain vai tietokoneen käyttö.
+- Työkalu: ChatGPT Work vai Claude Cowork? Käyttääkö agentti selainta vai tietokonetta?
 - Vetäjä: kuka näyttää demon ja kuka päättää hyväksyntäkohdassa.
-- Tehtävä: kelpaako ehdotus vai tehdäänkö jokin muu Soljuman tehtävä. Jos ehdotukseen päädytään, demossa käsitellään asiakasviesti 2 (Matti 15.11.2026).
+- Tehtävä: käytetäänkö ehdotusta vai jotakin muuta Soljuman tehtävää? Jos ehdotukseen päädytään, demossa käsitellään asiakasviesti 2 (Matti 15.11.2026).
