@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="fi">
-<head><link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png"><link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<head><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png"><link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Kehotteesta automaatioon · tilaajaversio</title>
+<title>Kehotteesta automaatioon</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <style>
 :root{--tumma:#1A0530;--liila:#9D7DFF;--valiA:#24103F;--valiB:#33195A;--valk:#FFFFFF;--himmea:#CFC9DC}
@@ -25,7 +25,7 @@ p{margin:0}
 .tiedot span{background:var(--valiB);padding:8px 16px;font-size:15px;font-weight:600}
 .tiedot span.kirkas{background:var(--liila);color:var(--tumma)}
 .huom{background:var(--valiA);padding:18px 22px;font-size:16px;line-height:1.55;border-left:8px solid var(--liila)}
-.kortit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.kortit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .kortti{display:flex;flex-direction:column;gap:10px;padding:26px;background:var(--valiB);color:var(--valk);text-decoration:none;transition:background-color .2s cubic-bezier(.2,0,0,1),color .2s cubic-bezier(.2,0,0,1)}
 .kortti:nth-child(2),.kortti:nth-child(3){background:var(--valiA)}
 .kortti .nro{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--liila)}
@@ -45,40 +45,27 @@ footer{font-size:14px;color:var(--himmea)}
 <div class="sivu">
 <header class="ylapalkki"><img src="assets/logo-valkoinen.png" alt="Business College Pro" width="171" height="52"></header>
 <section class="alku">
-<p class="pieni">Tekoälykoulutus · tilaajaversio</p>
+<p class="pieni">Tekoälykoulutus</p>
 <h1>Kehotteesta<br>automaatioon</h1>
 <p class="ingressi">Päivän lopussa sinulla on testattu agentti omaa työtäsi varten.</p>
-<div class="tiedot"><span class="kirkas">2.12.2026 · klo 8.30–15</span><span>Kouluttajat Matti ja Kari</span><span>Esittely tilaajille 26.11.</span></div>
+<div class="tiedot"><span class="kirkas">2.12.2026 · klo 8.30–15</span><span>Kouluttajat Matti ja Kari</span></div>
 </section>
-<p class="huom">Tämä on tilaajaversio. Se sisältää kaiken koulutuksen materiaalin kouluttajan ohjeineen ja käsikirjoituksineen. Osallistujille jaetaan vain osallistujan sivusto.</p>
 <section aria-labelledby="osiot" class="lyhyt">
-<h2 id="osiot">Kuusi materiaalia</h2>
+<h2 id="osiot">Päivän materiaalit</h2>
 </section>
 <nav class="kortit" aria-label="Materiaalit">
-<a class="kortti" href="esittely/">
-<span class="nro">Esittely</span><h2>Koulutuskokonaisuuden esittely</h2>
-<p>Esittelyn kulku, tilaajadiat, video ja kaksi päivän harjoitustehtävää. Mukana ohje tehtävien testaamiseen ennen koulutuspäivää.</p>
-<span class="avaa">Avaa esittely</span></a>
+<a class="kortti" href="osallistuja/">
+<span class="nro">Harjoitukset</span><h2>Päivän harjoitukset</h2>
+<p>Koulutuspäivän neljä osaa ja niiden tehtävät ohjeineen. Samalta sivulta löydät lisäharjoitukset sekä pohjat ja Soljuma Oy:n aineiston ladattavina tiedostoina.</p>
+<span class="avaa">Avaa harjoitukset</span></a>
+<a class="kortti" href="diat/luennoija/">
+<span class="nro">Diat</span><h2>Diat</h2>
+<p>Kouluttajien diat koko päivältä. Voit seurata niitä koulutuksen aikana ja kerrata päivän sisällön jälkikäteen.</p>
+<span class="avaa">Avaa diat</span></a>
 <a class="kortti" href="video/mita-agentit-ovat/">
 <span class="nro">Video</span><h2>Mitä agentit ovat?</h2>
-<p>Noin viiden minuutin video ennen koulutuspäivää: mikä erottaa agentin tavallisesta keskustelusta tekoälyn kanssa, mistä osista agentti tehdään ja missä kohdassa ihminen päättää. Puhe on tehty puhesynteesillä.</p>
+<p>Noin viiden minuutin video siitä, mikä erottaa agentin tavallisesta keskustelusta tekoälyn kanssa. Katso se ennen koulutusta, niin pääset päivän aiheeseen nopeasti kiinni. Puhe on tehty puhesynteesillä.</p>
 <span class="avaa">Katso video</span></a>
-<a class="kortti" href="diat/esittajat/">
-<span class="nro">Diat</span><h2>Esittäjien diat</h2>
-<p>21 diaa koulutuksen esittelyyn: lähtökohta, aikataulu, demo, neljä osaa, työkalut ja kouluttajat. Animoidut diat etenevät painalluksella, ja jokaisella dialla on puhujan muistiinpano.</p>
-<span class="avaa">Avaa diat</span></a>
-<a class="kortti" href="diat/luennoija/">
-<span class="nro">Diat</span><h2>Luennoijan diat</h2>
-<p>37 diaa luennoijan käyttöön. Jokaisella dialla on puhujan muistiinpano: aika, vetäjä ja se, mitä sanotaan ja tehdään.</p>
-<span class="avaa">Avaa diat</span></a>
-<a class="kortti" href="kouluttaja/">
-<span class="nro">Kouluttajat</span><h2>Kouluttajan materiaali</h2>
-<p>Kouluttajan ohjeet, diojen käsikirjoitukset, lisäharjoitukset sekä pohjat ja aineisto.</p>
-<span class="avaa">Avaa materiaali</span></a>
-<a class="kortti" href="osallistuja/">
-<span class="nro">Osallistujat</span><h2>Osallistujan sivusto</h2>
-<p>Sivusto, jota osallistuja käyttää päivän aikana: neljä osaa, tehtävät, lisäharjoitukset sekä pohjat ja aineisto ladattavina tiedostoina.</p>
-<span class="avaa">Avaa sivusto</span></a>
 </nav>
 <footer>Koulutuksen harjoitusyritys Soljuma Oy ja sen henkilöt ovat keksittyjä.</footer>
 </div>

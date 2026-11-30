@@ -339,7 +339,11 @@ def rakenna_osallistuja():
     tyhjenna(kohde)
     src = lue(LAHDE / 'osallistuja' / 'index.html')
     # Ainoat muutokset: robots-meta ja Pages-korvike lataus-rajapinnalle (ks. assets/pages-shim.js).
-    lisays = ROBOTS + '<script src="assets/pages-shim.js"></script><script src="assets/etusivu-linkki.js" defer></script>'
+    # Etusivu-linkki vie osallistujien etusivulle (tilaajan esittely ja kouluttajan materiaali eivät ole siellä linkitettyinä).
+    lisays = (ROBOTS + '<script src="assets/pages-shim.js"></script><script src="assets/etusivu-linkki.js" defer></script>'
+              '<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">'
+              '<link rel="icon" href="assets/favicon.ico" sizes="any">'
+              '<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">')
     if '<head>' not in src:
         sys.exit('osallistuja/index.html: <head> puuttuu')
     src = src.replace('<head>', '<head>' + lisays, 1)
@@ -356,6 +360,8 @@ def rakenna_osallistuja():
     shutil.copytree(LAHDE / 'osallistuja' / 'tiedostot', kohde / 'tiedostot')
     tuo(MALLIT / 'pages-shim.js', kohde / 'assets' / 'pages-shim.js')
     tuo(MALLIT / 'etusivu-linkki.js', kohde / 'assets' / 'etusivu-linkki.js')
+    for f in ('favicon.png', 'favicon.ico', 'apple-touch-icon.png'):
+        tuo(LAHDE / 'assets' / f, kohde / 'assets' / f)
     tuo(LAHDE / 'assets' / 'logo-valkoinen.png', kohde / 'assets' / 'logo-valkoinen.png')
     return len(list((kohde / 'tiedostot').iterdir()))
 
@@ -424,7 +430,7 @@ def lisaa_faviconit():
         if 'rel="icon"' in t or '<head>' not in t:
             continue
         ylos = '../' * (len(osat) - 1)
-        linkit = ('<link rel="icon" type="image/png" sizes="64x64" href="%sassets/favicon.png">'
+        linkit = ('<link rel="icon" type="image/png" sizes="192x192" href="%sassets/favicon.png">'
                   '<link rel="icon" href="%sassets/favicon.ico" sizes="any">'
                   '<link rel="apple-touch-icon" href="%sassets/apple-touch-icon.png">') % (ylos, ylos, ylos)
         kirjoita(sivu, t.replace('<head>', '<head>' + linkit, 1))
@@ -440,7 +446,7 @@ def main():
         ROOT / 'diat' / 'esittajat', 'Esittäjien diat · Kehotteesta automaatioon', 'Esittäjien diat')
     n2, m2 = rakenna_diat(
         canvas, 'luentodiat', 'luento', lambda k: k.startswith('luento-'), 'luento-puhe-%02d',
-        ROOT / 'diat' / 'luennoija', 'Luennoijan diat · Kehotteesta automaatioon', 'Luennoijan diat')
+        ROOT / 'diat' / 'luennoija', 'Diat · Kehotteesta automaatioon', 'Diat')
     k = rakenna_kouluttaja()
     o = rakenna_osallistuja()
     v = rakenna_video()
