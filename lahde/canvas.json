@@ -315,7 +315,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "3. Miksi teet nämä tehtävät?",
+   "title": "3. Mitä agentti tekee ja mitä ihminen päättää?",
    "page": "luentodiat"
   },
   "luento-04.dc.html": {
@@ -363,7 +363,7 @@
    "y": 0,
    "w": 1920,
    "h": 1080,
-   "title": "9. Tehtävä 3: Kirjoita tehtävä agentille",
+   "title": "9. Tehtävä 3: Valitse tehtävä omalle agentillesi",
    "page": "luentodiat"
   },
   "luento-10.dc.html": {
@@ -395,7 +395,7 @@
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "13. Miksi teet nämä tehtävät?",
+   "title": "13. Miten sama ohje auttaa eri viesteissä?",
    "page": "luentodiat"
   },
   "luento-14.dc.html": {
@@ -411,7 +411,7 @@
    "y": 2680,
    "w": 1920,
    "h": 1080,
-   "title": "15. Tehtävä 2: Muokkaa ohjetta ja kokeile toisella viestillä",
+   "title": "15. Tehtävä 2: Muokkaa ohjetta ja testaa sitä toisella viestillä",
    "page": "luentodiat"
   },
   "luento-16.dc.html": {
@@ -435,7 +435,7 @@
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "18. Miksi teet nämä tehtävät?",
+   "title": "18. Miten tarkistat tekoälyn tuloksen?",
    "page": "luentodiat"
   },
   "luento-19.dc.html": {
@@ -443,7 +443,7 @@
    "y": 5360,
    "w": 1920,
    "h": 1080,
-   "title": "19. Tehtävä 1: Luo projekti ja tallenna siihen ohje",
+   "title": "19. Tehtävä 1: Luo projekti ja lisää ohje",
    "page": "luentodiat"
   },
   "luento-20.dc.html": {
@@ -499,7 +499,7 @@
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "26. Miksi teet nämä tehtävät?",
+   "title": "26. Miten varmistat, että agentti noudattaa rajoja?",
    "page": "luentodiat"
   },
   "luento-27.dc.html": {
@@ -515,7 +515,7 @@
    "y": 8040,
    "w": 1920,
    "h": 1080,
-   "title": "28. Tehtävä 2: Testaa agentti kolmella viestillä ja korjaa",
+   "title": "28. Tehtävä 2: Testaa kolmella viestillä ja korjaa ohjetta",
    "page": "luentodiat"
   },
   "luento-29.dc.html": {
@@ -555,7 +555,7 @@
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "33. Miksi teet nämä tehtävät?",
+   "title": "33. Miten testaat agentin omaan työhösi?",
    "page": "luentodiat"
   },
   "luento-34.dc.html": {
@@ -571,7 +571,7 @@
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "35. Tehtävä 2: Rakenna agentti pohjasta",
+   "title": "35. Tehtävä 2: Rakenna agentti omalle tehtävällesi",
    "page": "luentodiat"
   },
   "luento-36.dc.html": {
@@ -587,7 +587,7 @@
    "y": 10720,
    "w": 1920,
    "h": 1080,
-   "title": "37. Tehtävä 3: Testaa parin kanssa ja korjaa yksi asia",
+   "title": "37. Tehtävä 3: Testaa ja paranna agenttiasi",
    "page": "luentodiat"
   },
   "luento-38.dc.html": {
