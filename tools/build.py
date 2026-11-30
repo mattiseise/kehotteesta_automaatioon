@@ -209,7 +209,8 @@ OSAT_META = {
     0: ('Lämmittely', '8.30–9.00', '#5F596C'),
     1: ('Mitä agentit ovat?', '9.00–9.30', '#6B4FD8'),
     2: ('Anna tehtävä', '9.30–10.15', '#96650A'),
-    3: ('Anna tiedot ja rajat', '10.25–11.30 ja 12.15–13.15', '#0F766E'),
+    '3a': ('Anna tiedot', '10.25–11.30', '#0F766E'),
+    '3b': ('Anna rajat ja testaa', '12.15–13.15', '#0F766E'),
     4: ('Oma agentti', '13.30–15.00', '#B4235A'),
 }
 
@@ -249,7 +250,7 @@ def kirjoita_sarja(canvas, kohde, otsikko, kuvaus, diat, paluu=('../../index.htm
         tuo(MALLIT / f, kohde / 'assets' / f)
     tuo(LAHDE / 'assets' / 'logo-valkoinen.png', kohde / 'assets' / 'logo-valkoinen.png')
     tuo(LAHDE / 'assets' / 'logo-tumma.png', kohde / 'assets' / 'logo-tumma.png')
-    osat = sorted({d['osa'] for d in ulos})
+    osat = list(dict.fromkeys(d['osa'] for d in ulos))   # päivän järjestyksessä (osa 3 kahtena puoliskona)
     meta = [{'nro': o, 'nimi': OSAT_META[o][0], 'aika': OSAT_META[o][1], 'vari': OSAT_META[o][2]} for o in osat]
     data = json.dumps({'title': otsikko, 'slides': ulos, 'osat': meta}, ensure_ascii=False).replace('</', '<\\/')
     kirjoita(kohde / 'index.html', katselin(otsikko, kuvaus, data, paluu))
@@ -429,7 +430,14 @@ p{{margin:0}}
 # ---------------------------------------------------------------- osallistuja
 
 # Luentodiojen jako osallistujan sivun osiin (kanvaksen numerot, ks. puhujan muistiinpanojen kellonajat).
-OSIEN_DIAT = {1: range(1, 10), 2: range(10, 17), 3: range(17, 32), 4: range(32, 43)}
+OSIEN_DIAT = {1: range(1, 10), 2: range(10, 17), '3a': range(17, 25), '3b': range(25, 32), 4: range(32, 43)}
+# Päivän osat diasarjoissa ja osallistujan sivulla. Osa 3 on kahtena puoliskona, koska lounas jakaa sen.
+OSA_JARJESTYS = [0, 1, 2, '3a', '3b', 4]
+OSA_PUOLISKO = {'3a': 'Osa 3, alkupuoli', '3b': 'Osa 3, loppupuoli'}
+
+
+def osan_otsikko(osa):
+    return '%s: %s' % (OSA_PUOLISKO.get(osa, 'Osa %s' % osa), OSAT_META[osa][0])
 LAMMITTELY = MALLIT / 'lammittely'
 KUVAT = MALLIT / 'kuvat'
 KOULUTTAJAT = {'matti': 'Matti', 'kari': 'Kari'}
@@ -453,8 +461,9 @@ def kouluttajakuvat(teksti, polku, koko, kohde_assets):
 
 
 def osan_diat_linkki(osa, maara):
-    return ('<a class="osan-diat" href="../diat/osa-%d/"><b>Osan diat</b><span>%d diaa. Voit seurata niitä koulutuksen aikana '
-            'ja kerrata osan jälkikäteen.</span></a>' % (osa, maara))
+    nimi = {'3a': 'Alkupuolen diat', '3b': 'Loppupuolen diat'}.get(osa, 'Osan diat')
+    return ('<a class="osan-diat" href="../diat/osa-%s/"><b>%s</b><span>%d diaa. Voit seurata niitä koulutuksen aikana '
+            'ja kerrata osan jälkikäteen.</span></a>' % (osa, nimi, maara))
 
 
 def lisaa_osa0(src, diamaarat):
@@ -478,11 +487,11 @@ def lisaa_osa0(src, diamaarat):
     if osa1 not in src:
         sys.exit('osallistuja: osan 1 näkymää ei löydy')
     src = src.replace(osa1, artikkeli + '\n' + osa1, 1)
-    for osa in (1, 2, 3, 4):
-        i = src.find('id="osa-%d"' % osa)
+    for osa in (1, 2, '3a', '3b', 4):
+        i = src.find('id="osa-%s"' % osa)
         j = src.find('<div class="sisus">', i)
         if i < 0 or j < 0:
-            sys.exit('osallistuja: osan %d sisusta ei löydy' % osa)
+            sys.exit('osallistuja: osan %s sisusta ei löydy' % osa)
         j += len('<div class="sisus">')
         src = src[:j] + osan_diat_linkki(osa, diamaarat[osa]) + src[j:]
     return src
@@ -640,18 +649,19 @@ def main():
     if kaikki != set(range(1, luento_n + 1)):
         sys.exit('Osien diat eivät kata luentodioja 1-%d' % luento_n)
     n2, m2 = kirjoita_sarja(canvas, ROOT / 'diat' / 'luennoija', 'Diat · Kehotteesta automaatioon', 'Diat',
-                            paivan_diat(canvas, range(5), False))
+                            paivan_diat(canvas, OSA_JARJESTYS, False))
     # Kouluttajan versio samoista dioista puhujan muistiinpanoineen (linkki vain kouluttajan pikalinkeistä).
     n3, m3 = kirjoita_sarja(canvas, ROOT / 'diat' / 'kouluttaja', 'Kouluttajan diat · Kehotteesta automaatioon',
-                            'Kouluttajan diat', paivan_diat(canvas, range(5), True))
+                            'Kouluttajan diat', paivan_diat(canvas, OSA_JARJESTYS, True))
     # Osallistujan sivun osakohtaiset sarjat (ilman muistiinpanoja).
     diamaarat = {}
-    for osa in range(5):
-        nimi = OSAT_META[osa][0]
+    if (ROOT / 'diat' / 'osa-3').exists():
+        shutil.rmtree(ROOT / 'diat' / 'osa-3')   # osa 3 on nyt kahtena sarjana (osa-3a, osa-3b)
+    for osa in OSA_JARJESTYS:
         diamaarat[osa], _ = kirjoita_sarja(
-            canvas, ROOT / 'diat' / ('osa-%d' % osa), 'Osa %d: %s · Kehotteesta automaatioon' % (osa, nimi),
-            'Osa %d: %s' % (osa, nimi), paivan_diat(canvas, [osa], False),
-            paluu=('../../osallistuja/#osa-%d' % osa, 'Takaisin osaan %d' % osa))
+            canvas, ROOT / 'diat' / ('osa-%s' % osa), '%s · Kehotteesta automaatioon' % osan_otsikko(osa),
+            osan_otsikko(osa), paivan_diat(canvas, [osa], False),
+            paluu=('../../osallistuja/#osa-%s' % osa, 'Takaisin osaan %s' % str(osa)[0]))
     k = rakenna_kouluttaja()
     o = rakenna_osallistuja(diamaarat)
     v = rakenna_video()
@@ -663,7 +673,7 @@ def main():
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
     print('Luennoijan diat osallistujille: %d (muistiinpano %d)' % (n2, m2))
     print('Luennoijan diat kouluttajille: %d (muistiinpano %d)' % (n3, m3))
-    print('Osien diat: ' + ', '.join('osa %d: %d' % kv for kv in sorted(diamaarat.items())))
+    print('Osien diat: ' + ', '.join('osa %s: %d' % (o, diamaarat[o]) for o in OSA_JARJESTYS))
     print('Kouluttajan sivut: %d' % k)
     print('Osallistujan liitteet: %d' % o)
     print('Videot: %d' % v)
