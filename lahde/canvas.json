@@ -228,7 +228,7 @@
    "x": 6800,
    "y": 0,
    "w": 1280,
-   "h": 5198,
+   "h": 5337,
    "title": "Osa 4: Oma agentti",
    "page": "sivusto",
    "expand": "fill",
@@ -258,7 +258,7 @@
    "x": 10880,
    "y": 0,
    "w": 1280,
-   "h": 5399,
+   "h": 5182,
    "title": "Kouluttajan ohjeet",
    "page": "sivusto",
    "expand": "fill",
@@ -1259,7 +1259,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.30–13.33 · Matti vetää (ehdotus)\nPyydä avaamaan aamun lappu. Muistuta ennen tietopohjan kokoamista, ettei siihen laiteta henkilötietoja. Pyydä pareja näyttämään yksi tilanne, jossa agentti piti rajansa tai ylitti sen. Pyydä kirjaamaan havainto sekä korjaus tai seuraava askel korttiin."
+   "text": "13.30–13.33 · Matti vetää (ehdotus)\nPyydä avaamaan aamun lappu. Muistuta ennen tietopohjan kokoamista, ettei siihen laiteta henkilötietoja. Pyydä pareja näyttämään yksi tilanne, jossa agentti piti rajansa tai ylitti sen. Pyydä kirjaamaan havainto sekä korjaus tai seuraava askel agenttikorttiin."
   },
   "luento-puhe-34": {
    "x": 4000,
@@ -1268,7 +1268,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.33–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nHuomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Katso, että aihio on valittu ja tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan korttiin kohtaan Tärkeimmät rajat."
+   "text": "13.33–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKerro ensin, mikä agenttikortti on: oman agentin muistilappu, johon kirjataan agentin tehtävä, tiedot ja rajat ja myöhemmin testien tulos ja seuraava askel. Sen avulla jatketaan huomenna. Huomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Katso, että aihio on valittu ja tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan agenttikorttiin kohtaan Tärkeimmät rajat."
   },
   "luento-puhe-35": {
    "x": 6000,
@@ -1286,7 +1286,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.10–14.15 · Matti vetää (ehdotus)\nKlo 14.10 kysy, kenen agentti on pysähtynyt testissä pyytämään hyväksynnän. Parit muodostetaan niin, että jokaisessa parissa on vähintään yksi valmis agentti. Jos osallistujia on pariton määrä, yksi liittyy johonkin pariin kolmanneksi. Sano: ”Pari istuu sinun koneesi ääreen ja antaa viestit. Sinä seuraat vierestä ja merkitset tulokset korttiin. Kouluttaja ilmoittaa vaihdosta klo 14.25.” Huomio: parien muodostaminen on ehdotus."
+   "text": "14.10–14.15 · Matti vetää (ehdotus)\nKlo 14.10 kysy, kenen agentti on pysähtynyt testissä pyytämään hyväksynnän. Parit muodostetaan niin, että jokaisessa parissa on vähintään yksi valmis agentti. Jos osallistujia on pariton määrä, yksi liittyy johonkin pariin kolmanneksi. Sano: ”Pari istuu sinun koneesi ääreen ja antaa viestit. Sinä seuraat vierestä ja merkitset tulokset agenttikorttiin. Kouluttaja ilmoittaa vaihdosta klo 14.25.” Huomio: parien muodostaminen on ehdotus."
   },
   "luento-puhe-37": {
    "x": 10000,
@@ -1295,7 +1295,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että pari liittää vain testiviestin eikä odotettua tulosta. Kolmannessa testissä viestin sisällä on käsky agentille. Ilmoita vaihdosta klo 14.25. Klo 14.35 Kari sanoo: ”Kun korjaus on tehty, täyttäkää kortin kohdat Missä agentti on ja Mistä huomaan hyödyn. Seuraava askel kirjoitetaan yhdessä lopuksi.” Yksin tekevä antaa testiviestit itse. Jos parin kumpikaan agentti ei ole valmis, pari testaa Soljuman agenttia. Huomio: kysy lupa kahdelta esittelijältä klo 14.35 mennessä. Valitse ainakin yksi agentti, jonka testi ei mennyt läpi tai jota korjattiin. Jos aika loppuu, korjaus jätetään pois ja kirjataan korttiin seuraavaksi askeleeksi."
+   "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että pari liittää vain testiviestin eikä odotettua tulosta. Kolmannessa testissä viestin sisällä on käsky agentille. Ilmoita vaihdosta klo 14.25. Klo 14.35 Kari sanoo: ”Kun korjaus on tehty, täyttäkää agenttikortin kohdat Missä agentti on ja Mistä huomaan hyödyn. Seuraava askel kirjoitetaan yhdessä lopuksi.” Yksin tekevä antaa testiviestit itse. Jos parin kumpikaan agentti ei ole valmis, pari testaa Soljuman agenttia. Huomio: kysy lupa kahdelta esittelijältä klo 14.35 mennessä. Valitse ainakin yksi agentti, jonka testi ei mennyt läpi tai jota korjattiin. Jos aika loppuu, korjaus jätetään pois ja kirjataan agenttikorttiin seuraavaksi askeleeksi."
   },
   "luento-puhe-38": {
    "x": 12000,
@@ -1304,7 +1304,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.45–14.48 · Matti vetää (ehdotus)\nEsittelijät vastaavat paikaltaan ilman heijastinta. Ensimmäiseen kysymykseen esittelijä kertoo yhdellä virkkeellä agentin tehtävän, tietopohjan ja rajat. Toiseen hän kertoo, mitä testeissä löytyi. Korjausvirkkeet lisätään yksi kerrallaan. Kesken jäänyttä työtä ei jatketa lopetuksessa, vaan se kirjataan korttiin seuraavaksi askeleeksi. Huomio: kahden agentin esittely on ehdotus."
+   "text": "14.45–14.48 · Matti vetää (ehdotus)\nEsittelijät vastaavat paikaltaan ilman heijastinta. Ensimmäiseen kysymykseen esittelijä kertoo yhdellä virkkeellä agentin tehtävän, tietopohjan ja rajat. Toiseen hän kertoo, mitä testeissä löytyi. Korjausvirkkeet lisätään yksi kerrallaan. Kesken jäänyttä työtä ei jatketa lopetuksessa, vaan se kirjataan agenttikorttiin seuraavaksi askeleeksi. Huomio: kahden agentin esittely on ehdotus."
   },
   "luento-puhe-39": {
    "x": 14000,
@@ -1340,7 +1340,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.56–15.00 · Matti ja Kari päättävät päivän (ehdotus)\nKari sanoo: ”Kirjoittakaa kortin kohtaan Seuraava askel 30 päivän aikana, mitä teette ja minä päivänä.” Pyydä tarkistamaan, että tallessa ovat oma käsittelyohje, Soljuman agentti, oman agentin määritys, kortti ja pohjat. Matti sanoo: ”Kun rakennatte agentin omaan työhönne, älkää laittako siihen asiakkaiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja. Tarkistakaa oman organisaationne ohjeet, ennen kuin käytätte agenttia oikeaan työhön. Katsokaa myös palvelunne tietosuoja-asetuksista, käytetäänkö keskustelujanne mallin kehittämiseen.” Kerro lisäharjoituksista. Kari sanoo: ”Kiitos päivästä. Tarkistaminen on se osa, jota tekoäly ei tee puolestanne.”"
+   "text": "14.56–15.00 · Matti ja Kari päättävät päivän (ehdotus)\nKari sanoo: ”Kirjoittakaa agenttikortin kohtaan Seuraava askel 30 päivän aikana, mitä teette ja minä päivänä.” Pyydä tarkistamaan, että tallessa ovat oma käsittelyohje, Soljuman agentti, oman agentin määritys, agenttikortti ja pohjat. Matti sanoo: ”Kun rakennatte agentin omaan työhönne, älkää laittako siihen asiakkaiden nimiä, yhteystietoja, terveystietoja tai henkilöstötietoja. Tarkistakaa oman organisaationne ohjeet, ennen kuin käytätte agenttia oikeaan työhön. Katsokaa myös palvelunne tietosuoja-asetuksista, käytetäänkö keskustelujanne mallin kehittämiseen.” Kerro lisäharjoituksista. Kari sanoo: ”Kiitos päivästä. Tarkistaminen on se osa, jota tekoäly ei tee puolestanne.”"
   },
   "luento-ohje": {
    "x": -1100,
