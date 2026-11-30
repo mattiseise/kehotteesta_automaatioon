@@ -97,3 +97,10 @@ Sivusto ei sisällä osallistujien nimiä tai yrityksiä. Soljuma Oy ja sen henk
 Repo on julkinen, ja sivusto on GitHub Pagesissa osoitteessa `https://mattiseise.github.io/kehotteesta_automaatioon/`. Kaikilla sivuilla on `noindex`, mutta osoite on kenen tahansa luettavissa. Sivusto päivitetään vain Matin pyynnöstä.
 
 `tools/build.py` kirjoittaa tiedostot LF-rivinvaihdoin myös Windowsilla, joten rakennus ei muuta muuttumattomia tiedostoja.
+
+## Upotus BC Pron sivulle (iframe)
+
+Jokaisessa sivussa on upotustuki (`tools/mallit/upotus.js`, build.py lisää sen `<head>`iin). Upotettuna sivu lähettää korkeutensa upottavalle sivulle viestillä `{kehotteesta: 'korkeus', h, uusi}`.
+
+- **Suositeltu upotuskoodi** on tiedostossa `tools/mallit/bc-pro-upotus.html`: iframe ja pieni skripti, joka säätää iframen korkeuden sisällön mukaan, kuittaa viestin ja vieritä kehyksen yläreunan näkyviin sivun vaihtuessa. Sisältää `allow="fullscreen" allowfullscreen`.
+- **Vanha kiinteä iframe** (`height="3000" scrolling="no"`): kuittausta ei tule, joten sivuston muille sivuille vievät linkit aukeavat uuteen välilehteen. Muuten pitkien sivujen (osat 1-4, esittely, kouluttajan ohjeet) loppu leikkautuisi pois.

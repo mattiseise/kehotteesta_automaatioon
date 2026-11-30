@@ -473,6 +473,26 @@ def lisaa_faviconit():
     return n
 
 
+def lisaa_upotus():
+    """Upotustuki (tools/mallit/upotus.js) jokaisen sivun <head>iin: korkeusviesti upottavalle sivulle ja
+    varatie kiinteäkorkuiselle iframelle. Ei diojen sisäsivuille, jotka näkyvät katselimen omassa kehyksessä."""
+    skripti = lue(MALLIT / 'upotus.js')
+    if '</script' in skripti:
+        sys.exit('upotus.js: ei saa sisältää </script')
+    lisays = '<script>' + skripti + '</script>'
+    n = 0
+    for sivu in ROOT.rglob('*.html'):
+        osat = sivu.relative_to(ROOT).parts
+        if osat[0] in ('lahde', 'tools') or 'slides' in osat:
+            continue
+        t = lue(sivu)
+        if 'kehotteesta: \'korkeus\'' in t or '<head>' not in t:
+            continue
+        kirjoita(sivu, t.replace('<head>', '<head>' + lisays, 1))
+        n += 1
+    return n
+
+
 def main():
     canvas = json.loads(lue(LAHDE / 'canvas.json'))
     tyhjenna(ROOT / 'diat')
@@ -493,6 +513,7 @@ def main():
     rakenna_etusivu()
     rakenna_kouluttajat()
     f = lisaa_faviconit()
+    u = lisaa_upotus()
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
     print('Luennoijan diat osallistujille: %d (muistiinpano %d)' % (n2, m2))
     print('Luennoijan diat kouluttajille: %d (muistiinpano %d)' % (n3, m3))
@@ -500,6 +521,7 @@ def main():
     print('Osallistujan liitteet: %d' % o)
     print('Videot: %d' % v)
     print('Faviconit: %d sivua' % f)
+    print('Upotustuki: %d sivua' % u)
 
 
 if __name__ == '__main__':

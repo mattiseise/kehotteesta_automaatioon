@@ -1,0 +1,22 @@
+<!-- Kehotteesta automaatioon: upotus BC Pron sivulle (WordPress, Mukautettu HTML -lohko).
+     Korvaa vanha iframe kokonaan tällä. Iframen korkeus säätyy sisällön mukaan, eikä sivun loppu leikkaudu. -->
+<iframe id="kehotteesta-upotus" src="https://mattiseise.github.io/kehotteesta_automaatioon/" width="100%" height="1500" style="border:0;display:block;width:100%;" title="Kehotteesta automaatioon" allow="fullscreen" allowfullscreen></iframe>
+<script>
+(function () {
+  var f = document.getElementById('kehotteesta-upotus');
+  var lahde = 'https://mattiseise.github.io';
+  if (!f) return;
+  window.addEventListener('message', function (e) {
+    if (e.origin !== lahde || e.source !== f.contentWindow || !e.data || e.data.kehotteesta !== 'korkeus') return;
+    var h = Math.round(Number(e.data.h));
+    if (!(h > 200 && h < 60000)) return;
+    f.style.height = h + 'px';
+    f.contentWindow.postMessage({ kehotteesta: 'kuittaus' }, lahde);
+    // Uusi sivu tai osa kehyksen sisällä: vieritä kehyksen yläreuna näkyviin.
+    if (e.data.uusi) {
+      var yla = f.getBoundingClientRect().top;
+      if (yla < 0) window.scrollTo({ top: window.pageYOffset + yla - 90, behavior: 'smooth' });
+    }
+  });
+})();
+</script>

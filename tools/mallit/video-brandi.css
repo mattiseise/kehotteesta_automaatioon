@@ -37,3 +37,8 @@
 .bc-paluu a:focus-visible { outline: 3px solid #9D7DFF; outline-offset: 2px; }
 .bc-paluu { display: flex; gap: 8px; flex-wrap: wrap; }
 .bc-paluu a[hidden] { display: none; }
+/* Heikko tykki tai matala ikkuna: näyttämö vähintään 720 px leveä, jotta video ei vaihda mobiilinäkymään
+   (moottorin @container agx max-width 620px). Kapealla puhelimella sivun leveys rajaa näyttämön silti. */
+.agp-show .agx-theater:not(.is-fs):not(:fullscreen) { max-width: max(720px, calc((100vh - 300px) * 16 / 9)); max-width: max(720px, calc((100svh - 300px) * 16 / 9)); }
+/* Upotettuna (iframe) korkeus tulee sisällöstä, ei ikkunasta. */
+html.upotettu #agp-root { min-height: 0; }
