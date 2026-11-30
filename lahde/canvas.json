@@ -178,7 +178,7 @@
    "x": 0,
    "y": 0,
    "w": 1280,
-   "h": 1144,
+   "h": 1176,
    "title": "Alku",
    "page": "sivusto",
    "expand": "fill",
@@ -258,7 +258,7 @@
    "x": 10880,
    "y": 0,
    "w": 1280,
-   "h": 5430,
+   "h": 5491,
    "title": "Kouluttajan ohjeet",
    "page": "sivusto",
    "expand": "fill",
@@ -268,7 +268,7 @@
    "x": 12240,
    "y": 0,
    "w": 1280,
-   "h": 3289,
+   "h": 3350,
    "title": "Diojen käsikirjoitukset (1/3)",
    "page": "sivusto",
    "expand": "fill",
@@ -1162,7 +1162,7 @@
   "luento-osio-4": {
    "x": 0,
    "y": 10120,
-   "text": "Osa 4: Oma agentti · 13.25–15.00",
+   "text": "Osa 4: Oma agentti · 13.30–15.00",
    "kind": "title1",
    "maxW": 19920,
    "page": "luentodiat"
@@ -1174,7 +1174,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.25–13.27 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”voi antaa”. Esittele minuutissa viisi aihiota: asiakasviestien käsittelijä, sisältöagentti, tarjousagentti, raporttiagentti ja ohjeagentti. Sano kustakin yhdellä virkkeellä, kenelle se sopii. ”Oman agentin määritys tehdään haastattelulla: tekoäly kysyy ensin puuttuvat tiedot, yksi kysymys kerrallaan.” Sano tietosuojaraja ääneen: ”Terveys- ja valmennusalan asiakasseurannasta rakennetaan tänään vain versio, jossa ei ole asiakkaiden tietoja.”"
+   "text": "13.30–13.33 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”voi antaa”. Esittele minuutissa viisi aihiota: asiakasviestien käsittelijä, sisältöagentti, tarjousagentti, raporttiagentti ja ohjeagentti. Sano kustakin yhdellä virkkeellä, kenelle se sopii. ”Oman agentin määritys tehdään haastattelulla: tekoäly kysyy ensin puuttuvat tiedot, yksi kysymys kerrallaan.” Sano tietosuojaraja ääneen: ”Terveys- ja valmennusalan asiakasseurannasta rakennetaan tänään vain versio, jossa ei ole asiakkaiden tietoja.”"
   },
   "luento-puhe-29": {
    "x": 2000,
@@ -1183,7 +1183,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.27–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nHuomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Katso, että aihio on valittu ja tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan korttiin kohtaan Tärkeimmät rajat."
+   "text": "13.33–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nHuomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Katso, että aihio on valittu ja tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan korttiin kohtaan Tärkeimmät rajat."
   },
   "luento-puhe-30": {
    "x": 4000,
