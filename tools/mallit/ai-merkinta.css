@@ -1,0 +1,47 @@
+/* Original badge with only its surrounding canvas clipped by CSS. */
+.ai-merkinta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem .7rem;
+  padding: .8rem 1rem;
+  font: 500 .875rem/1.35 system-ui, sans-serif;
+  text-align: center;
+}
+.ai-merkki {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  flex: none;
+  width: 7rem;
+  height: 1.6rem;
+  border-radius: 100px;
+}
+.ai-merkki img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 126%;
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -49.2%);
+}
+.dia > .ai-merkinta {
+  position: absolute;
+  z-index: 20;
+  left: 80px;
+  bottom: 20px;
+  flex-wrap: nowrap;
+  gap: 12px;
+  padding: 3px 11px 3px 4px;
+  border-radius: 25px;
+  background: #fff;
+  color: #24212b;
+  font-size: 19px;
+  pointer-events: none;
+}
+.dia > .ai-merkinta .ai-merkki {
+  width: 132px;
+  height: 29px;
+}

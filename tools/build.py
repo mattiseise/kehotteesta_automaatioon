@@ -633,6 +633,39 @@ def lisaa_upotus():
     return n
 
 
+
+def lisaa_ai_merkinta():
+    """Lisää työpajamateriaaleihin alatunniste. Ei muuta liitteitä eikä videoita."""
+    for nimi in ('ai-modified.png', 'ai-merkinta.css'):
+        tuo(MALLIT / nimi, ROOT / 'assets' / nimi)
+    sivut = [ROOT / 'index.html', ROOT / 'osallistuja' / 'index.html',
+             ROOT / 'kouluttajat' / 'index.html', *sorted((ROOT / 'kouluttaja').glob('*.html'))]
+    diat = {dia for sarja in (ROOT / 'diat').iterdir()
+            if sarja.name != 'esittajat' for dia in (sarja / 'slides').glob('*.html')}
+    for sivu in sivut + sorted(diat):
+        t = lue(sivu)
+        ylos = '../' * (len(sivu.relative_to(ROOT).parts) - 1)
+        css = '<link rel="stylesheet" href="' + ylos + 'assets/ai-merkinta.css">\n'
+        merkki = (
+            '<div class="ai-merkinta">'
+            '<span class="ai-merkki"><img src="' + ylos + 'assets/ai-modified.png" '
+            'alt="AI Modified" width="2501" height="1668"></span>'
+            '<span>Materiaalin laatimisessa on käytetty tekoälyä apuna.</span></div>')
+        if sivu in diat:
+            t, n = re.subn(r'(<div class="dia"[^>]*>)', lambda m: m[1] + '\n' + merkki, t, count=1)
+        else:
+            if sivu == ROOT / 'osallistuja' / 'index.html':
+                loppu = '</main>'
+            else:
+                loppu = '</footer>' if '</footer>' in t else ('</main>' if '</main>' in t else '</body>')
+            idx = t.rindex(loppu) + (len(loppu) if loppu == '</main>' else 0)
+            t = t[:idx] + '\n' + merkki + '\n' + t[idx:]
+            n = 1
+        if n != 1 or '</head>' not in t:
+            sys.exit('AI-merkinnän paikka puuttuu: ' + str(sivu))
+        kirjoita(sivu, t.replace('</head>', css + '</head>', 1))
+
+
 def main():
     canvas = json.loads(lue(LAHDE / 'canvas.json'))
     tyhjenna(ROOT / 'diat')
@@ -674,6 +707,7 @@ def main():
     rakenna_kouluttajat()
     f = lisaa_faviconit()
     u = lisaa_upotus()
+    lisaa_ai_merkinta()
     print('Esittäjien diat: %d (muistiinpano %d)' % (n1, m1))
     print('Luennoijan diat osallistujille: %d (muistiinpano %d)' % (n2, m2))
     print('Luennoijan diat kouluttajille: %d (muistiinpano %d)' % (n3, m3))
