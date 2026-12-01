@@ -966,7 +966,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.05–9.17 · Matti näyttää demon, Kari päättää hyväksyntäkohdassa (ehdotus)\nDia näkyy vain ennen demoa. Sano: ”Annan agentille tavoitteen, en vaiheita. Katsokaa, mitä se tekee itse ja missä se pysähtyy.” Osoita demon aikana, kun agentti avaa viestin ja hinnaston. Kun luonnoksessa näkyy hinta, sano: ”Agentti löysi hinnan, koska sillä on hinnasto.” Hyväksyntäkohdassa Kari lukee luonnoksen ääneen ja hyväksyy sen. Näytä, että luonnostiedosto syntyy vasta sen jälkeen, ja sano: ”Agentti pysähtyi, koska ohje vaatii hyväksynnän.” Demon jälkeen: ”Mitään ei lähetetty. Iltapäivällä rakennatte saman määrityksen omaan projektiinne. Siellä agentti ei avaa tiedostoja koneeltanne, mutta se tekee samat vaiheet ja pysähtyy samaan kohtaan.” Huomio: demo on ehdotus. Työkalu, vetäjä ja demon tehtävä ovat vielä päättämättä. Varasuunnitelma: jos demo ei käynnisty kahdessa minuutissa, näytä tallenne ja kerro siitä ääneen."
+   "text": "9.05–9.17 · Matti näyttää demon, Kari päättää hyväksyntäkohdassa (ehdotus)\nDia näkyy vain ennen demoa. Kari pyytää huomaamaan yhden työvaiheen, jonka agentti tekee itse, ja yhden päätöksen, joka jää ihmiselle. Matti sanoo: ”Annan agentille tehtävän, en vaiheita. Katsokaa, mitä se tekee itse ja missä se pysähtyy.” Matti antaa käskyn ja näyttää ruudun. Osoita, kun agentti avaa viestin ja ohjeen. Kun luonnos on näkyvissä, Kari tarkistaa, että siinä kysytään päivää eikä luvata varausta. Kari sanoo ”Hyväksyn”, Matti välittää sen chattiin, ja agentti tallentaa luonnoksen. Näytä lopuksi, että kansiossa on nyt kolmas tiedosto, ja sano: ”Agentti pysähtyi, koska käsky vaati hyväksynnän.” Demon jälkeen: ”Mitään ei lähetetty. Iltapäivällä rakennatte agentin omaan projektiinne. Siellä agentti ei avaa tiedostoja koneeltanne, mutta se pysähtyy samalla tavalla pyytämään hyväksyntää.” Varasuunnitelma: jos koneohjaus ei käynnisty kahdessa minuutissa, näytä tallenne samasta demosta ja kerro siitä ääneen."
   },
   "luento-puhe-05": {
    "x": 8000,
@@ -975,7 +975,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.17–9.20 · Kari vetää (ehdotus)\nKysy: ”Mikä tehtävä agentille annettiin?” Vastauksena riittää tavoite. ”Mitä agentti teki itse?” Esimerkkejä: agentti avasi viestin, haki hinnaston ja kirjoitti luonnoksen. ”Missä ihminen päätti?” Nosta esiin kohta, jossa agentti pyysi hyväksyntää. Lopuksi sano: ”Agentille annetaan tehtävä, mutta ei avaimia kaikkeen.” Kerro vielä, mistä agentti tehdään: ”Kielimalli on vain agentin aivot. Agentiksi se muuttuu vasta, kun sille annetaan etukäteen muitakin asioita. Tärkeimmät niistä ovat ohjeet, tiedot, työkalut ja rajat. Demon agentilla oli työkalu, jolla se avasi itse tiedostot koneelta. Teidän agenttinne lukee vain projektiin tallennetut tiedostot, ja sille annetaan tänään ohjeet, tiedot ja rajat.” Jos aika ei riitä, sano vain kolme ensimmäistä virkettä. Jos purku venyy, sano tämä vasta dian 8 kohdalla."
+   "text": "9.17–9.20 · Kari vetää (ehdotus)\nKysy: ”Mikä tehtävä agentille annettiin?” Vastauksena riittää: vastausluonnos asiakkaan viestiin. ”Mitä agentti teki itse?” Esimerkkejä: agentti avasi viestin ja ohjeen ja kirjoitti luonnoksen. ”Missä ihminen päätti?” Nosta esiin kohta, jossa agentti pyysi hyväksyntää. ”Mitä koneella muuttui vasta luvan jälkeen?” Haetaan: kansioon tuli uusi tiedosto vasta Karin luvan jälkeen. Lopuksi sano: ”Agentille annetaan tehtävä, mutta ei avaimia kaikkeen.” Kerro vielä, mistä agentti tehdään: ”Kielimalli on vain agentin aivot. Agentiksi se muuttuu vasta, kun sille annetaan etukäteen muitakin asioita. Tärkeimmät niistä ovat ohjeet, tiedot, työkalut ja rajat. Demon agentilla oli työkalu, jolla se avasi itse tiedostot koneelta. Teidän agenttinne lukee vain projektiin tallennetut tiedostot, ja sille annetaan tänään ohjeet, tiedot ja rajat.” Jos aika ei riitä, sano vain kolme ensimmäistä virkettä. Jos purku venyy, sano tämä vasta dian 8 kohdalla."
   },
   "luento-puhe-06": {
    "x": 10000,
@@ -993,7 +993,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.20–9.25 · Kari vetää, Matti kiertää neuvomassa (ehdotus)\nPyydä kirjaamaan hinta tai ”ei hintaa” ennen hinnaston avaamista. Kun suurin osa on saanut vastauksen, pyydä avaamaan hinnasto.md. Näytä silloin, että demon 1 380 € on puolipäivän hinta ja kysymys koski koulutuspäivää. Matti kiertää neuvomassa. Hinnaston mukaan koulutuspäivä maksaa 2 380 € ilman arvonlisäveroa. Jos palvelu ei vielä toimi, osallistuja katsoo vierustoverin vastausta. Varasuunnitelma: jos verkko ei toimi, Kari tekee tehtävän heijastimella puhelimen yhteydellä tai näyttää kuvakaappaukset."
+   "text": "9.20–9.25 · Kari vetää, Matti kiertää neuvomassa (ehdotus)\nPyydä kirjaamaan hinta tai ”ei hintaa” ennen hinnaston avaamista. Kun suurin osa on saanut vastauksen, pyydä avaamaan hinnasto.md. Matti kiertää neuvomassa. Hinnaston mukaan koulutuspäivä maksaa 2 380 € ilman arvonlisäveroa. Jos palvelu ei vielä toimi, osallistuja katsoo vierustoverin vastausta. Varasuunnitelma: jos verkko ei toimi, Kari tekee tehtävän heijastimella puhelimen yhteydellä tai näyttää kuvakaappaukset."
   },
   "luento-puhe-08": {
    "x": 14000,
@@ -1073,7 +1073,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että paperilla on yksi asia kummastakin kohdasta, ohjeessa on yksi muutos ja ohje on tallennettu tiedostoon. Jos kentät muuttuvat, osallistuja on muuttanut kohtaa TULOSTE. Soljuman viesteissä muokataan vain sävyä, allekirjoitusta tai tavoitetta. Jos aika loppuu, yksi muutos ja tallennettu ohje riittävät. Kun tulosteet ovat valmiit, sano: ”Aamun demossa luonnoksessa oli hinta, koska agentilla oli hinnasto. Käsittelyohjeessa hinnastoa ei ole, joten luonnos lupaa tarjouksen. Tiedot annetaan osassa 3.”"
+   "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että paperilla on yksi asia kummastakin kohdasta, ohjeessa on yksi muutos ja ohje on tallennettu tiedostoon. Jos kentät muuttuvat, osallistuja on muuttanut kohtaa TULOSTE. Soljuman viesteissä muokataan vain sävyä, allekirjoitusta tai tavoitetta. Jos aika loppuu, yksi muutos ja tallennettu ohje riittävät. Kun tulosteet ovat valmiit, sano: ”Aamun demossa agentilla oli Soljuman ohje, joten se pyysi tarkan päivämäärän eikä vahvistanut varausta. Käsittelyohjeessa ei ole hinnastoa, joten luonnos lupaa tarjouksen. Tiedot annetaan osassa 3.”"
   },
   "luento-puhe-16": {
    "x": 12000,
@@ -1313,7 +1313,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.48–14.50 · Matti vetää (ehdotus)\nSano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Teidän agenttinne tekee vaiheet vasta, kun annatte sille työn. Se pysähtyy pyytämään hyväksyntää, se ei lähetä mitään ja se voi erehtyä. Rakensitte tänään yhden aseman. Aamun demossa yleisagentti sai tavoitteen ja Soljuman määrityksen, joten se toimi kuin yksi asema. Ilman määritystä se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan. Aamulla kehotteen tulos vaihteli. Tallennettu ohje piti muodon samana. Agentti sai tiedot ja rajat. Linjastossa jokainen vaihe tarkistetaan. Kun vaiheet on päätetty etukäteen, linjaston voi käynnistää saapuva viesti tai ajastus. Ihminen tulee mukaan hyväksymään. Silloin työstä tulee automaatio.”"
+   "text": "14.48–14.50 · Matti vetää (ehdotus)\nSano: ”Agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Teidän agenttinne tekee vaiheet vasta, kun annatte sille työn. Se pysähtyy pyytämään hyväksyntää, se ei lähetä mitään ja se voi erehtyä. Rakensitte tänään yhden aseman. Aamun demossa yleisagentti sai tehtävän ja Soljuman ohjeen, joten se toimi kuin yksi asema. Ilman ohjetta se päättää itse, miten etenee. Linjastossa on monta asemaa, ja niiden välissä työ tarkistetaan. Aamulla kehotteen tulos vaihteli. Tallennettu ohje piti muodon samana. Agentti sai tiedot ja rajat. Linjastossa jokainen vaihe tarkistetaan. Kun vaiheet on päätetty etukäteen, linjaston voi käynnistää saapuva viesti tai ajastus. Ihminen tulee mukaan hyväksymään. Silloin työstä tulee automaatio.”"
   },
   "luento-puhe-40": {
    "x": 16000,
