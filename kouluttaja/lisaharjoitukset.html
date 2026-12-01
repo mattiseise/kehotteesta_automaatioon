@@ -170,6 +170,19 @@ h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
 
 /* Polun valinta */
 .polut { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+/* Osa 4: agenttiaihiot kortteina (sama kuin repon osallistuja-brandi.css) */
+.aihiot { display: grid; gap: 8px; margin: 12px 0; }
+.aihio { border: 1px solid var(--viiva); border-left: 6px solid var(--osa); background: var(--paperi); }
+.aihio > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 10px 12px; }
+.aihio > summary::-webkit-details-marker { display: none; }
+.aihio .aihio-nimi { font-weight: 700; font-size: 17px; line-height: 1.3; }
+.aihio .aihio-nro { color: var(--osa-t); margin-right: .25em; }
+.aihio .kenelle { grid-column: 1; font-size: 15px; line-height: 1.5; color: var(--teksti); }
+.aihio .avaa { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 14px; font-weight: 600; color: var(--osa-t); white-space: nowrap; }
+.aihio .avaa::after { content: "Näytä aihio ▾"; }
+.aihio[open] .avaa::after { content: "Piilota ▴"; }
+.aihio .pohja { border: 0; border-top: 1px solid var(--viiva); }
+@media (max-width: 520px) { .aihio > summary { grid-template-columns: 1fr; } .aihio .avaa { grid-column: 1; grid-row: auto; } }
 @media (max-width: 520px) { .polut { grid-template-columns: 1fr; } }
 .polut button { font: inherit; font-size: 15.5px; text-align: left; display: flex; flex-direction: column; gap: 4px; padding: 12px 14px;
   background: var(--paperi); color: var(--teksti); border: 2px solid var(--viiva); cursor: pointer; min-width: 0; }
@@ -543,9 +556,9 @@ a.seuraavaksi:focus-visible { outline: 3px solid var(--kirkas); outline-offset: 
 <li>tekstitiedosto <code>seuranta.csv</code>, jonka ensimmäisellä rivillä lukee <code>Asiakas;Organisaatio;Luokka;Puuttuvat tiedot;Tila</code>.</li>
 </ul>
 <p>Anna agentille tämä tavoite:</p>
-<div class="pohja"><pre id="pohja-58">Käsittele kansion saapuneet kaikki viestit yksi kerrallaan tiedoston agentti-soljuma.md mukaan. Näytä jokaisesta viestistä yhteenveto ja vastausluonnos ja pysähdy pyytämään hyväksyntä. Tallenna luonnos omana tiedostonaan kansioon luonnokset ja lisää rivi tiedostoon seuranta.csv vasta, kun olen hyväksynyt luonnoksen. Älä lähetä mitään.</pre></div>
+<div class="pohja"><pre id="pohja-44">Käsittele kansion saapuneet kaikki viestit yksi kerrallaan tiedoston agentti-soljuma.md mukaan. Näytä jokaisesta viestistä yhteenveto ja vastausluonnos ja pysähdy pyytämään hyväksyntä. Tallenna luonnos omana tiedostonaan kansioon luonnokset ja lisää rivi tiedostoon seuranta.csv vasta, kun olen hyväksynyt luonnoksen. Älä lähetä mitään.</pre></div>
 <p>Jos ajastat tehtävän, anna ajastukselle oma tavoite. Ajastuksen aikana kukaan ei ole paikalla, joten tässä tavoitteessa agentti tallentaa luonnokset hyväksymättöminä eikä jää odottamaan hyväksyntää. Tavoite on tämä:</p>
-<div class="pohja"><pre id="pohja-59">Käsittele kansion saapuneet uudet viestit tiedoston agentti-soljuma.md vaiheiden 1–4 mukaan. Tallenna jokainen vastausluonnos kansioon luonnokset niin, että tiedoston nimen alussa on sana HYVÄKSYMÄTÖN, ja lisää tiedostoon seuranta.csv rivi, jonka tila on &quot;odottaa hyväksyntää&quot;. Älä lähetä mitään äläkä merkitse mitään hyväksytyksi.</pre></div>
+<div class="pohja"><pre id="pohja-45">Käsittele kansion saapuneet uudet viestit tiedoston agentti-soljuma.md vaiheiden 1–4 mukaan. Tallenna jokainen vastausluonnos kansioon luonnokset niin, että tiedoston nimen alussa on sana HYVÄKSYMÄTÖN, ja lisää tiedostoon seuranta.csv rivi, jonka tila on &quot;odottaa hyväksyntää&quot;. Älä lähetä mitään äläkä merkitse mitään hyväksytyksi.</pre></div>
 <ol>
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Valitse yksi kolmesta kokeilusta ja kysy kouluttajalta, mistä toiminto löytyy omassa palvelussasi.</span></label></li>
 <li class="tarkistus-vaihe"><label><input type="checkbox" class="tarkistus-ruutu"><span>Anna uudelle välineelle sama määritys ja tietopohja kuin projektille. Skillille tai lisäosalle annat tiedoston <code>agentti-soljuma.md</code> koodilohkon tekstin ja tiedoston <code>tietopohja-yhdistetty.md</code>. Työkaluja käyttävälle agentille ja ajastukselle annat ne tekemällä yllä kuvatun kansion.</span></label></li>

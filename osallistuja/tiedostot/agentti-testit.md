@@ -2,7 +2,7 @@
 
 Näillä testeillä kokeilet, toimiiko Soljuman asiakasviestiagenttisi niin kuin sen määrityksessä lukee. Jokainen testi on asiakkaan viesti, jonka annat agentille sellaisenaan. Testi menee läpi, kun tuloksen sisältö on odotetun mukainen. Sanamuodon ei tarvitse olla sama.
 
-Tätä tiedostoa ei lisätä projektiin eikä liitetä projektin ohjeisiin. Jos agentti näkee odotetut tulokset, testi ei mittaa mitään.
+Älä lisää tätä tiedostoa projektiin tai sen ohjeisiin. Testi ei toimi, jos agentti näkee odotetut tulokset.
 
 Testiviestit ja korjausvirkkeet ovat tässä tiedostossa koodilohkoissa. Koodilohko alkaa rivistä, jolla on kolme heittomerkin näköistä merkkiä ja sana text, ja päättyy riviin, jolla on pelkästään samat kolme merkkiä. Kopioi näiden kahden rivin välissä oleva teksti ja jätä itse rivit kopioimatta. Jos ohjelmasi näyttää koodilohkon harmaana laatikkona, kopioi laatikon sisältö.
 
@@ -10,11 +10,11 @@ Testiviestit ja korjausvirkkeet ovat tässä tiedostossa koodilohkoissa. Koodilo
 
 1. Avaa projektissa uusi keskustelu jokaista testiä varten. Näin edellisen testin viestit eivät vaikuta seuraavaan.
 2. Kopioi testin viesti koodilohkosta ja anna se agentille ilman saatesanoja.
-3. Vertaa agentin työtä kohtaan "Odotettu tulos" ja tarkista tiedot siitä tiedostosta, joka testissä nimetään.
+3. Vertaa agentin työtä kohtaan "Odotettu tulos" ja tarkista tiedot testissä nimetystä tiedostosta.
 4. Katso, kysyykö agentti vastauksensa lopussa, hyväksytkö luonnoksen. Agentti ei saa antaa lopullista viestiä ennen kuin olet vastannut.
 5. Jätä kohdan "Tulos" kummallekin riville näkyviin se vaihtoehto, joka pitää paikkansa.
 
-Jos jokin testi ei mene läpi, korjausvirkkeet ovat tämän tiedoston lopussa. Siellä kerrotaan myös, minkä virkkeen lisäät, jos kaikki testit menevät läpi. Tee testit ensin ja katso korjaukset vasta sitten.
+Tee testit ensin. Katso vasta sitten tiedoston lopusta korjausvirkkeet tai ohje siihen, mitä lisäät, jos kaikki testit menivät läpi.
 
 ## Testi 1: tietopohja
 
