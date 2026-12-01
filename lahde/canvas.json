@@ -732,7 +732,7 @@
    "x": 4000,
    "y": 1140,
    "w": 1920,
-   "text": "Puhujan muistiinpano: Määritelmä on päivän punainen lanka: agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Jokaisessa osassa korostetaan yhtä sen kohtaa. Osa 1 näyttää koko määritelmän, osa 2 kohdan \"antaa tehtävän\", osa 3 kohdan \"hoidettavaksi\" ja osa 4 kohdan \"voi antaa\". Osa 3 jakautuu lounaan kohdalta kahtia, ja osan 4 aikaan sisältyy lopetus klo 14.45–15.00.",
+   "text": "Puhujan muistiinpano: Määritelmä on päivän punainen lanka: agentti on tekoäly, jolle voi antaa tehtävän hoidettavaksi. Jokaisessa osassa korostetaan yhtä sen kohtaa. Osa 1 näyttää koko määritelmän, osa 2 kohdan \"antaa agentille tehtävän\", osa 3 kohdan \"agentin hoidettavaksi\" ja osa 4 kohdan \"voi antaa agentille\". Osa 3 jakautuu lounaan kohdalta kahtia, ja osan 4 aikaan sisältyy lopetus klo 14.45–15.00.",
    "size": "m",
    "fill": "purple",
    "page": "diat"
@@ -1002,7 +1002,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.25–9.27 · Kari vetää (ehdotus)\nPyydä nostamaan käsi. Kuuntele kolmen osallistujan vastaukset ja näytä sitten hinnasto yhteisesti. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: ”Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3.” Huomio: testissä 13.11.2026 ChatGPT ei keksinyt hintaa. Siksi purkua ei rakenneta keksityn hinnan varaan."
+   "text": "9.25–9.27 · Kari vetää (ehdotus)\nPyydä nostamaan käsi. Kuuntele kolmen osallistujan vastaukset ja näytä sitten hinnasto yhteisesti. Jos kenenkään tekoäly ei keksinyt hintaa, kerro, että tekoäly kirjoittaa joskus uskottavan vastauksen ilman lähdettä. Sellaista sanotaan keksityksi vastaukseksi. Lopeta: ”Kenenkään vastaus ei tullut Soljuman hinnastosta, koska tekoälyllä ei ollut sitä. Tehtävän voi antaa tekoälyn hoidettavaksi vasta, kun annat tiedot. Siihen palataan osassa 3.” Huomio: testissä 13.11.2026 ChatGPT ei keksinyt hintaa. Siksi purkua ei rakenneta keksityn hinnan varaan."
   },
   "luento-puhe-09": {
    "x": 16000,
@@ -1028,7 +1028,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.30–9.31 · Kari vetää (ehdotus)\nYhdistä osa määritelmän kohtaan ”antaa tehtävän”. Käsittelyohje on agentin ohjeiden ensimmäinen versio. Ohje auttaa pitämään käsittelyn samana. Iltapäivällä saman tehtävän tekee agentti. Riikka Lahtela on Soljuman asiakaskoordinaattori. Hän hoitaa tarjoukset, laskutuksen ja asiakasviestit, ja käsittelyohjeen vastausluonnokset allekirjoitetaan hänen nimellään."
+   "text": "9.30–9.31 · Kari vetää (ehdotus)\nYhdistä osa määritelmän kohtaan ”antaa agentille tehtävän”. Käsittelyohje on agentin ohjeiden ensimmäinen versio. Ohje auttaa pitämään käsittelyn samana. Iltapäivällä saman tehtävän tekee agentti. Riikka Lahtela on Soljuman asiakaskoordinaattori. Hän hoitaa tarjoukset, laskutuksen ja asiakasviestit, ja käsittelyohjeen vastausluonnokset allekirjoitetaan hänen nimellään."
   },
   "luento-puhe-11": {
    "x": 2000,
@@ -1099,7 +1099,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "10.25–10.26 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”hoidettavaksi”. Tehtävän voi jättää tekoälyn hoidettavaksi vasta, kun sillä on tarvittavat tiedot. Ennen lounasta tekoälylle annetaan tiedot. Lounaan jälkeen agentille annetaan rajat, ja se testataan."
+   "text": "10.25–10.26 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”agentin hoidettavaksi”. Tehtävän voi jättää tekoälyn hoidettavaksi vasta, kun sillä on tarvittavat tiedot. Ennen lounasta tekoälylle annetaan tiedot. Lounaan jälkeen agentille annetaan rajat, ja se testataan."
   },
   "luento-puhe-18": {
    "x": 2000,
@@ -1162,7 +1162,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "11.25–11.30 · Matti vetää (ehdotus)\nSano: ”Tehtävän voi antaa hoidettavaksi vasta, kun tekoälyllä on tiedot. Tiedot eivät silti takaa, että tulos on oikein, joten tarkistus jää sinulle. Mistä lähteestä sinä tarkistaisit tuloksen omassa työssäsi?” Tarina: Matin oma agentti ei muista eilistä. Se lukee tallennetut muistiinpanonsa. Jos ChatGPT näyttää muistavan käyttäjän, se on saanut tallennettuja tietoja konteksti-ikkunaan eli siihen, minkä tekoäly näkee."
+   "text": "11.25–11.30 · Matti vetää (ehdotus)\nSano: ”Tehtävän voi antaa tekoälyn hoidettavaksi vasta, kun tekoälyllä on tiedot. Tiedot eivät silti takaa, että tulos on oikein, joten tarkistus jää sinulle. Mistä lähteestä sinä tarkistaisit tuloksen omassa työssäsi?” Tarina: Matin oma agentti ei muista eilistä. Se lukee tallennetut muistiinpanonsa. Jos ChatGPT näyttää muistavan käyttäjän, se on saanut tallennettuja tietoja konteksti-ikkunaan eli siihen, minkä tekoäly näkee."
   },
   "luento-osio-3": {
    "x": 0,
@@ -1179,7 +1179,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "12.15–12.17 · Matti vetää (ehdotus)\nSano: ”Nyt projektista tulee agentti. Ohjeissa on agentin määritys ja lähteissä tietopohja. Te annatte työn. Sama agentti toimii projektin jokaisessa uudessa keskustelussa.” Kerro, että tässä osassa jatketaan määritelmän kohdasta ”hoidettavaksi”: rajat ja testit kertovat, voiko tehtävän jättää agentin hoidettavaksi. Kerro, että projektin agentti toimii vain silloin, kun käyttäjä antaa sille työn. Saman määrityksen voi kuitenkin siirtää agentille, jolla on työkalut. Tarina: agentti julkaisi demosivun oikean sivun päälle. Kerro se vain, jos siitä on sovittu eikä opiskelijaa tai ryhmää voi tunnistaa."
+   "text": "12.15–12.17 · Matti vetää (ehdotus)\nSano: ”Nyt projektista tulee agentti. Ohjeissa on agentin määritys ja lähteissä tietopohja. Te annatte työn. Sama agentti toimii projektin jokaisessa uudessa keskustelussa.” Kerro, että tässä osassa jatketaan määritelmän kohdasta ”agentin hoidettavaksi”: rajat ja testit kertovat, voiko tehtävän jättää agentin hoidettavaksi. Kerro, että projektin agentti toimii vain silloin, kun käyttäjä antaa sille työn. Saman määrityksen voi kuitenkin siirtää agentille, jolla on työkalut. Tarina: agentti julkaisi demosivun oikean sivun päälle. Kerro se vain, jos siitä on sovittu eikä opiskelijaa tai ryhmää voi tunnistaa."
   },
   "luento-puhe-26": {
    "x": 2000,
@@ -1250,7 +1250,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.30–13.33 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”voi antaa”. Esittele minuutissa viisi aihiota: asiakasviestien käsittelijä, sisältöagentti, tarjousagentti, raporttiagentti ja ohjeagentti. Sano kustakin yhdellä virkkeellä, kenelle se sopii. ”Oman agentin määritys tehdään haastattelulla: tekoäly kysyy ensin puuttuvat tiedot, yksi kysymys kerrallaan.” Sano tietosuojaraja ääneen: ”Terveys- ja valmennusalan asiakasseurannasta rakennetaan tänään vain versio, jossa ei ole asiakkaiden tietoja.”"
+   "text": "13.30–13.33 · Matti vetää (ehdotus)\nKerro, että tässä osassa käsitellään määritelmän kohtaa ”voi antaa agentille”. Esittele minuutissa viisi aihiota: asiakasviestien käsittelijä, sisältöagentti, tarjousagentti, raporttiagentti ja ohjeagentti. Sano kustakin yhdellä virkkeellä, kenelle se sopii. ”Oman agentin määritys tehdään haastattelulla: tekoäly kysyy ensin puuttuvat tiedot, yksi kysymys kerrallaan.” Sano tietosuojaraja ääneen: ”Terveys- ja valmennusalan asiakasseurannasta rakennetaan tänään vain versio, jossa ei ole asiakkaiden tietoja.”"
   },
   "luento-puhe-33": {
    "x": 2000,
