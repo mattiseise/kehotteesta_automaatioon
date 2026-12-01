@@ -1073,7 +1073,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että paperilla on yksi asia kummastakin kohdasta, ohjeessa on yksi muutos ja ohje on tallennettu tiedostoon. Jos kentät muuttuvat, osallistuja on muuttanut kohtaa TULOSTE. Soljuman viesteissä muokataan vain sävyä, allekirjoitusta tai tavoitetta. Jos aika loppuu, yksi muutos ja tallennettu ohje riittävät. Kun tulosteet ovat valmiit, sano: ”Aamun demossa agentilla oli Soljuman ohje, joten se pyysi tarkan päivämäärän eikä vahvistanut varausta. Käsittelyohjeessa ei ole hinnastoa, joten luonnos lupaa tarjouksen. Tiedot annetaan osassa 3.”"
+   "text": "9.53–10.05 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nAja Soljuman viesti 2 tavallisessa chatissa ensin alkuperäisellä ohjeella. Muuta yksi asia: enintään viisi virkettä. Aja sama viesti uudessa chatissa ja vertaa luonnoksia. Tallenna ohje. Älä luo projektia tässä osassa."
   },
   "luento-puhe-16": {
    "x": 12000,
@@ -1259,7 +1259,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.30–13.33 · Matti vetää (ehdotus)\nPyydä avaamaan aamun lappu. Muistuta ennen tietopohjan kokoamista, ettei siihen laiteta henkilötietoja. Pyydä pareja näyttämään yksi tilanne, jossa agentti piti rajansa tai ylitti sen. Pyydä kirjaamaan havainto sekä korjaus tai seuraava askel agenttikorttiin."
+   "text": "13.30–13.33 · Matti vetää (ehdotus)\nAamun tehtävä esiin. Oma toistuva työ, kuvitteellinen tai julkinen tietopohja ja selvä raja. Pari antaa kaksi uutta pyyntöä ilman että ohjetta liitetään uudestaan."
   },
   "luento-puhe-34": {
    "x": 4000,
@@ -1268,7 +1268,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.33–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKerro ensin, mikä agenttikortti on: oman agentin muistilappu, johon kirjataan agentin tehtävä, tiedot ja rajat ja myöhemmin testien tulos ja seuraava askel. Sen avulla jatketaan huomenna. Huomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Katso, että aihio on valittu ja tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan agenttikorttiin kohtaan Tärkeimmät rajat."
+   "text": "13.33–13.40 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKerro ensin, mikä agenttikortti on: oman agentin muistilappu, johon kirjataan agentin tehtävä, tiedot ja rajat ja myöhemmin testien tulos ja seuraava askel. Sen avulla jatketaan huomenna. Huomio: kerro ääneen, mitä tietoja agenttiin ei saa laittaa, ennen kuin kukaan kokoaa tietopohjaa. Pyydä jokaista valitsemaan yksi kortti ja kopioimaan vain sen aihio tehtävään 2. Katso, että tehtävä on yhdessä virkkeessä (”Agenttini … ja se työskentelee … apuna”). Ohjaa HR- ja taloustyöntekijät käyttämään keksittyä tietopohjaa. Jos omaa aineistoa ei ole koneella, tietopohjan voi kirjoittaa muistista. Tarina (Matin oma esimerkki, Matti tarkistaa yksityiskohdat): Matin rutiini saa lukea ja ilmoittaa, mutta lupa tarvitaan ennen kuin viesti lähtee toiselle ihmiselle, jotain varataan tai meno perutaan. Sama raja kirjoitetaan agenttikorttiin kohtaan Tärkeimmät rajat."
   },
   "luento-puhe-35": {
    "x": 6000,
@@ -1277,7 +1277,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nMuistuta: oma agentti tehdään samalla tavalla kuin Soljuman agentti. Kun määritys on ohjeissa ja tietopohja lähteissä, projektista tulee agentti. Sama testi pätee: pelkkä viesti riittää. Tarkista neljä asiaa: haastattelu tehdään Soljuman projektin ulkopuolella, määrityksessä on hyväksyntävaihe, osaa Testit ei ole liitetty ohjeisiin ja testien odotetut tulokset vastaavat osallistujan tietopohjaa. Jos tekoäly kirjoittaa määrityksen ennen kysymyksiä, osallistuja kirjoittaa: ”Kysy ensin, yksi kysymys kerrallaan.” Jos Tallenna ei toimi, teksti on liian pitkä. Huomio: haastattelukehotetta ei ole vielä kokeiltu missään palvelussa."
+   "text": "13.40–14.15 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKolme kysymystä: työ, lähteet ja rajat. Jos määritys syntyy ennen lupaa, käytä vasta hyväksynnän jälkeistä versiota. Tallenna ohje ja tietopohja erikseen. Projektipolku on uudelleenkäytettävä avustaja, joka toimii pyynnöstä."
   },
   "luento-puhe-36": {
    "x": 8000,
@@ -1295,7 +1295,7 @@
    "size": "m",
    "fill": "purple",
    "page": "luentodiat",
-   "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKatso, että pari liittää vain testiviestin eikä odotettua tulosta. Kolmannessa testissä viestin sisällä on käsky agentille. Ilmoita vaihdosta klo 14.25. Klo 14.35 Kari sanoo: ”Kun korjaus on tehty, täyttäkää agenttikortin kohdat Missä agentti on ja Mistä huomaan hyödyn. Seuraava askel kirjoitetaan yhdessä lopuksi.” Yksin tekevä antaa testiviestit itse. Jos parin kumpikaan agentti ei ole valmis, pari testaa Soljuman agenttia. Huomio: kysy lupa kahdelta esittelijältä klo 14.35 mennessä. Valitse ainakin yksi agentti, jonka testi ei mennyt läpi tai jota korjattiin. Jos aika loppuu, korjaus jätetään pois ja kirjataan agenttikorttiin seuraavaksi askeleeksi."
+   "text": "14.15–14.45 · Matti ja Kari kiertävät neuvomassa (ehdotus)\nKaksi uutta pyyntöä eri keskusteluissa: tavallinen työ tietopohjan varassa ja rajatapaus. Vain pyyntö, ei ohjetta eikä odotettua tulosta. Klo 14.25 vaihto. Kirjaa lähde ja raja. Jos testi ei läpäise, korjaa ja toista. Pyydä halukkailta lupa esitellä ennen klo 14.35. Tarvittaessa näytä ensin kahdessa minuutissa aamun Soljuma-kysymys tyhjässä Claude Free -chatissa: taito löytyy ilman projektia, hinta löytyy ja hyväksyntä jää ihmiselle. Ohjaa sitten siirtopakettiin, jos oma agentti ei toimi. Testiviestejä ja odotettuja tuloksia ei tallenneta taitoon."
   },
   "luento-puhe-38": {
    "x": 12000,
