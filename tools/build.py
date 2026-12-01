@@ -237,6 +237,9 @@ def kirjoita_sarja(canvas, kohde, otsikko, kuvaus, diat, paluu=('../../index.htm
     tyhjenna(kohde)
     ulos = []
     for n, d in enumerate(diat, 1):
+        # Dia 6 toistaa lämmittelyn ja videon. Säilytä muiden diojen numerot ja URL-osoitteet.
+        if d['osa'] == 1 and d['nro'] == '6':
+            continue
         if isinstance(d['lahde'], Path):
             src = kouluttajakuvat(lue(d['lahde']), '../assets/', 330, kohde / 'assets')
             sivu, nimi = dia_sivu(src, d['lahde'].name, '../assets/logo-valkoinen.png')
