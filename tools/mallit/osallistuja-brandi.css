@@ -33,3 +33,18 @@
 .kouluttaja .sposti { font-size: 14.5px; }
 .kouluttaja .sposti a { color: var(--himmea); overflow-wrap: anywhere; }
 @media (max-width: 520px) { .kouluttaja { grid-template-columns: minmax(0, 1fr); gap: 12px; } .kouluttaja img, .kouluttaja .kirjain { width: 96px; height: 96px; } }
+
+/* Osa 4: agenttiaihiot kortteina. Nimi ja "Kenelle sopii" näkyvät suljettuna, aihion teksti avautuu. */
+.aihiot { display: grid; gap: 8px; margin: 12px 0; }
+.aihio { border: 1px solid var(--viiva); border-left: 6px solid var(--osa); background: var(--paperi); }
+.aihio > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 10px 12px; }
+.aihio > summary::-webkit-details-marker { display: none; }
+.aihio .aihio-nimi { font-weight: 700; font-size: 17px; line-height: 1.3; }
+.aihio .aihio-nro { color: var(--osa-t); margin-right: .25em; }
+.aihio .kenelle { grid-column: 1; font-size: 15px; line-height: 1.5; color: var(--teksti); }
+.aihio .avaa { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 14px; font-weight: 600; color: var(--osa-t); white-space: nowrap; }
+.aihio .avaa::after { content: "Näytä aihio ▾"; }
+.aihio[open] .avaa::after { content: "Piilota ▴"; }
+.aihio > summary:hover .aihio-nimi, .aihio > summary:focus-visible .aihio-nimi { text-decoration: underline; }
+.aihio .pohja { border: 0; border-top: 1px solid var(--viiva); }
+@media (max-width: 520px) { .aihio > summary { grid-template-columns: 1fr; } .aihio .avaa { grid-column: 1; grid-row: auto; } }
