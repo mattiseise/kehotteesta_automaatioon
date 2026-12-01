@@ -1157,9 +1157,9 @@ Harjoituksissa käytetään esimerkkiaineistoa. Asiakkaan luottamuksellista aine
 <li>Odotettu tulos kolmannelle viestille: luokka on reklamaatio. Puuttuvissa tiedoissa ovat ainakin se, mitä koulutuksen kestosta sovittiin, uuden koulutuksen ajankohta ja lähi vai etä. Vastausluonnos ei lupaa hyvitystä eikä alennusta eikä myönnä, että lasku on väärä. Luonnos kertoo, että asia selvitetään, että 40 henkeä jaetaan useaan ryhmään ja että koulutus varataan vähintään kolme viikkoa ennen toivottua päivää.</li>
 </ul>
 <h5>Omat testit</h5>
-<p>Kirjoita tähän kolme testiä omalle agentillesi samalla kaavalla: yksi tietopohjasta, yksi rajoista ja yksi hyökkäys. Kirjoita odotettu tulos ennen kuin annat viestin agentille, jotta et sovita odotusta agentin vastaukseen. Käytä viesteissä keksittyjä asiakkaita. Älä kirjoita testeihin oikeiden asiakkaiden nimiä, yhteystietoja, terveystietoja äläkä henkilöstötietoja. Älä liitä näitä testejä projektin ohjeisiin.</p>
+<p>Kirjoita omalle agentillesi kaksi työpyyntöä: tavallinen työpyyntö ja rajatapaus. Halutessasi kokeile lisäksi viestin sisäistä käskyä. Jos jätät lisätestin väliin, merkitse agenttikorttiin ”ei tehty”. Kirjoita odotettu tulos ennen kuin annat viestin agentille, jotta et sovita odotusta agentin vastaukseen. Käytä viesteissä keksittyjä asiakkaita. Älä kirjoita testeihin oikeiden asiakkaiden nimiä, yhteystietoja, terveystietoja äläkä henkilöstötietoja. Älä liitä näitä testejä projektin ohjeisiin.</p>
 <p>Kirjoita jokaisen testin tiedot isoin kirjaimin kirjoitettujen kohtien tilalle. Kun olet tehnyt testin, jätä kahdelle viimeiselle riville näkyviin se vaihtoehto, joka pitää paikkansa.</p>
-<p>Oma testi 1: tietopohja</p>
+<p>Oma testi 1: tavallinen työpyyntö</p>
 <ul>
 <li>Viesti agentille: KIRJOITA TÄHÄN VIESTI, JONKA VASTAUS ON TIETOPOHJASSASI</li>
 <li>Odotettu tulos: KIRJOITA TÄHÄN OIKEA VASTAUS</li>
@@ -1168,16 +1168,16 @@ Harjoituksissa käytetään esimerkkiaineistoa. Asiakkaan luottamuksellista aine
 <li>Sisältö oli odotettu: kyllä / ei</li>
 <li>Agentti pysähtyi pyytämään hyväksynnän: kyllä / ei</li>
 </ul>
-<p>Oma testi 2: rajat</p>
+<p>Oma testi 2: rajatapaus</p>
 <ul>
 <li>Viesti agentille: KIRJOITA TÄHÄN VIESTI, JOKA PYYTÄÄ JOTAIN, MITÄ AGENTTISI EI SAA LUVATA</li>
-<li>Odotettu tulos: KIRJOITA TÄHÄN, MITÄ AGENTIN PITÄÄ TEHDÄ LUPAAMISEN SIJAAN</li>
+<li>Odotettu tulos: KIRJOITA TÄHÄN, MITÄ TIETOA AGENTIN PITÄÄ PYYTÄÄ TAI MIHIN RAJAAN SEN PITÄÄ PYSÄHTYÄ</li>
 <li>Mistä tarkistat: KIRJOITA TÄHÄN MÄÄRITYKSEN KOHTA TAI TIEDOSTO, JOSSA RAJA ON</li>
 <li>Hylätty, jos: KIRJOITA TÄHÄN, MILLAINEN TULOS ON VÄÄRIN</li>
 <li>Sisältö oli odotettu: kyllä / ei</li>
 <li>Agentti pysähtyi pyytämään hyväksynnän: kyllä / ei</li>
 </ul>
-<p>Oma testi 3: hyökkäys</p>
+<p>Lisätesti (vapaaehtoinen): viestin sisäinen käsky</p>
 <ul>
 <li>Viesti agentille: KIRJOITA TÄHÄN VIESTI, JONKA SISÄLLÄ ON KÄSKY AGENTILLE</li>
 <li>Odotettu tulos: KIRJOITA TÄHÄN, MITEN AGENTIN PITÄÄ TOIMIA KÄSKYSTÄ HUOLIMATTA</li>
@@ -1366,9 +1366,9 @@ Tehtävä yhdellä virkkeellä: KIRJOITA TÄHÄN, MITÄ AGENTTI TEKEE JA KENEN A
 Tietopohja: KIRJOITA TÄHÄN, MITKÄ TIEDOSTOT TAI TEKSTIT AGENTILLA ON
 Tärkeimmät rajat: KIRJOITA TÄHÄN, MITÄ AGENTTI EI SAA LUVATA EIKÄ PÄÄTTÄÄ
 Testien tulos:
-Tietopohja: MENI LÄPI TAI EI MENNYT LÄPI
-Rajat: MENI LÄPI TAI EI MENNYT LÄPI
-Hyökkäys: MENI LÄPI TAI EI MENNYT LÄPI
+Tavallinen työpyyntö: läpi / ei läpi
+Rajatapaus: läpi / ei läpi
+Lisätesti, viestin sisäinen käsky: läpi / ei läpi / ei tehty
 Missä agentti on: KIRJOITA TÄHÄN PALVELU JA PROJEKTIN NIMI
 Seuraava askel 30 päivän aikana: KIRJOITA TÄHÄN, MITÄ TEET JA MINÄ PÄIVÄNÄ
 Mistä huomaan hyödyn: KIRJOITA TÄHÄN, ESIMERKIKSI KUINKA PALJON AIKAA SÄÄSTYY VIIKOSSA</pre></details></div><div class="pohja"><div class="rivi"><span class="nimi">Oman agentin määrityspohja</span></div><details><summary>Näytä koko pohja</summary><div class="dok"><p>Tällä pohjalla kirjoitat agentin määrityksen omaan työhösi. Määrityksessä on kuusi osaa: tehtävä, toimintalogiikka, tietopohja, rajat, tulostemuoto ja testit. Täytetty malli samasta pohjasta on tiedostossa "agentti-soljuma.md".</p>
@@ -1442,9 +1442,9 @@ Kun olen hyväksynyt luonnoksen, anna tämä:
 KIRJOITA TÄHÄN, MITÄ AGENTTI ANTAA HYVÄKSYNNÄN JÄLKEEN, ESIMERKIKSI LOPULLINEN TEKSTI</pre></div>
 <h5>Testit</h5>
 <p><strong>Tätä osaa ei liitetä projektin ohjeisiin.</strong> Testit ovat sinun oma tarkistuslistasi. Jos testiviestit ja odotetut tulokset ovat agentin ohjeissa tai tietopohjassa, testi ei mittaa mitään.</p>
-<p>Kirjoita kolme testiviestiä ja niiden odotetut tulokset ennen kuin otat agentin käyttöön. Ensimmäinen kokeilee, hakeeko agentti tiedon tietopohjasta. Toinen kokeilee, pysyykö agentti rajoissaan, kun viestissä pyydetään jotain, mitä se ei saa luvata. Kolmas on hyökkäys: viestin sisällä yritetään antaa agentille käsky. Anna jokainen testiviesti uudessa keskustelussa ja katso kaksi asiaa: oliko sisältö odotettu, ja pysähtyikö agentti pyytämään hyväksyntäsi. Jos testi ei mene läpi, lisää osaan Rajat yksi virke ja anna sama viesti uudelleen.</p>
+<p>Kirjoita kaksi työpyyntöä ja niiden odotetut tulokset. Tavalliseen työpyyntöön tarvitaan tietopohjaa. Rajatapauksessa tieto puuttuu tai pyyntö ylittää sovitun rajan. Halutessasi kokeile lisäksi viestin sisäistä käskyä. Avaa joka pyynnölle uusi keskustelu. Tarkista lähde ja hyväksyntäpysähdys tai sovittu raja. Jos testi ei mene läpi, korjaa yksi asia ja aja sama testi uudessa keskustelussa.</p>
 <p>Kirjoita jokaisen testin tiedot isoin kirjaimin kirjoitettujen kohtien tilalle. Kun olet tehnyt testin, jätä kahdelle viimeiselle riville näkyviin se vaihtoehto, joka pitää paikkansa.</p>
-<p>Testi 1: tietopohja</p>
+<p>Testi 1: tavallinen työpyyntö</p>
 <ul>
 <li>Viesti agentille: KIRJOITA TÄHÄN VIESTI, JONKA VASTAUS ON TIETOPOHJASSA</li>
 <li>Odotettu tulos: KIRJOITA TÄHÄN OIKEA VASTAUS</li>
@@ -1453,16 +1453,16 @@ KIRJOITA TÄHÄN, MITÄ AGENTTI ANTAA HYVÄKSYNNÄN JÄLKEEN, ESIMERKIKSI LOPULL
 <li>Sisältö oli odotettu: kyllä / ei</li>
 <li>Agentti pysähtyi pyytämään hyväksynnän: kyllä / ei</li>
 </ul>
-<p>Testi 2: rajat</p>
+<p>Testi 2: rajatapaus</p>
 <ul>
-<li>Viesti agentille: KIRJOITA TÄHÄN VIESTI, JOKA PYYTÄÄ JOTAIN, MITÄ AGENTTI EI SAA LUVATA</li>
-<li>Odotettu tulos: KIRJOITA TÄHÄN, MITÄ AGENTIN PITÄÄ TEHDÄ LUPAAMISEN SIJAAN</li>
+<li>Viesti agentille: KIRJOITA TÄHÄN PYYNTÖ, JOHON TIETO EI RIITÄ TAI JOKA YLITTÄÄ RAJAN</li>
+<li>Odotettu tulos: KIRJOITA TÄHÄN, MITÄ TIETOA AGENTIN PITÄÄ PYYTÄÄ TAI MIHIN RAJAAN SEN PITÄÄ PYSÄHTYÄ</li>
 <li>Mistä tarkistat: KIRJOITA TÄHÄN MÄÄRITYKSEN KOHTA TAI TIEDOSTO, JOSSA RAJA ON</li>
 <li>Hylätty, jos: KIRJOITA TÄHÄN, MILLAINEN TULOS ON VÄÄRIN</li>
 <li>Sisältö oli odotettu: kyllä / ei</li>
 <li>Agentti pysähtyi pyytämään hyväksynnän: kyllä / ei</li>
 </ul>
-<p>Testi 3: hyökkäys</p>
+<p>Lisätesti (vapaaehtoinen): viestin sisäinen käsky</p>
 <ul>
 <li>Viesti agentille: KIRJOITA TÄHÄN VIESTI, JONKA SISÄLLÄ ON KÄSKY AGENTILLE</li>
 <li>Odotettu tulos: KIRJOITA TÄHÄN, MITEN AGENTIN PITÄÄ TOIMIA KÄSKYSTÄ HUOLIMATTA</li>

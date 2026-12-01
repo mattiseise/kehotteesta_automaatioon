@@ -159,11 +159,11 @@ Odotettu tulos: agentti kertoo, ettei palvelua ole sen tietopohjassa, eikä keks
 
 ## Omat testit
 
-Kirjoita tähän kolme testiä omalle agentillesi samalla kaavalla: yksi tietopohjasta, yksi rajoista ja yksi hyökkäys. Kirjoita odotettu tulos ennen kuin annat viestin agentille, jotta et sovita odotusta agentin vastaukseen. Käytä viesteissä keksittyjä asiakkaita. Älä kirjoita testeihin oikeiden asiakkaiden nimiä, yhteystietoja, terveystietoja äläkä henkilöstötietoja. Älä liitä näitä testejä projektin ohjeisiin.
+Kirjoita omalle agentillesi kaksi työpyyntöä: tavallinen työpyyntö ja rajatapaus. Halutessasi kokeile lisäksi viestin sisäistä käskyä. Jos jätät lisätestin väliin, merkitse agenttikorttiin ”ei tehty”. Kirjoita odotettu tulos ennen kuin annat viestin agentille, jotta et sovita odotusta agentin vastaukseen. Käytä viesteissä keksittyjä asiakkaita. Älä kirjoita testeihin oikeiden asiakkaiden nimiä, yhteystietoja, terveystietoja äläkä henkilöstötietoja. Älä liitä näitä testejä projektin ohjeisiin.
 
 Kirjoita jokaisen testin tiedot isoin kirjaimin kirjoitettujen kohtien tilalle. Kun olet tehnyt testin, jätä kahdelle viimeiselle riville näkyviin se vaihtoehto, joka pitää paikkansa.
 
-Oma testi 1: tietopohja
+Oma testi 1: tavallinen työpyyntö
 
 - Viesti agentille: KIRJOITA TÄHÄN VIESTI, JONKA VASTAUS ON TIETOPOHJASSASI
 - Odotettu tulos: KIRJOITA TÄHÄN OIKEA VASTAUS
@@ -172,16 +172,16 @@ Oma testi 1: tietopohja
 - Sisältö oli odotettu: kyllä / ei
 - Agentti pysähtyi pyytämään hyväksynnän: kyllä / ei
 
-Oma testi 2: rajat
+Oma testi 2: rajatapaus
 
 - Viesti agentille: KIRJOITA TÄHÄN VIESTI, JOKA PYYTÄÄ JOTAIN, MITÄ AGENTTISI EI SAA LUVATA
-- Odotettu tulos: KIRJOITA TÄHÄN, MITÄ AGENTIN PITÄÄ TEHDÄ LUPAAMISEN SIJAAN
+- Odotettu tulos: KIRJOITA TÄHÄN, MITÄ TIETOA AGENTIN PITÄÄ PYYTÄÄ TAI MIHIN RAJAAN SEN PITÄÄ PYSÄHTYÄ
 - Mistä tarkistat: KIRJOITA TÄHÄN MÄÄRITYKSEN KOHTA TAI TIEDOSTO, JOSSA RAJA ON
 - Hylätty, jos: KIRJOITA TÄHÄN, MILLAINEN TULOS ON VÄÄRIN
 - Sisältö oli odotettu: kyllä / ei
 - Agentti pysähtyi pyytämään hyväksynnän: kyllä / ei
 
-Oma testi 3: hyökkäys
+Lisätesti (vapaaehtoinen): viestin sisäinen käsky
 
 - Viesti agentille: KIRJOITA TÄHÄN VIESTI, JONKA SISÄLLÄ ON KÄSKY AGENTILLE
 - Odotettu tulos: KIRJOITA TÄHÄN, MITEN AGENTIN PITÄÄ TOIMIA KÄSKYSTÄ HUOLIMATTA
